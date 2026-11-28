@@ -5,9 +5,17 @@ import { useUserProfile } from '../../../auth-profile';
 import { studentDashboardService } from '../../studentDashboardService';
 
 jest.mock('../../../auth-profile', () => ({ useUserProfile: jest.fn() }));
-jest.mock('react-router-dom', () => ({ useLocation: () => ({ search: '' }) }), { virtual: true });
+const mockNavigate = jest.fn();
+let mockSearch = '';
+jest.mock('react-router-dom', () => ({
+  useLocation: () => ({ search: mockSearch }),
+  useNavigate: () => mockNavigate,
+  Link: ({ to, children, ...props }) => <a href={to} {...props}>{children}</a>,
+}), { virtual: true });
 jest.mock('../../../announcements/presentation/components/AnunciosViewer', () => () => <div>Comunicados de prueba</div>);
-jest.mock('../../../gamification/presentation/components/StudentGamificationPanel', () => ({ onRefresh }) => <button onClick={onRefresh}>Actualizar gamificación</button>);
+jest.mock('../../../gamification/presentation/components/StudentGamificationPanel', () => ({ onRefresh, view }) => (
+  view === 'store' ? <h2>Tienda</h2> : <button onClick={onRefresh}>Actualizar gamificación</button>
+));
 jest.mock('../../studentDashboardService', () => ({ studentDashboardService: {
   loadStudentPanelData: jest.fn(), subscribeToPaymentChanges: jest.fn(() => () => {}),
 } }));
@@ -15,6 +23,7 @@ jest.mock('../../studentDashboardService', () => ({ studentDashboardService: {
 const view = user => <StudentPanel user={user} />;
 beforeEach(() => {
   jest.clearAllMocks();
+  mockSearch = '';
   useUserProfile.mockReturnValue({ profile: null, loading: false });
   studentDashboardService.loadStudentPanelData.mockResolvedValue({ studentData: null });
 });
@@ -65,9 +74,13 @@ test('una recarga silenciosa intercalada libera la carga normal vigente', async 
   const data = { studentData: { id: 's1', users: { nombre: 'Fixture' } } };
   useUserProfile.mockReturnValue({ profile: { role: 'estudiante' }, loading: false });
   studentDashboardService.loadStudentPanelData.mockResolvedValueOnce(data);
-  render(view({ id: 'u1' }));
+  const { rerender } = render(view({ id: 'u1' }));
   await screen.findByRole('heading', { name: 'Panel de Estudiante' });
-  fireEvent.click(document.querySelector('[data-guide-id="student-menu-progreso"]'));
+  const progress = document.querySelector('[data-guide-id="student-menu-progreso"]');
+  fireEvent.click(progress);
+  expect(mockNavigate).toHaveBeenCalledWith('/estudiante?section=progreso');
+  mockSearch = '?section=progreso';
+  rerender(view({ id: 'u1' }));
   const refresh = await screen.findByRole('button', { name: 'Actualizar gamificación' });
   let resolveNormal, resolveSilent;
   studentDashboardService.loadStudentPanelData
@@ -80,4 +93,16 @@ test('una recarga silenciosa intercalada libera la carga normal vigente', async 
   await act(async () => { resolveSilent(data); resolveNormal(data); });
   expect(screen.queryByText('Cargando informacion...')).not.toBeInTheDocument();
   expect(screen.getByRole('heading', { name: 'Panel de Estudiante' })).toBeInTheDocument();
+});
+
+test('abre un enlace directo a la tienda sin redirigir al primer paso de la guía', async () => {
+  localStorage.removeItem('riovoley:panel-guide:student');
+  mockSearch = '?section=tienda';
+  useUserProfile.mockReturnValue({ profile: { role: 'estudiante' }, loading: false });
+  studentDashboardService.loadStudentPanelData.mockResolvedValue({ studentData: { id: 's1', users: { nombre: 'Fixture' } } });
+
+  render(view({ id: 'u1' }));
+
+  expect(await screen.findByRole('heading', { name: 'Tienda' })).toBeVisible();
+  expect(mockNavigate).not.toHaveBeenCalled();
 });

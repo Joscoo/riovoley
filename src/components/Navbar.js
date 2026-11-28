@@ -2,7 +2,9 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import PropTypes from 'prop-types';
 import { IoIosLogOut, IoIosLogIn } from 'react-icons/io';
+import { FaBars, FaShoppingBag, FaStar, FaUserCircle } from 'react-icons/fa';
 import { authSessionService } from '../features/auth-session/authSessionService';
+import { getStudentDestination, studentPath } from '../features/student-dashboard/presentation/studentNavigation';
 import { NotificationBell } from '../features/notifications';
 import { cn } from '../lib/cn';
 import { iconRegistry, semanticCatalog, getRoleLabel } from '../shared/ui';
@@ -14,6 +16,12 @@ const getRolePanelClass = (role) => {
   return 'bg-[#355FB3] text-white';
 };
 
+const studentShortcuts = [
+  { section: 'perfil', label: 'Mi perfil', Icon: FaUserCircle },
+  { section: 'tienda', label: 'Tienda', Icon: FaShoppingBag },
+  { section: 'progreso', label: 'Mi progreso', Icon: FaStar, compactMenu: true },
+];
+
 const Navbar = ({ user, userProfile, onLogout }) => {
   const [menuOpen, setMenuOpen] = useState(false);
   const navRef = useRef(null);
@@ -22,13 +30,14 @@ const Navbar = ({ user, userProfile, onLogout }) => {
   const location = useLocation();
 
   const role = userProfile?.role?.toLowerCase();
+  const isStudent = Boolean(user) && ['estudiante', 'usuario'].includes(role);
+  const activeStudentSection = location.pathname === '/estudiante' ? getStudentDestination(location.search).section : null;
   const canViewNotifications = role === 'administrador' || role === 'entrenador';
   const isLandingRoute = location.pathname === '/' || location.pathname === '/sobre' || location.pathname === '/horarios';
 
-  const StudentIcon = iconRegistry.roles.estudiante;
   const TrainerIcon = iconRegistry.roles.entrenador;
   const AdminIcon = iconRegistry.roles.administrador;
-  const MenuIcon = iconRegistry.users;
+  const MenuIcon = isStudent ? FaBars : iconRegistry.users;
 
   const navLinkClass = 'inline-flex min-h-[48px] items-center rounded-xl px-5 py-3 text-[1.03rem] font-semibold text-slate-100 transition-all duration-200 hover:bg-rv-gold/10 hover:text-rv-gold';
   const roleLinkClass = 'text-white shadow-lg hover:-translate-y-0.5 hover:text-white hover:brightness-110 transition-all duration-200';
@@ -46,8 +55,8 @@ const Navbar = ({ user, userProfile, onLogout }) => {
 
     const getControls = () => [
       menuToggleRef.current,
-      ...mobileMenuRef.current.querySelectorAll('a[href], button:not([disabled])'),
-    ].filter(Boolean);
+      ...(mobileMenuRef.current?.querySelectorAll('a[href], button:not([disabled])') || []),
+    ].filter((element) => element?.getClientRects().length);
 
     getControls()[1]?.focus();
     const handleKeyDown = (event) => {
@@ -56,6 +65,7 @@ const Navbar = ({ user, userProfile, onLogout }) => {
         menuToggleRef.current?.focus();
       } else if (event.key === 'Tab') {
         const controls = getControls();
+        if (!controls.length) return;
         const index = controls.indexOf(document.activeElement);
         const nextIndex = (index + (event.shiftKey ? -1 : 1) + controls.length) % controls.length;
         event.preventDefault();
@@ -143,21 +153,11 @@ const Navbar = ({ user, userProfile, onLogout }) => {
           />
         </Link>
 
-        <div className="ml-auto hidden items-center gap-4 xl:flex">
+        <div className="ml-auto hidden items-center gap-4 xl:order-1 xl:flex">
           <ul className="m-0 flex list-none items-center gap-2 p-0 desktop:gap-3">
             <li><Link to="/" className={navLinkClass}>Inicio</Link></li>
             <li><Link to="/sobre" className={navLinkClass}>Sobre Nosotros</Link></li>
             <li><Link to="/horarios" className={navLinkClass}>Horarios</Link></li>
-            {user && role === 'estudiante' && (
-              <li>
-                <Link
-                  to="/estudiante"
-                  className={cn(navLinkClass, roleLinkClass, getRolePanelClass('estudiante'))}
-                >
-                  <StudentIcon className="mr-1.5" /> {semanticCatalog.UI_LABELS.myProfile}
-                </Link>
-              </li>
-            )}
             {role === 'entrenador' && (
               <li>
                 <Link
@@ -184,7 +184,7 @@ const Navbar = ({ user, userProfile, onLogout }) => {
             <NotificationBell userRole={userProfile.role} userId={user.id} />
           )}
 
-          {user ? (
+          {isStudent ? null : user ? (
             <div className="flex items-center gap-3">
               <div className="hidden flex-col items-end gap-1 desktop:flex">
                 <span className="text-sm font-semibold text-white">
@@ -250,7 +250,40 @@ const Navbar = ({ user, userProfile, onLogout }) => {
           )}
         </div>
 
-        <div className="ml-auto flex shrink-0 items-center gap-0.5 xl:hidden">
+        {isStudent && (
+          <div className="ml-auto flex min-w-0 items-center gap-1 xl:order-2 xl:ml-4 xl:gap-2">
+            {studentShortcuts.map(({ section, label, Icon, compactMenu }) => (
+              <Link
+                key={section}
+                to={studentPath(section)}
+                data-guide-id={`student-nav-${section}`}
+                aria-current={activeStudentSection === section ? 'page' : undefined}
+                onClick={() => setMenuOpen(false)}
+                className={cn(
+                  'inline-flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg border px-2 text-xs font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rv-gold tablet:px-3 tablet:text-sm',
+                  compactMenu && 'hidden min-[380px]:inline-flex',
+                  activeStudentSection === section
+                    ? 'border-rv-gold bg-rv-gold text-rv-dark'
+                    : 'border-white/20 bg-white/10 text-white hover:border-rv-gold/60 hover:text-rv-gold'
+                )}
+              >
+                <Icon aria-hidden="true" />
+                {label}
+              </Link>
+            ))}
+            <button
+              type="button"
+              aria-label="Cerrar sesión"
+              title="Cerrar sesión"
+              onClick={handleLogout}
+              className="hidden h-11 w-11 items-center justify-center rounded-lg text-2xl text-slate-200 hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rv-gold xl:inline-flex"
+            >
+              <IoIosLogOut aria-hidden="true" />
+            </button>
+          </div>
+        )}
+
+        <div className={cn('flex shrink-0 items-center gap-0.5 xl:hidden', isStudent ? 'ml-1' : 'ml-auto')}>
           {user && role && canViewNotifications && (
             <NotificationBell userRole={userProfile.role} userId={user.id} />
           )}
@@ -264,7 +297,7 @@ const Navbar = ({ user, userProfile, onLogout }) => {
             aria-controls="mobile-navigation"
             type="button"
           >
-            <MenuIcon />
+            <MenuIcon aria-hidden="true" />
           </button>
         </div>
       </nav>
@@ -289,6 +322,13 @@ const Navbar = ({ user, userProfile, onLogout }) => {
           menuOpen ? 'visible translate-x-0' : 'invisible pointer-events-none translate-x-full'
         )}
       >
+        {isStudent && (
+          <li className="min-[380px]:hidden">
+            <Link className="flex min-h-[48px] items-center justify-center gap-2 rounded-lg border border-rv-gold/50 bg-rv-gold/10 px-4 py-3 font-semibold text-rv-gold" to={studentPath('progreso')} aria-current={activeStudentSection === 'progreso' ? 'page' : undefined} onClick={() => setMenuOpen(false)}>
+              <FaStar aria-hidden="true" /> Mi progreso
+            </Link>
+          </li>
+        )}
         <li>
           <Link className={cn('flex min-h-[48px] items-center justify-center rounded-lg border border-white/15 bg-white/10 px-4 py-3 text-center font-semibold text-white', isLandingRoute ? 'text-[0.95rem]' : '')} to="/" onClick={() => setMenuOpen(false)}>
             Inicio
@@ -304,20 +344,6 @@ const Navbar = ({ user, userProfile, onLogout }) => {
             Horarios
           </Link>
         </li>
-        {user && role === 'estudiante' && (
-          <li>
-            <Link
-              className={cn(
-                'flex min-h-[48px] items-center justify-center rounded-lg border border-white/20 px-4 py-3 text-center font-semibold shadow-lg transition-all duration-200 hover:brightness-110',
-                getRolePanelClass('estudiante')
-              )}
-              to="/estudiante"
-              onClick={() => setMenuOpen(false)}
-            >
-              <StudentIcon className="mr-1.5" /> {semanticCatalog.UI_LABELS.myProfile}
-            </Link>
-          </li>
-        )}
         {role === 'entrenador' && (
           <li>
             <Link

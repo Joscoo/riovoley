@@ -29,7 +29,7 @@ async function openAdminSection(page, section) {
 
 async function openPanelSection(page, role, section) {
   const selector = `[data-guide-id="${role}-menu-${section}"]:visible`;
-  const toggle = page.getByRole('button', { name: /abrir men[uú] lateral/i });
+  const toggle = page.getByRole('button', { name: role === 'student' ? 'Abrir secciones del panel' : /abrir men[uú] lateral/i });
   if (await toggle.isVisible()) await toggle.click();
   const button = page.locator(selector);
   await expect(button).toBeVisible();

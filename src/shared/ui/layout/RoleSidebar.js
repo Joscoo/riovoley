@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import PropTypes from 'prop-types';
 import { cn } from '../../../lib/cn';
 import { FaBars, FaChevronLeft, FaChevronRight, FaTimes } from 'react-icons/fa';
@@ -33,7 +33,7 @@ const RoleSidebar = ({
   const mobileMenuButtonRef = useRef(null);
   const mobileOverlayRef = useRef(null);
 
-  const closeMobileMenu = ({ restoreFocus = true } = {}) => {
+  const closeMobileMenu = useCallback(({ restoreFocus = true } = {}) => {
     if (mobileOverlayRef.current?.contains(document.activeElement)) {
       document.activeElement?.blur();
     }
@@ -45,7 +45,7 @@ const RoleSidebar = ({
         mobileMenuButtonRef.current?.focus();
       });
     }
-  };
+  }, []);
 
   useEffect(() => {
     if (!isMobileOpen) return undefined;
@@ -69,20 +69,34 @@ const RoleSidebar = ({
     return () => {
       window.removeEventListener('resize', handleResize);
     };
-  }, []);
+  }, [closeMobileMenu]);
 
   useEffect(() => {
-    const handleEsc = (event) => {
+    if (!isMobileOpen) return undefined;
+
+    const controls = () => Array.from(mobileOverlayRef.current?.querySelectorAll('button:not([disabled])') || []);
+    controls()[0]?.focus();
+    const handleKeyDown = (event) => {
       if (event.key === 'Escape') {
+        event.preventDefault();
         closeMobileMenu();
+      } else if (event.key === 'Tab') {
+        const buttons = controls();
+        const first = buttons[0];
+        const last = buttons[buttons.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last?.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first?.focus();
+        }
       }
     };
 
-    document.addEventListener('keydown', handleEsc);
-    return () => {
-      document.removeEventListener('keydown', handleEsc);
-    };
-  }, []);
+    document.addEventListener('keydown', handleKeyDown);
+    return () => document.removeEventListener('keydown', handleKeyDown);
+  }, [closeMobileMenu, isMobileOpen]);
 
   const variantStyles = {
     admin: {
@@ -112,7 +126,7 @@ const RoleSidebar = ({
 
   const handleSectionChange = (sectionId) => {
     onSectionChange(sectionId);
-    closeMobileMenu({ restoreFocus: false });
+    closeMobileMenu({ restoreFocus: isMobileOpen });
   };
 
   const renderSidebarContent = (collapsed = false) => (
@@ -127,8 +141,8 @@ const RoleSidebar = ({
           {avatarIcon}
         </div>
         {!collapsed && (
-          <div className="min-w-0 flex-1 desktop:flex-none">
-            <h3 className="m-0 truncate text-base font-semibold text-white desktop:truncate-none desktop:text-[1.3rem]">
+          <div className={cn('min-w-0 flex-1 desktop:flex-none', effectiveVariant === 'student' && 'w-full')}>
+            <h3 className={cn('m-0 text-base font-semibold text-white desktop:text-[1.3rem]', effectiveVariant === 'student' ? 'break-words' : 'truncate desktop:truncate-none')}>
               {title}
             </h3>
             <p className={cn('m-0 mt-0.5 text-xs uppercase tracking-[1px] desktop:mt-2 desktop:text-sm', styles.roleLabel)}>
@@ -194,11 +208,15 @@ const RoleSidebar = ({
         ref={mobileMenuButtonRef}
         type="button"
         onClick={() => setIsMobileOpen(true)}
-        className="rv-performance-sidebar fixed bottom-[max(env(safe-area-inset-bottom),1rem)] left-4 z-[1001] flex h-12 w-12 items-center justify-center rounded-full border border-rv-gold/40 bg-rv-dark/85 text-rv-gold shadow-[0_10px_24px_rgba(0,0,0,0.35)] backdrop-blur-md transition-all duration-200 hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rv-gold/80 desktop:hidden"
-        aria-label="Abrir menu lateral"
+        className={cn(
+          'rv-performance-sidebar fixed bottom-[max(env(safe-area-inset-bottom),1rem)] left-4 z-[1001] flex h-12 items-center justify-center rounded-full border border-rv-gold/40 bg-rv-dark/95 text-rv-gold shadow-[0_10px_24px_rgba(0,0,0,0.35)] backdrop-blur-md transition-all duration-200 hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rv-gold/80 desktop:hidden',
+          effectiveVariant === 'student' ? 'gap-2 px-4 text-sm font-semibold' : 'w-12'
+        )}
+        aria-label={effectiveVariant === 'student' ? 'Abrir secciones del panel' : 'Abrir menu lateral'}
         aria-expanded={isMobileOpen}
       >
-        <FaBars />
+        <FaBars aria-hidden="true" />
+        {effectiveVariant === 'student' && 'Secciones'}
       </button>
 
       <div

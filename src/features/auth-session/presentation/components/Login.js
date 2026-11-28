@@ -269,11 +269,15 @@ function Login({ onLoginSuccess }) {
       try {
         data = await authSessionService.signIn(normalizedEmail, password);
       } catch (error) {
-        await recordLoginAttempt(normalizedEmail, false, error?.code || error?.name || null);
-        if (error.message.includes('Too many requests')) {
-          setMensaje('Demasiados intentos. Espera unos minutos e intentalo de nuevo.');
-        } else {
+        const authError = error?.cause || error;
+        const code = authError?.code;
+        await recordLoginAttempt(normalizedEmail, false, code || error?.code || error?.name || null);
+        if (authError?.status === 429 || code === 'over_request_rate_limit') {
+          setMensaje('Demasiados intentos. Espera unos minutos e inténtalo de nuevo.');
+        } else if ((!code && authError?.status === 400) || ['invalid_credentials', 'email_not_confirmed', 'user_banned', 'user_not_found'].includes(code)) {
           setMensaje('Email o contraseña inválidos.');
+        } else {
+          setMensaje('No pudimos iniciar sesión. Inténtalo de nuevo en unos minutos.');
         }
         return;
       }
