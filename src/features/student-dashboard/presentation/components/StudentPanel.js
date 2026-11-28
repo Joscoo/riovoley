@@ -1,7 +1,7 @@
 // src/features/student-dashboard/presentation/components/StudentPanel.js
 import React, { Suspense, lazy, useCallback, useEffect, useRef, useState } from 'react';
 import PropTypes from 'prop-types';
-import { useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import {
   FaBan,
   FaBookOpen,
@@ -11,10 +11,13 @@ import {
   FaCheckCircle,
   FaClipboardList,
   FaClock,
-  FaCog,
   FaDumbbell,
   FaExclamationTriangle,
+  FaImage,
+  FaLayerGroup,
+  FaLock,
   FaMoneyBillWave,
+  FaShoppingBag,
   FaStar,
   FaTimes,
   FaUserCircle
@@ -27,6 +30,7 @@ import {
   getEcuadorDate
 } from '../../../../utils/dateUtils';
 import { studentDashboardService } from '../../studentDashboardService';
+import { getStudentDestination, studentPath } from '../studentNavigation';
 import IdentityPortrait from '../../../gamification/presentation/components/IdentityPortrait';
 import {
   Button,
@@ -51,6 +55,12 @@ const StudentProfileIdentityCard = lazy(() => import('./StudentProfileIdentityCa
 const StudentGamificationPanel = lazy(() => import('../../../gamification/presentation/components/StudentGamificationPanel'));
 const ProfileSettings = lazy(() => import('../../../account-admin/presentation/components/ProfileSettings'));
 const STUDENT_ROLES = ['estudiante', 'usuario'];
+const PROFILE_VIEWS = [
+  { id: 'foto', label: 'Foto y apodo', Icon: FaImage },
+  { id: 'avatar', label: 'Avatar', Icon: FaUserCircle },
+  { id: 'accesorios', label: 'Mis accesorios', Icon: FaLayerGroup },
+  { id: 'cuenta', label: 'Mi cuenta', Icon: FaLock },
+];
 
 const SectionFallback = () => (
   <div className="flex min-h-[45dvh] items-center justify-center">
@@ -60,7 +70,11 @@ const SectionFallback = () => (
 
 const StudentPanel = ({ user }) => {
   const location = useLocation();
-  const [activeSection, setActiveSection] = useState('anuncios');
+  const navigate = useNavigate();
+  const { section: activeSection, view: profileView } = getStudentDestination(location.search);
+  const selectSection = useCallback((section) => {
+    if (section !== activeSection) navigate(studentPath(section));
+  }, [activeSection, navigate]);
   const [studentData, setStudentData] = useState(null);
   const [paymentStatus, setPaymentStatus] = useState(null);
   const [attendanceStats, setAttendanceStats] = useState(null);
@@ -72,6 +86,10 @@ const StudentPanel = ({ user }) => {
   const [guideOpen, setGuideOpen] = useState(false);
   const [guideChecked, setGuideChecked] = useState(false);
   const { profile: userProfile, loading: profileLoading } = useUserProfile(user);
+
+  useEffect(() => {
+    if (document.scrollingElement) document.scrollingElement.scrollTop = 0;
+  }, [activeSection, profileView]);
 
   const loadStudentData = useCallback(async (nextUserId = user?.id, { silent = false } = {}) => {
     if (!nextUserId) return;
@@ -116,21 +134,6 @@ const StudentPanel = ({ user }) => {
   }, [loadStudentData, profileLoading, user?.id, userProfile?.role]);
 
   useEffect(() => {
-    const requestedSection = new URLSearchParams(location.search).get('section');
-    if (!requestedSection) return;
-
-    const sectionAliases = {
-      pagos: 'mensualidad',
-      configuracion: 'perfil',
-    };
-    const normalizedSection = sectionAliases[requestedSection] || requestedSection;
-    const allowedSections = new Set(['anuncios', 'progreso', 'mensualidad', 'asistencias', 'tests-fisicos', 'perfil']);
-    if (allowedSections.has(normalizedSection)) {
-      setActiveSection(normalizedSection);
-    }
-  }, [location.search]);
-
-  useEffect(() => {
     const userRole = userProfile?.role?.toLowerCase();
     const isStudentRole = ['estudiante', 'usuario'].includes(userRole);
 
@@ -139,10 +142,10 @@ const StudentPanel = ({ user }) => {
     }
 
     setGuideChecked(true);
-    if (shouldAutoOpenPanelGuide('student')) {
+    if (!new URLSearchParams(location.search).has('section') && shouldAutoOpenPanelGuide('student')) {
       setGuideOpen(true);
     }
-  }, [guideChecked, loading, profileLoading, userProfile?.role]);
+  }, [guideChecked, loading, location.search, profileLoading, userProfile?.role]);
 
   useEffect(() => {
     if (!studentData?.id || !user?.id) {
@@ -395,26 +398,58 @@ const StudentPanel = ({ user }) => {
     </Card>
   );
 
-  const renderProfile = () => (
-    <div className="space-y-4">
-      <StudentProfileIdentityCard
-        userId={user.id}
-        gamification={gamification}
-        loading={loading}
-        onIdentityUpdated={setGamification}
-      />
-      <ProfileSettings user={user} />
-    </div>
-  );
-
-  const renderGamification = () => (
+  const renderGamification = (view) => (
     <StudentGamificationPanel
+      key={view}
+      view={view}
       gamification={gamification}
       userId={user.id}
       loading={loading}
       onRefresh={() => studentData && loadStudentData(user.id)}
       onIdentityUpdated={setGamification}
+      relatedLink={view !== 'progress' && (
+        <Link
+          to={view === 'store' ? studentPath('perfil', 'accesorios') : studentPath('tienda')}
+          className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-rv-gold/40 px-3 font-semibold text-rv-gold hover:bg-rv-gold/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rv-gold"
+        >
+          {view === 'store' ? <FaLayerGroup aria-hidden="true" /> : <FaShoppingBag aria-hidden="true" />}
+          {view === 'store' ? 'Mis accesorios' : 'Ir a la tienda'}
+        </Link>
+      )}
     />
+  );
+
+  const renderProfile = () => (
+    <section className="space-y-4" aria-labelledby="student-profile-title">
+      <h2 id="student-profile-title" className="text-2xl font-black text-white">Mi perfil</h2>
+      <nav aria-label="Opciones de mi perfil" className="grid grid-cols-2 gap-2 tablet:grid-cols-4">
+        {PROFILE_VIEWS.map(({ id, label, Icon }) => (
+          <Link
+            key={id}
+            to={studentPath('perfil', id)}
+            aria-current={profileView === id ? 'page' : undefined}
+            className={cn(
+              'inline-flex min-h-11 items-center gap-2 rounded-xl border px-3 py-2 text-sm font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rv-gold',
+              profileView === id ? 'border-rv-gold bg-rv-gold text-rv-dark' : 'border-white/15 bg-white/5 text-white hover:border-rv-gold/50'
+            )}
+          >
+            <Icon aria-hidden="true" className="shrink-0" />
+            {label}
+          </Link>
+        ))}
+      </nav>
+      {(profileView === 'foto' || profileView === 'avatar') && (
+        <StudentProfileIdentityCard
+          view={profileView}
+          userId={user.id}
+          gamification={gamification}
+          loading={loading}
+          onIdentityUpdated={setGamification}
+        />
+      )}
+      {profileView === 'accesorios' && renderGamification('collection')}
+      {profileView === 'cuenta' && <ProfileSettings user={user} />}
+    </section>
   );
 
   const userRole = userProfile?.role?.toLowerCase();
@@ -463,11 +498,12 @@ const StudentPanel = ({ user }) => {
 
   const menuItems = [
     { id: 'anuncios', guideId: 'student-menu-anuncios', icon: <FaBullhorn />, label: 'Anuncios' },
-    { id: 'progreso', guideId: 'student-menu-progreso', icon: <FaStar />, label: 'Mi Progreso' },
+    { id: 'perfil', guideId: 'student-menu-perfil', icon: <FaUserCircle />, label: 'Mi perfil' },
+    { id: 'progreso', guideId: 'student-menu-progreso', icon: <FaStar />, label: 'Mi progreso' },
+    { id: 'tienda', guideId: 'student-menu-tienda', icon: <FaShoppingBag />, label: 'Tienda' },
     { id: 'mensualidad', guideId: 'student-menu-mensualidad', icon: <FaMoneyBillWave />, label: 'Mensualidad' },
     { id: 'asistencias', guideId: 'student-menu-asistencias', icon: <FaChartBar />, label: 'Asistencias' },
-    { id: 'tests-fisicos', guideId: 'student-menu-tests-fisicos', icon: <FaDumbbell />, label: 'Tests Fisicos' },
-    { id: 'perfil', guideId: 'student-menu-perfil', icon: <FaCog />, label: 'Mi Perfil' }
+    { id: 'tests-fisicos', guideId: 'student-menu-tests-fisicos', icon: <FaDumbbell />, label: 'Tests físicos' },
   ];
 
   const sidebarAvatar = gamification?.identity ? (
@@ -502,7 +538,7 @@ const StudentPanel = ({ user }) => {
       avatarIcon={sidebarAvatar}
       menuItems={menuItems}
       activeSection={activeSection}
-      onSectionChange={setActiveSection}
+      onSectionChange={selectSection}
       showDescriptions={false}
       topBar={(
         <div className="min-w-0">
@@ -512,11 +548,12 @@ const StudentPanel = ({ user }) => {
           </div>
         </div>
       )}
-      contentClassName="space-y-4 mobile:space-y-5"
+      contentClassName="pb-[max(env(safe-area-inset-bottom),5rem)] desktop:pb-6"
     >
       <Suspense fallback={<SectionFallback />}>
         {activeSection === 'anuncios' && renderAnuncios()}
-        {activeSection === 'progreso' && renderGamification()}
+        {activeSection === 'progreso' && renderGamification('progress')}
+        {activeSection === 'tienda' && renderGamification('store')}
         {activeSection === 'mensualidad' && renderPaymentStatus()}
         {activeSection === 'asistencias' && renderAttendance()}
         {activeSection === 'tests-fisicos' && (
@@ -544,7 +581,7 @@ const StudentPanel = ({ user }) => {
         steps={PANEL_GUIDE_STEPS.student}
         onClose={handleGuideSkip}
         onComplete={handleGuideComplete}
-        onSectionChange={setActiveSection}
+        onSectionChange={selectSection}
       />
     </RolePanelLayout>
   );

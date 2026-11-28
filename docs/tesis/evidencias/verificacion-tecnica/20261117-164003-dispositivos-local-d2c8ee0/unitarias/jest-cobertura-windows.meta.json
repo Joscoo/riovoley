@@ -1,0 +1,25 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "--require",
+    "./scripts/production/cra-release-preload.cjs",
+    "--require",
+    "./scripts/audit/maintenance/coverage-preload.cjs",
+    "node_modules/react-scripts/bin/react-scripts.js",
+    "test",
+    "--watchAll=false",
+    "--runInBand",
+    "--no-cache",
+    "--coverage",
+    "--coverageReporters=json-summary",
+    "--coverageDirectory=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261117-164003-dispositivos-local-d2c8ee0\\unitarias\\coverage-windows",
+    "--json",
+    "--outputFile=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261117-164003-dispositivos-local-d2c8ee0\\unitarias\\jest-cobertura-windows.json"
+  ],
+  "start": "2026-11-17T17:15:24.467Z",
+  "end": "2026-11-17T17:16:15.337Z",
+  "durationSeconds": 50.87,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

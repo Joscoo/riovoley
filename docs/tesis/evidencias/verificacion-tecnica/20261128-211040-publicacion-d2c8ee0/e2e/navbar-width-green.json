@@ -1,0 +1,264 @@
+﻿{
+  "generatedAt": "2026-11-28T21:19:25.622Z",
+  "scope": "Isolated SSR layout only; synthetic student, all requests aborted, no Auth or database calls",
+  "node": "v24.18.0",
+  "browser": "147.0.7727.15",
+  "navbarSha256": "2118dd38fd73e49c4bd327042ec88bab4a9e3a7eb26269b628a968e7750b3a01",
+  "abortedRequests": 0,
+  "executed": 5,
+  "passed": 5,
+  "failed": 0,
+  "cases": [
+    {
+      "width": 360,
+      "height": 740,
+      "passed": true,
+      "menu": {
+        "x": 308,
+        "y": 3,
+        "width": 48,
+        "height": 48,
+        "right": 356,
+        "bottom": 51
+      },
+      "links": [
+        {
+          "label": "logo",
+          "x": 4,
+          "y": 3,
+          "width": 69.15625,
+          "height": 48,
+          "right": 73.15625,
+          "bottom": 51,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        },
+        {
+          "label": "Mi perfil",
+          "x": 143.515625,
+          "y": 5,
+          "width": 82.015625,
+          "height": 44,
+          "right": 225.53125,
+          "bottom": 49,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        },
+        {
+          "label": "Tienda",
+          "x": 229.53125,
+          "y": 5,
+          "width": 74.46875,
+          "height": 44,
+          "right": 304,
+          "bottom": 49,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        }
+      ]
+    },
+    {
+      "width": 380,
+      "height": 740,
+      "passed": true,
+      "menu": {
+        "x": 328,
+        "y": 3,
+        "width": 48,
+        "height": 48,
+        "right": 376,
+        "bottom": 51
+      },
+      "links": [
+        {
+          "label": "logo",
+          "x": 4,
+          "y": 3,
+          "width": 69.15625,
+          "height": 48,
+          "right": 73.15625,
+          "bottom": 51,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        },
+        {
+          "label": "Mi perfil",
+          "x": 163.515625,
+          "y": 5,
+          "width": 82.015625,
+          "height": 44,
+          "right": 245.53125,
+          "bottom": 49,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        },
+        {
+          "label": "Tienda",
+          "x": 249.53125,
+          "y": 5,
+          "width": 74.46875,
+          "height": 44,
+          "right": 324,
+          "bottom": 49,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 740,
+      "passed": true,
+      "menu": {
+        "x": 338,
+        "y": 3,
+        "width": 48,
+        "height": 48,
+        "right": 386,
+        "bottom": 51
+      },
+      "links": [
+        {
+          "label": "logo",
+          "x": 4,
+          "y": 3,
+          "width": 69.15625,
+          "height": 48,
+          "right": 73.15625,
+          "bottom": 51,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        },
+        {
+          "label": "Mi perfil",
+          "x": 173.515625,
+          "y": 5,
+          "width": 82.015625,
+          "height": 44,
+          "right": 255.53125,
+          "bottom": 49,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        },
+        {
+          "label": "Tienda",
+          "x": 259.53125,
+          "y": 5,
+          "width": 74.46875,
+          "height": 44,
+          "right": 334,
+          "bottom": 49,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        }
+      ]
+    },
+    {
+      "width": 400,
+      "height": 740,
+      "passed": true,
+      "menu": {
+        "x": 348,
+        "y": 3,
+        "width": 48,
+        "height": 48,
+        "right": 396,
+        "bottom": 51
+      },
+      "links": [
+        {
+          "label": "logo",
+          "x": 4,
+          "y": 3,
+          "width": 69.15625,
+          "height": 48,
+          "right": 73.15625,
+          "bottom": 51,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        },
+        {
+          "label": "Mi perfil",
+          "x": 183.515625,
+          "y": 5,
+          "width": 82.015625,
+          "height": 44,
+          "right": 265.53125,
+          "bottom": 49,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        },
+        {
+          "label": "Tienda",
+          "x": 269.53125,
+          "y": 5,
+          "width": 74.46875,
+          "height": 44,
+          "right": 344,
+          "bottom": 49,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        }
+      ]
+    },
+    {
+      "width": 414,
+      "height": 740,
+      "passed": true,
+      "menu": {
+        "x": 362,
+        "y": 3,
+        "width": 48,
+        "height": 48,
+        "right": 410,
+        "bottom": 51
+      },
+      "links": [
+        {
+          "label": "logo",
+          "x": 4,
+          "y": 3,
+          "width": 69.15625,
+          "height": 48,
+          "right": 73.15625,
+          "bottom": 51,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        },
+        {
+          "label": "Mi perfil",
+          "x": 88.84375,
+          "y": 5,
+          "width": 82.015625,
+          "height": 44,
+          "right": 170.859375,
+          "bottom": 49,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        },
+        {
+          "label": "Tienda",
+          "x": 174.859375,
+          "y": 5,
+          "width": 74.46875,
+          "height": 44,
+          "right": 249.328125,
+          "bottom": 49,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        },
+        {
+          "label": "Mi progreso",
+          "x": 253.328125,
+          "y": 5,
+          "width": 104.671875,
+          "height": 44,
+          "right": 358,
+          "bottom": 49,
+          "overlapWidth": 0,
+          "overlapsMenu": false
+        }
+      ]
+    }
+  ]
+}

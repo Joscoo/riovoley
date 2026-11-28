@@ -1,0 +1,24 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "--require",
+    "./scripts/production/cra-release-preload.cjs",
+    "--require",
+    "./scripts/audit/maintenance/coverage-preload.cjs",
+    "node_modules/react-scripts/scripts/test.js",
+    "--watchAll=false",
+    "--runInBand",
+    "--no-cache",
+    "--coverage",
+    "--coverageReporters=json-summary",
+    "--coverageDirectory=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261128-211040-publicacion-d2c8ee0\\unitarias\\cobertura-publicacion-jest",
+    "--json",
+    "--outputFile=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261128-211040-publicacion-d2c8ee0\\unitarias\\publicacion-jest.json"
+  ],
+  "start": "2026-11-28T21:10:41.246Z",
+  "end": "2026-11-28T21:12:31.297Z",
+  "durationSeconds": 110.051,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "--test",
+    "tests/unit/coverage-windows-boundary.test.cjs"
+  ],
+  "start": "2026-11-17T17:15:24.220Z",
+  "end": "2026-11-17T17:15:24.462Z",
+  "durationSeconds": 0.242,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

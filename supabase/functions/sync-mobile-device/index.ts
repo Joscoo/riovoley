@@ -75,6 +75,51 @@ serve(async (req) => {
       }));
     }
 
+    const deviceFields = {
+      platform: String(body?.platform || 'android'),
+      device_token: deviceToken,
+      device_id: deviceId || null,
+      device_name: typeof body?.device_name === 'string' ? body.device_name : null,
+      app_version: typeof body?.app_version === 'string' ? body.app_version : null,
+      notifications_enabled: body?.notifications_enabled !== false,
+      last_seen_at: new Date().toISOString(),
+    };
+
+    const { error: insertError } = await adminClient
+      .from('mobile_device_registrations')
+      .insert({ user_id: user.id, ...deviceFields });
+
+    if (insertError) {
+      if (insertError.code !== '23505') throw insertError;
+
+      // A token conflict never authorizes replacing another active owner.
+      const { data: ownDevice, error: updateError } = await adminClient
+        .from('mobile_device_registrations')
+        .update(deviceFields)
+        .eq('user_id', user.id)
+        .eq('device_token', deviceToken)
+        .select('id')
+        .maybeSingle();
+      if (updateError) throw updateError;
+
+      if (!ownDevice) {
+        // Preserve account switching after the previous owner deactivated it.
+        // The predicate is evaluated by PostgreSQL while locking the row.
+        const { data: inactiveDevice, error: transferError } = await adminClient
+          .from('mobile_device_registrations')
+          .update({ user_id: user.id, ...deviceFields })
+          .eq('device_token', deviceToken)
+          .eq('notifications_enabled', false)
+          .select('id')
+          .maybeSingle();
+        if (transferError) throw transferError;
+        if (!inactiveDevice) {
+          return jsonResponse({ success: false, code: 'DEVICE_OWNERSHIP_CONFLICT',
+            message: 'El dispositivo ya esta activo en otra cuenta.', details: null, data: null }, 409);
+        }
+      }
+    }
+
     if (deviceId) {
       const { error: rotationError } = await adminClient
         .from('mobile_device_registrations')
@@ -89,25 +134,22 @@ serve(async (req) => {
       if (rotationError) {
         throw rotationError;
       }
-    }
 
-    const { error } = await adminClient
-      .from('mobile_device_registrations')
-      .upsert({
-        user_id: user.id,
-        platform: String(body?.platform || 'android'),
-        device_token: deviceToken,
-        device_id: deviceId || null,
-        device_name: typeof body?.device_name === 'string' ? body.device_name : null,
-        app_version: typeof body?.app_version === 'string' ? body.app_version : null,
-        notifications_enabled: body?.notifications_enabled !== false,
-        last_seen_at: new Date().toISOString(),
-      }, {
-        onConflict: 'device_token',
-      });
-
-    if (error) {
-      throw error;
+      if (deviceFields.notifications_enabled) {
+        // Keep activation last: concurrent rotations must not disable both targets.
+        const { data: activeDevice, error: activationError } = await adminClient
+          .from('mobile_device_registrations')
+          .update({ notifications_enabled: true })
+          .eq('user_id', user.id)
+          .eq('device_token', deviceToken)
+          .select('id')
+          .maybeSingle();
+        if (activationError) throw activationError;
+        if (!activeDevice) {
+          return jsonResponse({ success: false, code: 'DEVICE_OWNERSHIP_CONFLICT',
+            message: 'El dispositivo ya esta activo en otra cuenta.', details: null, data: null }, 409);
+        }
+      }
     }
 
     return jsonResponse(successEnvelope({

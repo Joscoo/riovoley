@@ -1,0 +1,386 @@
+{
+  "at": "2026-11-17T16:41:17.691Z",
+  "phase": "green",
+  "executed": 15,
+  "passed": 15,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "anonymous rejected",
+      "state": "APROBADO",
+      "durationMs": 5
+    },
+    {
+      "name": "invalid JWT rejected",
+      "state": "APROBADO",
+      "durationMs": 13
+    },
+    {
+      "name": "athlete creates persistent device",
+      "state": "APROBADO",
+      "durationMs": 35
+    },
+    {
+      "name": "same owner updates persistent device",
+      "state": "APROBADO",
+      "durationMs": 32
+    },
+    {
+      "name": "token rotation disables previous token",
+      "state": "APROBADO",
+      "durationMs": 21
+    },
+    {
+      "name": "other user cannot deactivate device",
+      "state": "APROBADO",
+      "durationMs": 26
+    },
+    {
+      "name": "admin can register own device",
+      "state": "APROBADO",
+      "durationMs": 33
+    },
+    {
+      "name": "another owner cannot claim token or disable own valid device",
+      "state": "APROBADO",
+      "durationMs": 43
+    },
+    {
+      "name": "owner deactivates persistent device",
+      "state": "APROBADO",
+      "durationMs": 30
+    },
+    {
+      "name": "inactive token can transfer after owner signout",
+      "state": "APROBADO",
+      "durationMs": 30
+    },
+    {
+      "name": "concurrent different owners have exactly one winner",
+      "state": "APROBADO",
+      "durationMs": 110
+    },
+    {
+      "name": "provider native network denied",
+      "state": "APROBADO",
+      "durationMs": 41
+    },
+    {
+      "name": "unrelated local table write denied",
+      "state": "APROBADO",
+      "durationMs": 9
+    },
+    {
+      "name": "real REST device writes observed",
+      "state": "APROBADO",
+      "durationMs": 0
+    },
+    {
+      "name": "cleanup restores business contents",
+      "state": "APROBADO",
+      "durationMs": 0
+    }
+  ],
+  "responses": [
+    {
+      "role": "anonymous",
+      "status": 401,
+      "code": "AUTH_REQUIRED"
+    },
+    {
+      "role": "invalid",
+      "status": 401,
+      "code": "AUTH_INVALID"
+    },
+    {
+      "role": "student",
+      "status": 200,
+      "code": "DEVICE_SYNCED"
+    },
+    {
+      "role": "student",
+      "status": 200,
+      "code": "DEVICE_SYNCED"
+    },
+    {
+      "role": "student",
+      "status": 200,
+      "code": "DEVICE_SYNCED"
+    },
+    {
+      "role": "admin",
+      "status": 200,
+      "code": "DEVICE_DEACTIVATED"
+    },
+    {
+      "role": "admin",
+      "status": 200,
+      "code": "DEVICE_SYNCED"
+    },
+    {
+      "role": "admin",
+      "status": 409,
+      "code": "DEVICE_OWNERSHIP_CONFLICT"
+    },
+    {
+      "role": "student",
+      "status": 200,
+      "code": "DEVICE_DEACTIVATED"
+    },
+    {
+      "role": "admin",
+      "status": 200,
+      "code": "DEVICE_SYNCED"
+    },
+    {
+      "role": "admin",
+      "status": 200,
+      "code": "DEVICE_SYNCED"
+    },
+    {
+      "role": "student",
+      "status": 409,
+      "code": "DEVICE_OWNERSHIP_CONFLICT"
+    },
+    {
+      "role": "student",
+      "status": 409,
+      "code": "DEVICE_OWNERSHIP_CONFLICT"
+    }
+  ],
+  "observations": [
+    {
+      "operation": "active-token-conflict",
+      "status": 409,
+      "originalOwnerRetained": true,
+      "otherValidDeviceStillEnabled": true
+    }
+  ],
+  "stats": {
+    "calls": [
+      {
+        "method": "GET",
+        "path": "/auth/v1/user",
+        "status": 403
+      },
+      {
+        "method": "GET",
+        "path": "/auth/v1/user",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 201
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 204
+      },
+      {
+        "method": "GET",
+        "path": "/auth/v1/user",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 409
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 200
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 204
+      },
+      {
+        "method": "GET",
+        "path": "/auth/v1/user",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 201
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 204
+      },
+      {
+        "method": "GET",
+        "path": "/auth/v1/user",
+        "status": 200
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 204
+      },
+      {
+        "method": "GET",
+        "path": "/auth/v1/user",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 201
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 204
+      },
+      {
+        "method": "GET",
+        "path": "/auth/v1/user",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 409
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 406
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 406
+      },
+      {
+        "method": "GET",
+        "path": "/auth/v1/user",
+        "status": 200
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 204
+      },
+      {
+        "method": "GET",
+        "path": "/auth/v1/user",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 409
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 406
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 200
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 204
+      },
+      {
+        "method": "GET",
+        "path": "/auth/v1/user",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/auth/v1/user",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 201
+      },
+      {
+        "method": "POST",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 409
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 406
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 406
+      },
+      {
+        "method": "GET",
+        "path": "/auth/v1/user",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 409
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 406
+      },
+      {
+        "method": "PATCH",
+        "path": "/rest/v1/mobile_device_registrations",
+        "status": 406
+      }
+    ],
+    "blocked": [
+      {
+        "method": "POST",
+        "path": "/rest/v1/users"
+      }
+    ],
+    "probes": [
+      {
+        "hostname": "api.resend.com",
+        "denied": true
+      },
+      {
+        "hostname": "fcm.googleapis.com",
+        "denied": true
+      }
+    ]
+  },
+  "baseline": {
+    "tables": 47,
+    "rows": 4598,
+    "contentsSha256": "a80e3d6224eb184f8d09d36377d82cf6c48afdc110a05cbb300a8797ccefb12a",
+    "sequences": 10,
+    "sequencesSha256": "b62166bf6ed9875f6757651013bb5ef14e960e790eda3779310d6e2ce950d251"
+  },
+  "after": {
+    "tables": 47,
+    "rows": 4598,
+    "contentsSha256": "a80e3d6224eb184f8d09d36377d82cf6c48afdc110a05cbb300a8797ccefb12a",
+    "sequences": 10,
+    "sequencesSha256": "9ae93904785652548f7d8f8bc84ccb62d49f624a18c7943928886a6d7d140f8b"
+  },
+  "cleanupPassed": true,
+  "setupCode": null,
+  "sourceSha256": "28b1e38cc86ca78b73b07ec5a66683f5213a7d541e9d01e0ab22f5ad6deae8cb",
+  "realAuthRestPostgres": true,
+  "providerCredentialsUsed": false,
+  "cloudRuntimeUsed": false,
+  "productionApplied": false,
+  "sequenceNote": "Identity sequence may advance through local inserts/unique conflicts; never reset. Business content equality does not imply unchanged sequence state."
+}

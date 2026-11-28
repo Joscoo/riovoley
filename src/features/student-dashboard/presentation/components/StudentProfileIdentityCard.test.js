@@ -96,7 +96,7 @@ describe('StudentProfileIdentityCard', () => {
     });
 
     expect(onIdentityUpdated).toHaveBeenCalled();
-    expect(await screen.findByText(/tu foto\/avatar se actualizo correctamente/i)).toBeInTheDocument();
+    expect(await screen.findByRole('status')).toHaveTextContent('Guardamos los cambios de tu perfil.');
   });
 
   it('muestra error si la foto supera el limite permitido', async () => {

@@ -1,0 +1,15 @@
+✔ Windows application source is inside the audit workspace (0.8273ms)
+✔ different path capitalization is the same Windows directory (0.1547ms)
+✔ prefix-sharing sibling is outside (0.1235ms)
+✔ parent traversal is outside (0.1514ms)
+✔ another drive is outside (0.1567ms)
+✔ relative source path is inside (0.1203ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 137.7746
+

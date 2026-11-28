@@ -1,0 +1,7 @@
+{
+  "at": "2026-11-28T21:24:07.010Z",
+  "stage": "REPORT_PARSE_LAYOUT_JSON",
+  "exitCode": 1,
+  "cause": "UTF-8 BOM in PowerShell-generated JSON; parser strips BOM without modifying original evidence",
+  "partialGeneratedDraftPreserved": ".e2e-local\\publication-report-draft-1795901047008"
+}

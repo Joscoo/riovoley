@@ -1,0 +1,11 @@
+{
+  "recordedAt": "2026-11-17T16:40:03.177Z",
+  "productionApplicationAuthorizedAfterPrerequisites": true,
+  "instruction": "dale sigue con lo pendiente y cuando termines aplicalo a produccion",
+  "credentialTasksRemainExcluded": true,
+  "freshCutoffRecoveryEstablished": false,
+  "managedWriteControlEstablished": false,
+  "productionReady": false,
+  "productionApplied": false,
+  "authorizationIsNotTechnicalEvidence": true
+}

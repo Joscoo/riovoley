@@ -10,7 +10,10 @@ const gamificationGateway = {
 };
 
 export const createAuthSessionService = (repository = new SupabaseAuthSessionRepository()) => {
-  const useCases = createAuthSessionUseCases(repository, { gamificationService: gamificationGateway });
+  const rewardEnabled = process.env.REACT_APP_ENABLE_DAILY_LOGIN_REWARD !== 'false';
+  const useCases = createAuthSessionUseCases(repository, {
+    gamificationService: rewardEnabled ? gamificationGateway : null,
+  });
 
   const onAuthStateChange = (handler) => useCases.onAuthStateChangeUseCase.execute(handler);
   const getCurrentUser = () => useCases.getCurrentUserUseCase.execute();

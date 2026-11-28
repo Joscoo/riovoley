@@ -72,13 +72,18 @@ jobs:
         run: npm test -- --watchAll=false --runInBand
       - name: Edge authorization and reporting contracts (synthetic clients; no provider credentials)
         run: npm run test:edge-contracts
-      - name: Backup and restore guards (32 cases; no database or provider access)
+      - name: Backup and restore guards (no database or provider access)
         run: >-
           node --test --test-reporter=tap
           tests/unit/institutional-restore.test.cjs
           tests/unit/restore-guards.test.cjs
           tests/unit/restore-data.test.cjs
           tests/unit/storage-backup.test.cjs
+          tests/unit/backup-refresh.test.cjs
+          tests/unit/backup-refresh-restore.test.cjs
+          tests/unit/backup-refresh-rehearse.test.cjs
+          tests/unit/storage-refresh.test.cjs
+          tests/unit/storage-refresh-restore.test.cjs
       - name: PII recovery and APK environment guards (synthetic inputs only)
         run: >-
           node --test --test-reporter=tap
@@ -110,6 +115,7 @@ jobs:
           tests/integration/toolchain.production-readiness.test.cjs
           tests/unit/production-preflight.test.cjs
           tests/unit/dev-server-config.test.cjs
+          tests/unit/coverage-windows-boundary.test.cjs
           tests/integration/toolchain.patterns.test.cjs
       - name: Audit all locked dependency trees
         run: |

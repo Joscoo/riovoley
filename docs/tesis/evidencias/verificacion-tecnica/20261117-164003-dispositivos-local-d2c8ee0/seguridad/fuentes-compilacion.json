@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-17T16:59:42.372Z",
+  "baseCommit": "d2c8ee0836069963f6511fc8aa3471e65193f917",
+  "workingTreeHasProductChanges": true,
+  "files": [
+    {
+      "file": "src/App.js",
+      "sha256": "4b989227104d045c6ee4c3614e1ed6f3df0919b26b195c2f082f1e0e5ab1092a"
+    },
+    {
+      "file": "src/components/Navbar.js",
+      "sha256": "2c4eeacaa36de7fa01b6dad9c056d921b8bd315779773a13b70d1bac7579b332"
+    },
+    {
+      "file": "supabase/functions/sync-mobile-device/index.ts",
+      "sha256": "d1243dd181f93c268fa94add735083a165ea393c9eb6c0a03fec70d3280783e3"
+    }
+  ]
+}

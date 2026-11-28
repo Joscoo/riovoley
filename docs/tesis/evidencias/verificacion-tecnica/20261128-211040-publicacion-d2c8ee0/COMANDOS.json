@@ -1,0 +1,171 @@
+{
+  "terminal": [
+    {
+      "file": "integracion/contratos-publicacion.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+        "run",
+        "test:edge-contracts"
+      ],
+      "start": "2026-11-28T21:10:50.429Z",
+      "end": "2026-11-28T21:10:57.219Z",
+      "durationSeconds": 6.79,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/guardas-publicacion.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "--test",
+        "--test-reporter=tap",
+        "tests/unit/backup-refresh.test.cjs",
+        "tests/unit/backup-refresh-restore.test.cjs",
+        "tests/unit/backup-refresh-rehearse.test.cjs",
+        "tests/unit/storage-refresh.test.cjs",
+        "tests/unit/storage-refresh-restore.test.cjs",
+        "tests/unit/coverage-windows-boundary.test.cjs"
+      ],
+      "start": "2026-11-28T21:10:50.414Z",
+      "end": "2026-11-28T21:10:53.244Z",
+      "durationSeconds": 2.83,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "seguridad/audit-app.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+        "audit",
+        "--json",
+        "--audit-level=low"
+      ],
+      "start": "2026-11-28T21:14:50.323Z",
+      "end": "2026-11-28T21:14:52.532Z",
+      "durationSeconds": 2.209,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "seguridad/audit-auxiliar.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+        "audit",
+        "--json",
+        "--audit-level=low"
+      ],
+      "start": "2026-11-28T21:14:50.348Z",
+      "end": "2026-11-28T21:14:51.959Z",
+      "durationSeconds": 1.611,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "riovoley"
+    },
+    {
+      "file": "seguridad/audit-functions.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+        "audit",
+        "--json",
+        "--audit-level=low"
+      ],
+      "start": "2026-11-28T21:14:50.335Z",
+      "end": "2026-11-28T21:14:52.059Z",
+      "durationSeconds": 1.724,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "functions"
+    },
+    {
+      "file": "unitarias/publicacion-jest-final.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "--require",
+        "./scripts/production/cra-release-preload.cjs",
+        "--require",
+        "./scripts/audit/maintenance/coverage-preload.cjs",
+        "node_modules/react-scripts/scripts/test.js",
+        "--watchAll=false",
+        "--runInBand",
+        "--no-cache",
+        "--coverage",
+        "--coverageReporters=json-summary",
+        "--coverageDirectory=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261128-211040-publicacion-d2c8ee0\\unitarias\\cobertura-publicacion-jest-final",
+        "--json",
+        "--outputFile=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261128-211040-publicacion-d2c8ee0\\unitarias\\publicacion-jest-final.json"
+      ],
+      "start": "2026-11-28T21:21:46.092Z",
+      "end": "2026-11-28T21:22:37.669Z",
+      "durationSeconds": 51.577,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "unitarias/publicacion-jest.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "--require",
+        "./scripts/production/cra-release-preload.cjs",
+        "--require",
+        "./scripts/audit/maintenance/coverage-preload.cjs",
+        "node_modules/react-scripts/scripts/test.js",
+        "--watchAll=false",
+        "--runInBand",
+        "--no-cache",
+        "--coverage",
+        "--coverageReporters=json-summary",
+        "--coverageDirectory=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261128-211040-publicacion-d2c8ee0\\unitarias\\cobertura-publicacion-jest",
+        "--json",
+        "--outputFile=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261128-211040-publicacion-d2c8ee0\\unitarias\\publicacion-jest.json"
+      ],
+      "start": "2026-11-28T21:10:41.246Z",
+      "end": "2026-11-28T21:12:31.297Z",
+      "durationSeconds": 110.051,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    }
+  ],
+  "additionalRecordedRuns": {
+    "command": "node scripts/audit/maintenance/navbar-width-check.cjs",
+    "scope": "Isolated SSR + Tailwind + Chromium, synthetic student, network aborted; not an authenticated E2E flow",
+    "red": {
+      "exitCode": 1,
+      "report": "navbar-width-red.json",
+      "executed": 5,
+      "passed": 3,
+      "failed": 2
+    },
+    "green": {
+      "exitCode": 0,
+      "report": "navbar-width-green.json",
+      "executed": 5,
+      "passed": 5,
+      "failed": 0
+    },
+    "change": "Only both Navbar shortcut breakpoints: 380px to 414px"
+  },
+  "readonlyMcp": {
+    "observedDate": "2026-11-28",
+    "method": "Supabase MCP execute_sql; BEGIN READ ONLY; catálogo de función, índice, permisos y RLS; COMMIT",
+    "project": "mayvvlkvheagkojunzzb",
+    "rlsXp": true,
+    "rlsLogin": true,
+    "rpcPresent": true,
+    "anonExecute": false,
+    "definitionMd5": "f30f419b054ac984667369c18e294b9d",
+    "securityDefiner": false,
+    "uniqueIndexPresent": true,
+    "authenticatedExecute": true,
+    "institutionalRowsRead": false,
+    "productionChangedByThisCheck": false
+  }
+}

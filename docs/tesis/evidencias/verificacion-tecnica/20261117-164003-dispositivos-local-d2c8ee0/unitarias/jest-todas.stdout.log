@@ -1,0 +1,12 @@
+
+> riovoley@0.1.0 test
+> react-scripts test --watchAll=false --runInBand --coverage --coverageDirectory=D:\Riovoley\riovoley\docs\tesis\evidencias\verificacion-tecnica\20261117-164003-dispositivos-local-d2c8ee0\unitarias\coverage --coverageReporters=json-summary --coverageReporters=lcovonly --coverageReporters=text-summary --json --outputFile=D:\Riovoley\riovoley\docs\tesis\evidencias\verificacion-tecnica\20261117-164003-dispositivos-local-d2c8ee0\unitarias\jest-todas.json
+
+
+=============================== Coverage summary ===============================
+Statements   : Unknown% ( 0/0 )
+Branches     : Unknown% ( 0/0 )
+Functions    : Unknown% ( 0/0 )
+Lines        : Unknown% ( 0/0 )
+================================================================================
+

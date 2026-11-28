@@ -5,6 +5,7 @@ import Navbar from './components/Navbar';
 import HomePage from './components/HomePage';
 import { useUserProfile } from './features/auth-profile';
 import { getCurrentUser } from './config/supabase';
+import { authSessionService } from './features/auth-session/authSessionService';
 import { ToastProvider } from './contexts/ToastContext';
 import { useToast } from './contexts/ToastContext';
 import { mobileDeviceRepository } from './shared/infrastructure/mobile';
@@ -49,6 +50,8 @@ function AppContent() {
   const location = useLocation();
   const previousUserRef = useRef(null);
   const activePushUserRef = useRef(null);
+  const pendingDeviceRegistrationsRef = useRef(new Set());
+  const logoutInProgressRef = useRef(false);
   const { info, warning, error: showError } = useToast();
   const isLandingHomeRoute = location.pathname === '/';
   const otaDiagnosticsEnabled = process.env.REACT_APP_ENABLE_OTA_DIAGNOSTICS === 'true';
@@ -92,6 +95,7 @@ function AppContent() {
   }), [info]);
 
   useEffect(() => {
+    if (logoutInProgressRef.current) return;
     const previousUser = previousUserRef.current;
     const nextUserId = user?.id || null;
     const previousUserId = previousUser?.id || null;
@@ -104,24 +108,17 @@ function AppContent() {
       });
     }
 
-    if (!user?.id && previousUser?.id && pushToken) {
-      void mobileDeviceRepository.deactivateDeviceToken({
-        userId: previousUser.id,
-        deviceToken: pushToken,
-      }).catch((error) => {
-        // eslint-disable-next-line no-console
-        console.error('Error desactivando token push:', error);
-      });
-    }
-
     if (user?.id && pushToken) {
-      void mobileDeviceRepository.upsertDeviceToken({
+      const pending = mobileDeviceRepository.upsertDeviceToken({
         userId: user.id,
         deviceToken: pushToken,
       }).catch((error) => {
         // eslint-disable-next-line no-console
         console.error('Error registrando token push:', error);
+      }).finally(() => {
+        pendingDeviceRegistrationsRef.current.delete(pending);
       });
+      pendingDeviceRegistrationsRef.current.add(pending);
     }
 
     if (!nextUserId && previousUserId) {
@@ -159,11 +156,29 @@ function AppContent() {
     });
   };
 
-  const handleLogout = () => {
-    startTransition(() => {
-      setUser(null);
-      navigate('/');
-    });
+  const handleLogout = async () => {
+    if (logoutInProgressRef.current) return;
+    logoutInProgressRef.current = true;
+    try {
+      await Promise.allSettled([...pendingDeviceRegistrationsRef.current]);
+      if (user?.id && pushToken) {
+        try {
+          await mobileDeviceRepository.deactivateDeviceToken({ userId: user.id, deviceToken: pushToken });
+        } catch (error) {
+          // A device/API failure must not prevent the user from ending Auth.
+          console.error('Error desactivando token push:', error);
+        }
+      }
+      await authSessionService.signOut();
+      await teardownPushForAuthenticatedUser();
+      startTransition(() => {
+        setPushToken(null);
+        setUser(null);
+        navigate('/');
+      });
+    } finally {
+      logoutInProgressRef.current = false;
+    }
   };
 
   const handleCheckOtaUpdate = async () => {

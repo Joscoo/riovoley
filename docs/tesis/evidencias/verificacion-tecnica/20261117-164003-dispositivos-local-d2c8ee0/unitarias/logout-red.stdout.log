@@ -1,0 +1,105 @@
+
+> riovoley@0.1.0 test
+> react-scripts test --watchAll=false --runInBand --runTestsByPath src/App.deviceLogout.test.js
+
+  console.warn
+    An error occurred in the <AppContent> component.
+    
+    Consider adding an error boundary to your tree to customize error handling behavior.
+    Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+      at defaultOnUncaughtError (node_modules/react-dom/cjs/react-dom-client.development.js:9362:15)
+      at logUncaughtError (node_modules/react-dom/cjs/react-dom-client.development.js:9431:11)
+      at runWithFiberInDEV (node_modules/react-dom/cjs/react-dom-client.development.js:874:13)
+      at lane.callback (node_modules/react-dom/cjs/react-dom-client.development.js:9461:9)
+      at callCallback (node_modules/react-dom/cjs/react-dom-client.development.js:7423:16)
+      at commitCallbacks (node_modules/react-dom/cjs/react-dom-client.development.js:7443:11)
+      at runWithFiberInDEV (node_modules/react-dom/cjs/react-dom-client.development.js:874:13)
+      at commitLayoutEffectOnFiber (node_modules/react-dom/cjs/react-dom-client.development.js:14047:15)
+      at flushLayoutEffects (node_modules/react-dom/cjs/react-dom-client.development.js:18138:15)
+      at commitRoot (node_modules/react-dom/cjs/react-dom-client.development.js:17954:9)
+      at commitRootWhenReady (node_modules/react-dom/cjs/react-dom-client.development.js:16824:7)
+      at performWorkOnRoot (node_modules/react-dom/cjs/react-dom-client.development.js:16722:15)
+      at performSyncWorkOnRoot (node_modules/react-dom/cjs/react-dom-client.development.js:18972:7)
+      at flushSyncWorkAcrossRoots_impl (node_modules/react-dom/cjs/react-dom-client.development.js:18814:21)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom-client.development.js:18475:9)
+      at node_modules/react-dom/cjs/react-dom-client.development.js:17923:15
+      at performWorkUntilDeadline (node_modules/scheduler/cjs/scheduler.development.js:45:48)
+      at Timeout.task [as _onTimeout] (node_modules/jsdom/lib/jsdom/browser/Window.js:516:19)
+
+  console.warn
+    An error occurred in the <AppContent> component.
+    
+    Consider adding an error boundary to your tree to customize error handling behavior.
+    Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+      at defaultOnUncaughtError (node_modules/react-dom/cjs/react-dom-client.development.js:9362:15)
+      at logUncaughtError (node_modules/react-dom/cjs/react-dom-client.development.js:9431:11)
+      at runWithFiberInDEV (node_modules/react-dom/cjs/react-dom-client.development.js:874:13)
+      at lane.callback (node_modules/react-dom/cjs/react-dom-client.development.js:9461:9)
+      at callCallback (node_modules/react-dom/cjs/react-dom-client.development.js:7423:16)
+      at commitCallbacks (node_modules/react-dom/cjs/react-dom-client.development.js:7443:11)
+      at runWithFiberInDEV (node_modules/react-dom/cjs/react-dom-client.development.js:874:13)
+      at commitLayoutEffectOnFiber (node_modules/react-dom/cjs/react-dom-client.development.js:14047:15)
+      at flushLayoutEffects (node_modules/react-dom/cjs/react-dom-client.development.js:18138:15)
+      at commitRoot (node_modules/react-dom/cjs/react-dom-client.development.js:17954:9)
+      at commitRootWhenReady (node_modules/react-dom/cjs/react-dom-client.development.js:16824:7)
+      at performWorkOnRoot (node_modules/react-dom/cjs/react-dom-client.development.js:16722:15)
+      at performSyncWorkOnRoot (node_modules/react-dom/cjs/react-dom-client.development.js:18972:7)
+      at flushSyncWorkAcrossRoots_impl (node_modules/react-dom/cjs/react-dom-client.development.js:18814:21)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom-client.development.js:18475:9)
+      at node_modules/react-dom/cjs/react-dom-client.development.js:17923:15
+      at performWorkUntilDeadline (node_modules/scheduler/cjs/scheduler.development.js:45:48)
+      at Timeout.task [as _onTimeout] (node_modules/jsdom/lib/jsdom/browser/Window.js:516:19)
+
+  console.warn
+    An error occurred in the <AppContent> component.
+    
+    Consider adding an error boundary to your tree to customize error handling behavior.
+    Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+      at defaultOnUncaughtError (node_modules/react-dom/cjs/react-dom-client.development.js:9362:15)
+      at logUncaughtError (node_modules/react-dom/cjs/react-dom-client.development.js:9431:11)
+      at runWithFiberInDEV (node_modules/react-dom/cjs/react-dom-client.development.js:874:13)
+      at lane.callback (node_modules/react-dom/cjs/react-dom-client.development.js:9461:9)
+      at callCallback (node_modules/react-dom/cjs/react-dom-client.development.js:7423:16)
+      at commitCallbacks (node_modules/react-dom/cjs/react-dom-client.development.js:7443:11)
+      at runWithFiberInDEV (node_modules/react-dom/cjs/react-dom-client.development.js:874:13)
+      at commitLayoutEffectOnFiber (node_modules/react-dom/cjs/react-dom-client.development.js:14047:15)
+      at flushLayoutEffects (node_modules/react-dom/cjs/react-dom-client.development.js:18138:15)
+      at commitRoot (node_modules/react-dom/cjs/react-dom-client.development.js:17954:9)
+      at commitRootWhenReady (node_modules/react-dom/cjs/react-dom-client.development.js:16824:7)
+      at performWorkOnRoot (node_modules/react-dom/cjs/react-dom-client.development.js:16722:15)
+      at performSyncWorkOnRoot (node_modules/react-dom/cjs/react-dom-client.development.js:18972:7)
+      at flushSyncWorkAcrossRoots_impl (node_modules/react-dom/cjs/react-dom-client.development.js:18814:21)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom-client.development.js:18475:9)
+      at node_modules/react-dom/cjs/react-dom-client.development.js:17923:15
+      at performWorkUntilDeadline (node_modules/scheduler/cjs/scheduler.development.js:45:48)
+      at Timeout.task [as _onTimeout] (node_modules/jsdom/lib/jsdom/browser/Window.js:516:19)
+
+  console.warn
+    An error occurred in the <AppContent> component.
+    
+    Consider adding an error boundary to your tree to customize error handling behavior.
+    Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+      at defaultOnUncaughtError (node_modules/react-dom/cjs/react-dom-client.development.js:9362:15)
+      at logUncaughtError (node_modules/react-dom/cjs/react-dom-client.development.js:9431:11)
+      at runWithFiberInDEV (node_modules/react-dom/cjs/react-dom-client.development.js:874:13)
+      at lane.callback (node_modules/react-dom/cjs/react-dom-client.development.js:9461:9)
+      at callCallback (node_modules/react-dom/cjs/react-dom-client.development.js:7423:16)
+      at commitCallbacks (node_modules/react-dom/cjs/react-dom-client.development.js:7443:11)
+      at runWithFiberInDEV (node_modules/react-dom/cjs/react-dom-client.development.js:874:13)
+      at commitLayoutEffectOnFiber (node_modules/react-dom/cjs/react-dom-client.development.js:14047:15)
+      at flushLayoutEffects (node_modules/react-dom/cjs/react-dom-client.development.js:18138:15)
+      at commitRoot (node_modules/react-dom/cjs/react-dom-client.development.js:17954:9)
+      at commitRootWhenReady (node_modules/react-dom/cjs/react-dom-client.development.js:16824:7)
+      at performWorkOnRoot (node_modules/react-dom/cjs/react-dom-client.development.js:16722:15)
+      at performSyncWorkOnRoot (node_modules/react-dom/cjs/react-dom-client.development.js:18972:7)
+      at flushSyncWorkAcrossRoots_impl (node_modules/react-dom/cjs/react-dom-client.development.js:18814:21)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom-client.development.js:18475:9)
+      at node_modules/react-dom/cjs/react-dom-client.development.js:17923:15
+      at performWorkUntilDeadline (node_modules/scheduler/cjs/scheduler.development.js:45:48)
+      at Timeout.task [as _onTimeout] (node_modules/jsdom/lib/jsdom/browser/Window.js:516:19)
+
+

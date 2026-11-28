@@ -9,7 +9,7 @@ test('admin: every module opens without a JavaScript crash', async ({ page }) =>
   await loginAsAdmin(page);
 
   for (const [section, heading] of [
-    ['dashboard', /dashboard/i],
+    ['dashboard', /resumen del club/i],
     ['reportes', /reportes/i],
     ['revision-financiera', /financiera/i],
     ['usuarios', /gesti[oó]n de usuarios/i],

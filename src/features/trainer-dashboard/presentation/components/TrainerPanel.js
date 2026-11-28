@@ -1,6 +1,7 @@
 import React, { Suspense, lazy, useEffect, useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import PropTypes from 'prop-types';
-import { useLocation } from 'react-router-dom';
+import { useStaffPanelSection } from '../../../../shared/ui/layout/useStaffPanelSection';
 import {
   FaBan,
   FaBookOpen,
@@ -39,38 +40,25 @@ const SectionFallback = () => (
   </div>
 );
 
+const SECTION_ALIASES = new Map([['atletas', 'usuarios']]);
+
 const TrainerPanel = ({ user }) => {
   const { profile, loading } = useUserProfile(user);
-  const location = useLocation();
-  const [activeSection, setActiveSection] = useState('dashboard');
   const [guideOpen, setGuideOpen] = useState(false);
   const [guideChecked, setGuideChecked] = useState(false);
   const UsersIcon = iconRegistry.users;
   const TrainerIcon = iconRegistry.trainer;
 
   const menuItems = useMemo(() => [
-    { id: 'dashboard', guideId: 'trainer-menu-dashboard', icon: <FaChartBar />, label: semanticCatalog.UI_LABELS.dashboard, description: 'Resumen general' },
-    { id: 'usuarios', guideId: 'trainer-menu-usuarios', icon: <UsersIcon />, label: semanticCatalog.UI_LABELS.usersManagementTitle, description: 'Administrar estudiantes' },
-    { id: 'asistencias', guideId: 'trainer-menu-asistencias', icon: <FaCalendar />, label: 'Asistencias', description: 'Registrar asistencias' },
-    { id: 'tests-fisicos', guideId: 'trainer-menu-tests-fisicos', icon: <FaDumbbell />, label: 'Tests Fisicos', description: 'Evaluaciones fisicas' },
-    { id: 'pagos', guideId: 'trainer-menu-pagos', icon: <FaDollarSign />, label: 'Pagos', description: 'Registrar pagos' },
-    { id: 'anuncios', guideId: 'trainer-menu-anuncios', icon: <FaBullhorn />, label: 'Anuncios', description: 'Comunicados y notificaciones' },
-    { id: 'configuracion', guideId: 'trainer-menu-configuracion', icon: <FaCog />, label: 'Configuracion', description: 'Perfil y seguridad' },
+    { id: 'dashboard', icon: <FaChartBar />, label: 'Resumen' },
+    { id: 'usuarios', icon: <UsersIcon />, label: 'Atletas', group: 'Entrenamiento' },
+    { id: 'asistencias', icon: <FaCalendar />, label: 'Asistencias', group: 'Entrenamiento' },
+    { id: 'tests-fisicos', icon: <FaDumbbell />, label: 'Tests físicos', group: 'Entrenamiento' },
+    { id: 'pagos', icon: <FaDollarSign />, label: 'Pagos', group: 'Club y cuenta' },
+    { id: 'anuncios', icon: <FaBullhorn />, label: 'Anuncios', group: 'Club y cuenta' },
+    { id: 'configuracion', icon: <FaCog />, label: 'Mi cuenta', group: 'Club y cuenta' },
   ], []);
-
-  const validSections = useMemo(() => new Set(menuItems.map((item) => item.id)), [menuItems]);
-  const sectionAliasMap = useMemo(() => ({
-    atletas: 'usuarios',
-  }), []);
-
-  useEffect(() => {
-    const requestedSection = new URLSearchParams(location.search).get('section');
-    if (!requestedSection) return;
-    const normalizedSection = sectionAliasMap[requestedSection] || requestedSection;
-    if (validSections.has(normalizedSection)) {
-      setActiveSection(normalizedSection);
-    }
-  }, [location.search, sectionAliasMap, validSections]);
+  const { activeItem, selectSection, hasDirectLink } = useStaffPanelSection(menuItems, SECTION_ALIASES);
 
   useEffect(() => {
     const isTrainerRole = profile?.role === 'entrenador';
@@ -79,10 +67,10 @@ const TrainerPanel = ({ user }) => {
     }
 
     setGuideChecked(true);
-    if (shouldAutoOpenPanelGuide('trainer')) {
+    if (!hasDirectLink && shouldAutoOpenPanelGuide('trainer')) {
       setGuideOpen(true);
     }
-  }, [guideChecked, loading, profile?.role]);
+  }, [guideChecked, hasDirectLink, loading, profile?.role]);
 
   if (loading) {
     return (
@@ -106,12 +94,6 @@ const TrainerPanel = ({ user }) => {
     );
   }
 
-  const handleNavigateToSection = (sectionId) => {
-    const normalizedSection = sectionAliasMap[sectionId] || sectionId;
-    if (!validSections.has(normalizedSection)) return;
-    setActiveSection(normalizedSection);
-  };
-
   const handleGuideSkip = () => {
     markPanelGuideDismissed('trainer');
     setGuideOpen(false);
@@ -123,9 +105,9 @@ const TrainerPanel = ({ user }) => {
   };
 
   const renderActiveSection = () => {
-    switch (activeSection) {
+    switch (activeItem.id) {
       case 'dashboard':
-        return <TrainerDashboard user={user} onNavigateToSection={handleNavigateToSection} />;
+        return <TrainerDashboard onNavigateToSection={selectSection} />;
       case 'usuarios':
         return <UserManagementPanel user={user} userRole="entrenador" />;
       case 'asistencias':
@@ -139,7 +121,7 @@ const TrainerPanel = ({ user }) => {
       case 'configuracion':
         return <ProfileSettings user={user} />;
       default:
-        return <TrainerDashboard user={user} onNavigateToSection={handleNavigateToSection} />;
+        return <TrainerDashboard onNavigateToSection={selectSection} />;
     }
   };
 
@@ -151,15 +133,21 @@ const TrainerPanel = ({ user }) => {
       badgeLabel="ENTRENADOR"
       avatarIcon={<TrainerIcon />}
       menuItems={menuItems}
-      activeSection={activeSection}
-      onSectionChange={setActiveSection}
+      activeSection={activeItem.id}
+      onSectionChange={selectSection}
+      showDescriptions={false}
+      contentClassName="pb-[max(env(safe-area-inset-bottom),5rem)] desktop:pb-6"
       topBar={(
-        <div className="min-w-0">
-          <div className="min-w-0 truncate text-sm leading-5 text-slate-200 mobile:text-base">
-            <span className="font-semibold text-white">{semanticCatalog.PANEL_LABELS.trainer}</span>
-            <span className="mx-2 text-rv-gold/70">&gt;</span>
-            <span className="truncate">{menuItems.find((item) => item.id === activeSection)?.label}</span>
+        <div className="flex items-center justify-between gap-3">
+          <div className="min-w-0">
+            <p className="text-xs font-semibold text-rv-gold">{semanticCatalog.PANEL_LABELS.trainer}</p>
+            <h1 className="mt-0.5 break-words text-lg font-black leading-tight text-white">{activeItem.label}</h1>
           </div>
+          {activeItem.id !== 'configuracion' && (
+            <Link to="?section=configuracion" className="inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-lg border border-white/20 px-2.5 text-xs font-semibold text-white hover:border-rv-gold/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rv-gold mobile:text-sm">
+              <FaCog aria-hidden="true" /> Mi cuenta
+            </Link>
+          )}
         </div>
       )}
     >
@@ -183,7 +171,7 @@ const TrainerPanel = ({ user }) => {
         steps={PANEL_GUIDE_STEPS.trainer}
         onClose={handleGuideSkip}
         onComplete={handleGuideComplete}
-        onSectionChange={handleNavigateToSection}
+        onSectionChange={selectSection}
       />
     </RolePanelLayout>
   );

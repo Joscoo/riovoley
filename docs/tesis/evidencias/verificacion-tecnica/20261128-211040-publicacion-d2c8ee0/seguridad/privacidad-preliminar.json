@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-28T21:14:55.899Z",
+  "filesChecked": 228,
+  "issues": [
+    {
+      "file": "scripts/audit/maintenance/daily-bridge-local.cjs",
+      "type": "CREDENTIAL_PATTERN"
+    },
+    {
+      "file": "tests/unit/storage-refresh-restore.test.cjs",
+      "type": "CREDENTIAL_PATTERN"
+    }
+  ],
+  "knownValuesPublished": false,
+  "scope": "Changed and untracked files; known local values and bounded credential patterns."
+}

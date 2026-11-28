@@ -15,6 +15,23 @@ jest.mock('../../gamification/gamificationService', () => ({
 const { createAuthSessionService } = require('./createAuthSessionService');
 
 describe('createAuthSessionService', () => {
+  it('no solicita la recompensa si el backend del entorno todavía no tiene la RPC', async () => {
+    const previousSetting = process.env.REACT_APP_ENABLE_DAILY_LOGIN_REWARD;
+    process.env.REACT_APP_ENABLE_DAILY_LOGIN_REWARD = 'false';
+    const { gamificationService } = require('../../gamification/gamificationService');
+    gamificationService.registerDailyLoginReward.mockClear();
+
+    try {
+      const data = { user: { id: 'u1' } };
+      const repository = { signInWithPassword: jest.fn().mockResolvedValue(data) };
+      await expect(createAuthSessionService(repository).signIn('demo@riovoley.com', 'secret')).resolves.toBe(data);
+      expect(gamificationService.registerDailyLoginReward).not.toHaveBeenCalled();
+    } finally {
+      if (previousSetting === undefined) delete process.env.REACT_APP_ENABLE_DAILY_LOGIN_REWARD;
+      else process.env.REACT_APP_ENABLE_DAILY_LOGIN_REWARD = previousSetting;
+    }
+  });
+
   it('delega signIn al repositorio', async () => {
     const repository = {
       onAuthStateChange: jest.fn(),

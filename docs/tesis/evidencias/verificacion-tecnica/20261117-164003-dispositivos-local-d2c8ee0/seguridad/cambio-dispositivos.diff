@@ -1,0 +1,208 @@
+diff --git a/src/App.js b/src/App.js
+index 9d3b43c..e47d640 100644
+--- a/src/App.js
++++ b/src/App.js
+@@ -5,6 +5,7 @@ import Navbar from './components/Navbar';
+ import HomePage from './components/HomePage';
+ import { useUserProfile } from './features/auth-profile';
+ import { getCurrentUser } from './config/supabase';
++import { authSessionService } from './features/auth-session/authSessionService';
+ import { ToastProvider } from './contexts/ToastContext';
+ import { useToast } from './contexts/ToastContext';
+ import { mobileDeviceRepository } from './shared/infrastructure/mobile';
+@@ -49,6 +50,8 @@ function AppContent() {
+   const location = useLocation();
+   const previousUserRef = useRef(null);
+   const activePushUserRef = useRef(null);
++  const pendingDeviceRegistrationsRef = useRef(new Set());
++  const logoutInProgressRef = useRef(false);
+   const { info, warning, error: showError } = useToast();
+   const isLandingHomeRoute = location.pathname === '/';
+   const otaDiagnosticsEnabled = process.env.REACT_APP_ENABLE_OTA_DIAGNOSTICS === 'true';
+@@ -92,6 +95,7 @@ function AppContent() {
+   }), [info]);
+ 
+   useEffect(() => {
++    if (logoutInProgressRef.current) return;
+     const previousUser = previousUserRef.current;
+     const nextUserId = user?.id || null;
+     const previousUserId = previousUser?.id || null;
+@@ -104,24 +108,17 @@ function AppContent() {
+       });
+     }
+ 
+-    if (!user?.id && previousUser?.id && pushToken) {
+-      void mobileDeviceRepository.deactivateDeviceToken({
+-        userId: previousUser.id,
+-        deviceToken: pushToken,
+-      }).catch((error) => {
+-        // eslint-disable-next-line no-console
+-        console.error('Error desactivando token push:', error);
+-      });
+-    }
+-
+     if (user?.id && pushToken) {
+-      void mobileDeviceRepository.upsertDeviceToken({
++      const pending = mobileDeviceRepository.upsertDeviceToken({
+         userId: user.id,
+         deviceToken: pushToken,
+       }).catch((error) => {
+         // eslint-disable-next-line no-console
+         console.error('Error registrando token push:', error);
++      }).finally(() => {
++        pendingDeviceRegistrationsRef.current.delete(pending);
+       });
++      pendingDeviceRegistrationsRef.current.add(pending);
+     }
+ 
+     if (!nextUserId && previousUserId) {
+@@ -159,11 +156,29 @@ function AppContent() {
+     });
+   };
+ 
+-  const handleLogout = () => {
+-    startTransition(() => {
+-      setUser(null);
+-      navigate('/');
+-    });
++  const handleLogout = async () => {
++    if (logoutInProgressRef.current) return;
++    logoutInProgressRef.current = true;
++    try {
++      await Promise.allSettled([...pendingDeviceRegistrationsRef.current]);
++      if (user?.id && pushToken) {
++        try {
++          await mobileDeviceRepository.deactivateDeviceToken({ userId: user.id, deviceToken: pushToken });
++        } catch (error) {
++          // A device/API failure must not prevent the user from ending Auth.
++          console.error('Error desactivando token push:', error);
++        }
++      }
++      await authSessionService.signOut();
++      await teardownPushForAuthenticatedUser();
++      startTransition(() => {
++        setPushToken(null);
++        setUser(null);
++        navigate('/');
++      });
++    } finally {
++      logoutInProgressRef.current = false;
++    }
+   };
+ 
+   const handleCheckOtaUpdate = async () => {
+diff --git a/src/components/Navbar.js b/src/components/Navbar.js
+index bebec78..f889d82 100644
+--- a/src/components/Navbar.js
++++ b/src/components/Navbar.js
+@@ -111,9 +111,10 @@ const Navbar = ({ user, userProfile, onLogout }) => {
+ 
+   const handleLogout = async () => {
+     try {
+-      await authSessionService.signOut();
+       if (onLogout) {
+-        onLogout();
++        await onLogout();
++      } else {
++        await authSessionService.signOut();
+       }
+       setMenuOpen(false);
+     } catch (error) {
+diff --git a/supabase/functions/sync-mobile-device/index.ts b/supabase/functions/sync-mobile-device/index.ts
+index 7db1cc4..e196294 100644
+--- a/supabase/functions/sync-mobile-device/index.ts
++++ b/supabase/functions/sync-mobile-device/index.ts
+@@ -75,6 +75,51 @@ serve(async (req) => {
+       }));
+     }
+ 
++    const deviceFields = {
++      platform: String(body?.platform || 'android'),
++      device_token: deviceToken,
++      device_id: deviceId || null,
++      device_name: typeof body?.device_name === 'string' ? body.device_name : null,
++      app_version: typeof body?.app_version === 'string' ? body.app_version : null,
++      notifications_enabled: body?.notifications_enabled !== false,
++      last_seen_at: new Date().toISOString(),
++    };
++
++    const { error: insertError } = await adminClient
++      .from('mobile_device_registrations')
++      .insert({ user_id: user.id, ...deviceFields });
++
++    if (insertError) {
++      if (insertError.code !== '23505') throw insertError;
++
++      // A token conflict never authorizes replacing another active owner.
++      const { data: ownDevice, error: updateError } = await adminClient
++        .from('mobile_device_registrations')
++        .update(deviceFields)
++        .eq('user_id', user.id)
++        .eq('device_token', deviceToken)
++        .select('id')
++        .maybeSingle();
++      if (updateError) throw updateError;
++
++      if (!ownDevice) {
++        // Preserve account switching after the previous owner deactivated it.
++        // The predicate is evaluated by PostgreSQL while locking the row.
++        const { data: inactiveDevice, error: transferError } = await adminClient
++          .from('mobile_device_registrations')
++          .update({ user_id: user.id, ...deviceFields })
++          .eq('device_token', deviceToken)
++          .eq('notifications_enabled', false)
++          .select('id')
++          .maybeSingle();
++        if (transferError) throw transferError;
++        if (!inactiveDevice) {
++          return jsonResponse({ success: false, code: 'DEVICE_OWNERSHIP_CONFLICT',
++            message: 'El dispositivo ya esta activo en otra cuenta.', details: null, data: null }, 409);
++        }
++      }
++    }
++
+     if (deviceId) {
+       const { error: rotationError } = await adminClient
+         .from('mobile_device_registrations')
+@@ -89,25 +134,22 @@ serve(async (req) => {
+       if (rotationError) {
+         throw rotationError;
+       }
+-    }
+ 
+-    const { error } = await adminClient
+-      .from('mobile_device_registrations')
+-      .upsert({
+-        user_id: user.id,
+-        platform: String(body?.platform || 'android'),
+-        device_token: deviceToken,
+-        device_id: deviceId || null,
+-        device_name: typeof body?.device_name === 'string' ? body.device_name : null,
+-        app_version: typeof body?.app_version === 'string' ? body.app_version : null,
+-        notifications_enabled: body?.notifications_enabled !== false,
+-        last_seen_at: new Date().toISOString(),
+-      }, {
+-        onConflict: 'device_token',
+-      });
+-
+-    if (error) {
+-      throw error;
++      if (deviceFields.notifications_enabled) {
++        // Keep activation last: concurrent rotations must not disable both targets.
++        const { data: activeDevice, error: activationError } = await adminClient
++          .from('mobile_device_registrations')
++          .update({ notifications_enabled: true })
++          .eq('user_id', user.id)
++          .eq('device_token', deviceToken)
++          .select('id')
++          .maybeSingle();
++        if (activationError) throw activationError;
++        if (!activeDevice) {
++          return jsonResponse({ success: false, code: 'DEVICE_OWNERSHIP_CONFLICT',
++            message: 'El dispositivo ya esta activo en otra cuenta.', details: null, data: null }, 409);
++        }
++      }
+     }
+ 
+     return jsonResponse(successEnvelope({
+

@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+    "audit",
+    "--json",
+    "--audit-level=low"
+  ],
+  "start": "2026-11-17T17:45:21.815Z",
+  "end": "2026-11-17T17:46:36.401Z",
+  "durationSeconds": 74.586,
+  "exitCode": 1,
+  "signal": null,
+  "cwd": "functions"
+}

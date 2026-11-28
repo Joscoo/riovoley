@@ -1,0 +1,15 @@
+{
+  "observedDate": "2026-11-28",
+  "method": "Supabase MCP execute_sql; BEGIN READ ONLY; catálogo de función, índice, permisos y RLS; COMMIT",
+  "project": "mayvvlkvheagkojunzzb",
+  "rlsXp": true,
+  "rlsLogin": true,
+  "rpcPresent": true,
+  "anonExecute": false,
+  "definitionMd5": "f30f419b054ac984667369c18e294b9d",
+  "securityDefiner": false,
+  "uniqueIndexPresent": true,
+  "authenticatedExecute": true,
+  "institutionalRowsRead": false,
+  "productionChangedByThisCheck": false
+}

@@ -1,0 +1,12 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "scripts/audit/production/build-local-android.cjs"
+  ],
+  "start": "2026-11-17T16:59:42.425Z",
+  "end": "2026-11-17T17:05:47.599Z",
+  "durationSeconds": 365.174,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

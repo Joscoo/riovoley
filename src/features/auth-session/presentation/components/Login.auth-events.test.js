@@ -1,5 +1,6 @@
-import { render, screen, waitFor } from '@testing-library/react';
+import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import Login from './Login';
+import { AuthSessionError } from '../../domain/authSessionError';
 
 const mockNavigate = jest.fn();
 const mockSubscription = { unsubscribe: jest.fn() };
@@ -92,5 +93,21 @@ describe('Login auth events', () => {
       expect(screen.queryByTestId('change-password-modal')).not.toBeInTheDocument();
     });
     expect(mockAuthSessionService.checkFirstLogin).toHaveBeenCalledTimes(1);
+  });
+
+  test.each([
+    ['invalid_credentials', 400, /email o contraseña inválidos/i],
+    ['over_request_rate_limit', 429, /demasiados intentos/i],
+    ['unexpected_failure', 503, /no pudimos iniciar sesión/i],
+  ])('muestra un mensaje acorde al rechazo de Auth %s', async (code, status, feedback) => {
+    mockAuthSessionService.signIn.mockRejectedValueOnce(new AuthSessionError('Error de Auth', { code, status }));
+    render(<Login />);
+
+    fireEvent.change(screen.getByLabelText(/correo/i), { target: { value: 'user@test.com' } });
+    fireEvent.change(screen.getByLabelText(/contraseña/i), { target: { value: 'secret' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Ingresar' }));
+
+    expect(await screen.findByText(feedback)).toBeVisible();
+    expect(mockAuthSessionService.recordLoginAttempt).toHaveBeenCalledWith('user@test.com', false, code);
   });
 });

@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "scripts/audit/maintenance/device-cases.cjs",
+    "red"
+  ],
+  "start": "2026-11-09T16:18:23.594Z",
+  "end": "2026-11-09T16:18:25.203Z",
+  "durationSeconds": 1.609,
+  "exitCode": 1,
+  "signal": null,
+  "cwd": "."
+}

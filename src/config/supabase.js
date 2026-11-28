@@ -6,12 +6,6 @@ const supabaseUrl = process.env.REACT_APP_SUPABASE_URL || '';
 const supabaseAnonKey = process.env.REACT_APP_SUPABASE_ANON_KEY || '';
 const sqlAuditEnabled = process.env.REACT_APP_ENABLE_SQL_AUDIT === 'true';
 
-if (process.env.NODE_ENV === 'development') {
-  console.log('Supabase Config Debug:');
-  console.log('URL:', supabaseUrl ? 'OK' : 'Missing');
-  console.log('Key:', supabaseAnonKey ? 'OK' : 'Missing');
-}
-
 if (!supabaseUrl || !supabaseAnonKey) {
   const errorMsg = `Configuracion de Supabase incompleta:\n- URL: ${supabaseUrl ? 'OK' : 'FALTANTE'}\n- Anon Key: ${supabaseAnonKey ? 'OK' : 'FALTANTE'}\n\nVerifica que el archivo .env.local contenga:\nREACT_APP_SUPABASE_URL=tu-url\nREACT_APP_SUPABASE_ANON_KEY=tu-clave\n\nY reinicia el servidor de desarrollo (npm start).`;
 

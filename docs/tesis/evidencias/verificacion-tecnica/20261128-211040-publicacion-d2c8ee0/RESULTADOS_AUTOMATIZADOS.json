@@ -1,0 +1,133 @@
+{
+  "recordedAt": "2026-11-28T21:24:07.179Z",
+  "context": {
+    "at": "2026-11-28T21:10:40.439Z",
+    "baseCommit": "d2c8ee0836069963f6511fc8aa3471e65193f917",
+    "node": "v24.18.0",
+    "os": "10.0.26300",
+    "branch": "fix/seguridad-local-20261029",
+    "initialStatus": " M .env.example\n M .github/workflows/technical-readiness.yml\n M docs/produccion/RUNBOOK.md\n M scripts/audit/production/run-operational-jest.cjs\n M src/App.js\n M src/components/Navbar.js\n M src/config/supabase.js\n M src/features/admin-dashboard/presentation/components/AdminPanel.js\n M src/features/admin-dashboard/presentation/components/Dashboard.js\n M src/features/auth-session/presentation/components/Login.auth-events.test.js\n M src/features/auth-session/presentation/components/Login.js\n M src/features/auth-session/presentation/createAuthSessionService.js\n M src/features/auth-session/presentation/createAuthSessionService.test.js\n M src/features/gamification/presentation/components/StudentGamificationPanel.js\n M src/features/gamification/presentation/components/StudentGamificationPanel.test.js\n M src/features/student-dashboard/presentation/components/StudentPanel.access.test.js\n M src/features/student-dashboard/presentation/components/StudentPanel.js\n M src/features/student-dashboard/presentation/components/StudentProfileIdentityCard.js\n M src/features/student-dashboard/presentation/components/StudentProfileIdentityCard.test.js\n M src/features/trainer-dashboard/presentation/components/TrainerDashboard.js\n M src/features/trainer-dashboard/presentation/components/TrainerPanel.js\n M src/shared/ui/layout/RolePanelLayout.js\n M src/shared/ui/layout/RoleSidebar.js\n M src/shared/ui/panel-guide/panelGuideContent.js\n M supabase/functions/sync-mobile-device/index.ts\n M tests/e2e/admin.modules-navigation.spec.js\n M tests/e2e/helpers/adminNavigation.js\n M tests/e2e/roles.modules-navigation.spec.js\n M tests/e2e/roles.panels-navigation.smoke.spec.js\n?? docs/superpowers/plans/2026-11-09-device-persistence-production-gate.md\n?? docs/tesis/evidencias/verificacion-tecnica/20261109-161634-dispositivos-local-0bc835b/\n?? docs/tesis/evidencias/verificacion-tecnica/20261117-164003-dispositivos-local-d2c8ee0/\n?? scripts/audit/maintenance/coverage-preload.cjs\n?? scripts/audit/maintenance/daily-bridge-local.cjs\n?? scripts/audit/maintenance/device-cases.cjs\n?? scripts/audit/maintenance/device-context.cjs\n?? scripts/audit/maintenance/device-entry.ts\n?? scripts/audit/maintenance/device-run.cjs\n?? scripts/production/backup-refresh-rehearse.cjs\n?? scripts/production/backup-refresh-restore.cjs\n?? scripts/production/backup-refresh.cjs\n?? scripts/production/backup-refresh.ps1\n?? scripts/production/storage-refresh-restore.cjs\n?? scripts/production/storage-refresh.cjs\n?? src/App.deviceLogout.test.js\n?? src/features/student-dashboard/presentation/studentNavigation.js\n?? src/shared/ui/layout/CategoryBreakdown.js\n?? src/shared/ui/layout/DashboardData.js\n?? src/shared/ui/layout/DashboardViews.js\n?? src/shared/ui/layout/useStaffPanelSection.js\n?? supabase/migrations/20261128164716_claim_daily_login_reward.sql\n?? tests/unit/backup-refresh-rehearse.test.cjs\n?? tests/unit/backup-refresh-restore.test.cjs\n?? tests/unit/backup-refresh.test.cjs\n?? tests/unit/coverage-windows-boundary.test.cjs\n?? tests/unit/storage-refresh-restore.test.cjs\n?? tests/unit/storage-refresh.test.cjs\n",
+    "productionChanged": false,
+    "priorEvidence": "docs/tesis/evidencias/verificacion-tecnica/20261117-164003-dispositivos-local-d2c8ee0"
+  },
+  "jest": {
+    "tests": 446,
+    "passed": 446,
+    "failed": 0,
+    "skipped": 0,
+    "suites": 92,
+    "durationSeconds": 51.577,
+    "evidence": "unitarias/publicacion-jest-final.json",
+    "coverage": {
+      "lines": {
+        "total": 12081,
+        "covered": 5357,
+        "skipped": 0,
+        "pct": 44.34
+      },
+      "statements": {
+        "total": 13342,
+        "covered": 5718,
+        "skipped": 0,
+        "pct": 42.85
+      },
+      "functions": {
+        "total": 3435,
+        "covered": 1297,
+        "skipped": 0,
+        "pct": 37.75
+      },
+      "branches": {
+        "total": 11851,
+        "covered": 4037,
+        "skipped": 0,
+        "pct": 34.06
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": 100
+      }
+    }
+  },
+  "guards": {
+    "executed": 33,
+    "passed": 33,
+    "failed": 0,
+    "skipped": 0,
+    "exitCode": 0,
+    "durationSeconds": 2.83
+  },
+  "contracts": {
+    "executed": 35,
+    "passed": 35,
+    "failed": 0,
+    "skipped": 0,
+    "exitCode": 0,
+    "durationSeconds": 6.79
+  },
+  "audits": [
+    {
+      "tree": "app",
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "dependencies": 1439,
+      "exitCode": 0,
+      "evidence": "seguridad/audit-app.stdout.log"
+    },
+    {
+      "tree": "functions",
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "dependencies": 330,
+      "exitCode": 0,
+      "evidence": "seguridad/audit-functions.stdout.log"
+    },
+    {
+      "tree": "auxiliar",
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "dependencies": 101,
+      "exitCode": 0,
+      "evidence": "seguridad/audit-auxiliar.stdout.log"
+    }
+  ],
+  "metadata": {
+    "observedDate": "2026-11-28",
+    "method": "Supabase MCP execute_sql; BEGIN READ ONLY; catálogo de función, índice, permisos y RLS; COMMIT",
+    "project": "mayvvlkvheagkojunzzb",
+    "rlsXp": true,
+    "rlsLogin": true,
+    "rpcPresent": true,
+    "anonExecute": false,
+    "definitionMd5": "f30f419b054ac984667369c18e294b9d",
+    "securityDefiner": false,
+    "uniqueIndexPresent": true,
+    "authenticatedExecute": true,
+    "institutionalRowsRead": false,
+    "productionChangedByThisCheck": false
+  },
+  "productionReady": false,
+  "productionDeployedByThisCheckpoint": false,
+  "newAndroidBuildExecuted": false,
+  "newRoleE2eExecuted": false
+}

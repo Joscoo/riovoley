@@ -7,7 +7,7 @@ async function loginAsRole(page, role = 'admin') {
     student: { credential: 'STUDENT', route: '/estudiante' },
   }[role];
   await dismissPanelGuide(page, role);
-  await page.goto('/login');
+  await page.goto('/login', { waitUntil: 'domcontentloaded' });
   await page.getByLabel(/correo/i).fill(process.env[`E2E_${credential}_EMAIL`]);
   await page.getByLabel(/contrase|password/i).fill(process.env[`E2E_${credential}_PASSWORD`]);
   await page.locator('form button[type="submit"]').click();
@@ -29,7 +29,7 @@ async function openAdminSection(page, section) {
 
 async function openPanelSection(page, role, section) {
   const selector = `[data-guide-id="${role}-menu-${section}"]:visible`;
-  const toggle = page.getByRole('button', { name: /abrir men[uú] lateral/i });
+  const toggle = page.getByRole('button', { name: 'Abrir secciones del panel' });
   if (await toggle.isVisible()) await toggle.click();
   const button = page.locator(selector);
   await expect(button).toBeVisible();

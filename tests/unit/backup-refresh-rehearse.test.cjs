@@ -1,0 +1,6 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict');
+const rehearsal=require('../../scripts/production/backup-refresh-rehearse.cjs');
+test('original SQL bytes including CRLF and function bodies remain unchanged',()=>{const original=Buffer.from('BEGIN;\r\nCREATE FUNCTION f() RETURNS text AS $$a\r\nb$$ LANGUAGE sql;\r\nCOMMIT;\r\n'),combined=rehearsal.withLocalMaintenance(original);assert.ok(combined.subarray(combined.length-original.length).equals(original));assert.equal(combined.subarray(0,combined.length-original.length).toString().includes('closed-to-clients'),true);});
+test('only fresh rehearsal database identifiers are accepted',()=>{assert.equal(rehearsal.validateDatabaseName('riovoley_refresh_sql_20261117172000_a1b2c3d4'),'riovoley_refresh_sql_20261117172000_a1b2c3d4');for(const name of ['postgres','template1','other','riovoley_refresh_sql_;DROP'])assert.throws(()=>rehearsal.validateDatabaseName(name));});
+test('isolation needs no other clients, no TCP listener, disabled jobs and zero workers',()=>{const good={others:0,listen:'',workers:'0',cron:'off',superuser:true};assert.equal(rehearsal.assertClosedLocalWindow(good),true);for(const [key,value]of [['others',1],['listen','*'],['workers','1'],['cron','on'],['superuser',false]])assert.throws(()=>rehearsal.assertClosedLocalWindow({...good,[key]:value}));});

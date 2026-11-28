@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\WINDOWS\\system32\\cmd.exe",
+    "/d",
+    "/s",
+    "/c",
+    "npm run test:edge-contracts"
+  ],
+  "start": "2026-11-17T16:57:16.082Z",
+  "end": "2026-11-17T16:57:20.922Z",
+  "durationSeconds": 4.84,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}
