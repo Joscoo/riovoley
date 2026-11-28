@@ -121,8 +121,15 @@ const RoleSidebar = ({
 
   const variantFromRole = resolveVariantFromRole(roleLabel) || resolveVariantFromRole(badgeLabel);
   const effectiveVariant = variantFromRole || variant;
+  const isStudent = effectiveVariant === 'student';
   const styles = variantStyles[effectiveVariant] || variantStyles.admin;
   const shouldShowBadge = normalizeRoleToken(roleLabel) !== normalizeRoleToken(badgeLabel);
+  const menuGroups = new Map();
+  menuItems.forEach((item) => {
+    const group = item.group || '';
+    if (!menuGroups.has(group)) menuGroups.set(group, []);
+    menuGroups.get(group).push(item);
+  });
 
   const handleSectionChange = (sectionId) => {
     onSectionChange(sectionId);
@@ -133,16 +140,22 @@ const RoleSidebar = ({
     <>
       <div
         className={cn(
-          'mb-2 flex flex-col items-center gap-3 border-b border-rv-gold/20 px-4 pb-4 text-center desktop:mb-8 desktop:gap-3 desktop:px-6 desktop:pb-6',
+          'mb-2 flex flex-col items-center gap-3 border-b border-rv-gold/20 px-4 pb-4 text-center',
+          isStudent ? 'desktop:mb-8 desktop:px-6 desktop:pb-6' : 'desktop:mb-4 desktop:gap-2',
           collapsed && 'desktop:justify-center'
         )}
       >
-        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-rv-gold/40 bg-gradient-to-br from-rv-gold/20 to-amber-500/30 text-xl text-white shadow-[0_4px_15px_rgba(255,215,0,0.25)] desktop:h-20 desktop:w-20 desktop:text-3xl">
+        <div className={cn(
+          'flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-rv-gold/40 text-xl text-white',
+          isStudent
+            ? 'bg-gradient-to-br from-rv-gold/20 to-amber-500/30 shadow-[0_4px_15px_rgba(255,215,0,0.25)] desktop:h-20 desktop:w-20 desktop:text-3xl'
+            : 'bg-rv-gold/15 desktop:h-14 desktop:w-14 desktop:text-2xl'
+        )}>
           {avatarIcon}
         </div>
         {!collapsed && (
-          <div className={cn('min-w-0 flex-1 desktop:flex-none', effectiveVariant === 'student' && 'w-full')}>
-            <h3 className={cn('m-0 text-base font-semibold text-white desktop:text-[1.3rem]', effectiveVariant === 'student' ? 'break-words' : 'truncate desktop:truncate-none')}>
+          <div className="w-full min-w-0">
+            <h3 className={cn('m-0 break-words text-base font-semibold text-white', isStudent && 'desktop:text-[1.3rem]')}>
               {title}
             </h3>
             <p className={cn('m-0 mt-0.5 text-xs uppercase tracking-[1px] desktop:mt-2 desktop:text-sm', styles.roleLabel)}>
@@ -159,45 +172,53 @@ const RoleSidebar = ({
 
       <div
         className={cn(
-          'flex min-w-0 flex-col items-stretch gap-2 px-1 desktop:gap-2 desktop:px-4',
+          'min-w-0 space-y-3 px-1 desktop:px-4',
           collapsed && 'desktop:items-center desktop:px-3'
         )}
       >
-        {menuItems.map((item) => {
-          const isActive = activeSection === item.id;
+        {Array.from(menuGroups, ([group, items]) => (
+          <div key={group} role={group ? 'group' : undefined} aria-label={group || undefined} className={cn('flex flex-col', isStudent ? 'gap-2' : 'gap-1', collapsed && 'items-center')}>
+            {group && !collapsed && (
+              <p className="mx-3 mb-0.5 border-t border-white/10 pt-2 text-xs font-semibold text-slate-300">{group}</p>
+            )}
+            {items.map((item) => {
+              const isActive = activeSection === item.id;
 
-          return (
-            <button
-              key={item.id}
-              data-guide-id={item.guideId || `${effectiveVariant}-menu-${item.id}`}
-              className={cn(
-                'group inline-flex w-full min-h-[44px] items-center gap-2 rounded-xl border border-transparent px-3 py-2 text-left text-sm font-medium text-white/80 transition-all duration-200',
-                'hover:border-rv-gold/35 hover:bg-rv-gold/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rv-gold/80',
-                'desktop:w-full desktop:gap-3 desktop:px-4 desktop:py-3',
-                collapsed && 'desktop:w-[60px] desktop:justify-center desktop:px-0',
-                isActive && styles.active
-              )}
-              onClick={() => handleSectionChange(item.id)}
-              aria-current={isActive ? 'page' : undefined}
-              title={collapsed ? item.label : undefined}
-              type="button"
-            >
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-base desktop:h-12 desktop:w-12 desktop:text-[1.3rem]">
-                {item.icon}
-              </span>
-              {!collapsed && (
-                <span className="min-w-0 flex-1">
-                  <span className="block truncate text-sm font-semibold desktop:text-base">{item.label}</span>
-                  {showDescriptions && item.description && (
-                    <span className={cn('hidden text-xs text-white/60 desktop:block', isActive && styles.activeDescription)}>
-                      {item.description}
+              return (
+                <button
+                  key={item.id}
+                  data-guide-id={item.guideId || `${effectiveVariant}-menu-${item.id}`}
+                  className={cn(
+                    'group inline-flex w-full min-h-[44px] items-center gap-2 rounded-xl border border-transparent px-3 py-2 text-left text-sm font-medium text-white/80 transition-all duration-200',
+                    'hover:border-rv-gold/35 hover:bg-rv-gold/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rv-gold/80',
+                    isStudent ? 'desktop:gap-3 desktop:px-4 desktop:py-3' : 'gap-1 px-2 py-1',
+                    collapsed && 'desktop:w-[60px] desktop:justify-center desktop:px-0',
+                    isActive && styles.active
+                  )}
+                  onClick={() => handleSectionChange(item.id)}
+                  aria-current={isActive ? 'page' : undefined}
+                  aria-label={collapsed ? item.label : undefined}
+                  title={collapsed ? item.label : undefined}
+                  type="button"
+                >
+                  <span aria-hidden="true" className={cn('flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-base', isStudent && 'desktop:h-12 desktop:w-12 desktop:text-[1.3rem]')}>
+                    {item.icon}
+                  </span>
+                  {!collapsed && (
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-sm font-semibold desktop:text-base">{item.label}</span>
+                      {showDescriptions && item.description && (
+                        <span className={cn('hidden text-xs text-white/60 desktop:block', isActive && styles.activeDescription)}>
+                          {item.description}
+                        </span>
+                      )}
                     </span>
                   )}
-                </span>
-              )}
-            </button>
-          );
-        })}
+                </button>
+              );
+            })}
+          </div>
+        ))}
       </div>
     </>
   );
@@ -208,21 +229,18 @@ const RoleSidebar = ({
         ref={mobileMenuButtonRef}
         type="button"
         onClick={() => setIsMobileOpen(true)}
-        className={cn(
-          'rv-performance-sidebar fixed bottom-[max(env(safe-area-inset-bottom),1rem)] left-4 z-[1001] flex h-12 items-center justify-center rounded-full border border-rv-gold/40 bg-rv-dark/95 text-rv-gold shadow-[0_10px_24px_rgba(0,0,0,0.35)] backdrop-blur-md transition-all duration-200 hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rv-gold/80 desktop:hidden',
-          effectiveVariant === 'student' ? 'gap-2 px-4 text-sm font-semibold' : 'w-12'
-        )}
-        aria-label={effectiveVariant === 'student' ? 'Abrir secciones del panel' : 'Abrir menu lateral'}
+        className="rv-performance-sidebar fixed bottom-[max(env(safe-area-inset-bottom),1rem)] left-4 z-[1001] flex h-12 items-center justify-center gap-2 rounded-full border border-rv-gold/40 bg-rv-dark/95 px-4 text-sm font-semibold text-rv-gold shadow-[0_10px_24px_rgba(0,0,0,0.35)] backdrop-blur-md transition-all duration-200 hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rv-gold/80 desktop:hidden"
+        aria-label="Abrir secciones del panel"
         aria-expanded={isMobileOpen}
       >
         <FaBars aria-hidden="true" />
-        {effectiveVariant === 'student' && 'Secciones'}
+        Secciones
       </button>
 
       <div
         ref={mobileOverlayRef}
         className={cn(
-          'rv-performance-sidebar fixed bottom-0 left-0 right-0 top-[56px] z-[1002] bg-black/60 backdrop-blur-[2px] transition-opacity duration-200 mobile:top-[65px] desktop:hidden',
+          'rv-performance-sidebar fixed bottom-0 left-0 right-0 top-[calc(var(--rv-navbar-height)+env(safe-area-inset-top))] z-[1002] bg-black/60 backdrop-blur-[2px] transition-opacity duration-200 desktop:hidden',
           isMobileOpen ? 'opacity-100' : 'pointer-events-none opacity-0'
         )}
         onClick={() => closeMobileMenu()}
@@ -299,6 +317,7 @@ RoleSidebar.propTypes = {
       id: PropTypes.string.isRequired,
       icon: PropTypes.node.isRequired,
       label: PropTypes.string.isRequired,
+      group: PropTypes.string,
       description: PropTypes.string
     })
   ).isRequired,

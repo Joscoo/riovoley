@@ -22,6 +22,42 @@ for (const [role, credential, sections] of [
   });
 }
 
+for (const [role, credential, category, detail, heading] of [
+  ['admin', 'ADMIN', 'Finanzas', 'Actividad', 'Actividad reciente'],
+  ['trainer', 'TRAINER', 'Entrenamiento', 'Clasificación', 'Clasificación por categoría'],
+]) {
+  test(`${role}: dashboard details and grouped modules stay easy to reach`, async ({ page }) => {
+    test.skip(!process.env[`E2E_${credential}_EMAIL`] || !process.env[`E2E_${credential}_PASSWORD`], `Credentials required for ${role}`);
+    await loginAsRole(page, role);
+
+    const main = page.getByRole('main');
+    const views = main.getByRole('group', { name: 'Vistas del resumen' });
+    await expect(views.getByRole('button', { name: 'Resumen' })).toHaveAttribute('aria-pressed', 'true');
+    await expect(main.getByRole('heading', { name: heading, exact: true })).toHaveCount(0);
+    await views.getByRole('button', { name: 'Categorías' }).click();
+    await expect(main.getByRole('heading', { name: 'Atletas por categoría' })).toBeVisible();
+    await views.getByRole('button', { name: detail }).click();
+    await expect(main.getByRole('heading', { name: heading, exact: true })).toBeVisible();
+
+    await main.getByRole('link', { name: 'Mi cuenta' }).click();
+    await expect(page).toHaveURL(/section=configuracion$/);
+    await expect(main.getByRole('heading', { name: 'Mi cuenta', level: 1 })).toBeVisible();
+    await page.goBack();
+    await expect(views).toBeVisible();
+
+    const toggle = page.getByRole('button', { name: 'Abrir secciones del panel' });
+    if (await toggle.isVisible()) await toggle.click();
+    const group = page.getByRole('group', { name: category, exact: true });
+    const module = role === 'admin' ? 'Pagos' : 'Asistencias';
+    await group.getByRole('button', { name: module, exact: true }).click();
+    const expectedSection = role === 'admin' ? 'pagos' : 'asistencias';
+    await expect(page).toHaveURL(new RegExp(`section=${expectedSection}$`));
+    await expect(main.getByRole('heading', { name: module, level: 1 })).toBeVisible();
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await expect(main.getByRole('heading', { name: module, level: 1 })).toBeVisible();
+  });
+}
+
 test('student: profile, progress and store shortcuts reach their visible destinations', async ({ page }) => {
   test.skip(!process.env.E2E_STUDENT_EMAIL || !process.env.E2E_STUDENT_PASSWORD, 'Credentials required for student');
   await loginAsRole(page, 'student');

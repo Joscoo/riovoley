@@ -70,6 +70,7 @@ RolePanelLayout.propTypes = {
       id: PropTypes.string.isRequired,
       icon: PropTypes.node.isRequired,
       label: PropTypes.string.isRequired,
+      group: PropTypes.string,
       description: PropTypes.string
     })
   ).isRequired,

@@ -8,14 +8,14 @@ const CREDENTIALS = [
     email: process.env.E2E_ADMIN_EMAIL,
     password: process.env.E2E_ADMIN_PASSWORD,
     route: '/admin',
-    expected: /dashboard|gestion de usuarios/i,
+    expected: /resumen del club|gesti[oó]n de usuarios/i,
   },
   {
     name: 'trainer',
     email: process.env.E2E_TRAINER_EMAIL,
     password: process.env.E2E_TRAINER_PASSWORD,
     route: '/entrenador',
-    expected: /panel entrenador|gestion de usuarios|anuncios/i,
+    expected: /resumen de entrenamiento|panel entrenador|anuncios/i,
   },
   {
     name: 'student',
