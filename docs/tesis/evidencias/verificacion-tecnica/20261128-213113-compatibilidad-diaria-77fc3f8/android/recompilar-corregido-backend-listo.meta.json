@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "scripts/audit/production/build-local-android.cjs",
+    "--low-memory"
+  ],
+  "start": "2026-11-29T19:36:41.305Z",
+  "end": "2026-11-29T19:42:26.596Z",
+  "durationSeconds": 345.291,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

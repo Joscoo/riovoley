@@ -1,0 +1,2453 @@
+{
+  "at": "2026-11-29T20:16:43.198Z",
+  "originalsRetainedPrivately": true,
+  "privateCopy": ".e2e-local/evidence-originals/20261129201638-compatibilidad",
+  "scope": "Unpublished terminal/report copies before privacy processing; no test result is rewritten to pass.",
+  "entries": [
+    {
+      "file": "android/aapt.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "android/aapt.stdout.log",
+      "bytes": 5075,
+      "sha256": "546e43bbda9032a9e98393937394a4700e710ff77b63081a7e427c7865f45926"
+    },
+    {
+      "file": "android/actual-aislar-avion.meta.json",
+      "bytes": 387,
+      "sha256": "78cc5847cd83784d699d895b38fbeebae15c1c2ff3b117fec48a4baaad6df580"
+    },
+    {
+      "file": "android/actual-aislar-avion.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/actual-aislar-avion.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/actual-aislar-datos.meta.json",
+      "bytes": 359,
+      "sha256": "6f0d3836a9c4cf4caf83098396ad7e45ac736cbdd1ff0092c38b2e2d76b13394"
+    },
+    {
+      "file": "android/actual-aislar-datos.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/actual-aislar-datos.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/actual-aislar-wifi.meta.json",
+      "bytes": 359,
+      "sha256": "bd92b32abc0d7523c720c0f26b7a14fed701b7bb6e6ff8323f33a031c0352121"
+    },
+    {
+      "file": "android/actual-aislar-wifi.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/actual-aislar-wifi.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/actual-rutas-evaluadas.json",
+      "bytes": 196,
+      "sha256": "f9d9bff7974eeff534b31a54044d85eb109d04a3293d588769281b561bf73782"
+    },
+    {
+      "file": "android/actual-rutas-ipv4.meta.json",
+      "bytes": 381,
+      "sha256": "49848210f43bde7121d49755c67b0e3d3632eeed2143db95f4f7cbfea530b5ff"
+    },
+    {
+      "file": "android/actual-rutas-ipv4.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/actual-rutas-ipv4.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/actual-rutas-ipv6.meta.json",
+      "bytes": 391,
+      "sha256": "2f2ad66c3f046173a5a2e3932acda5c275e2e7126bc74f9e0e3ef482d9f53622"
+    },
+    {
+      "file": "android/actual-rutas-ipv6.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/actual-rutas-ipv6.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/actual-verificar-avion.meta.json",
+      "bytes": 386,
+      "sha256": "460430d7aae34d1f24dada86498b8811053bd91f6c3fb627c853e62b98ccfc7d"
+    },
+    {
+      "file": "android/actual-verificar-avion.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/actual-verificar-avion.stdout.log",
+      "bytes": 4,
+      "sha256": "e25121d10d0bc0bce19d39cc63cfa89e186972b63c621fce4a146eb2b7153640"
+    },
+    {
+      "file": "android/actual-verificar-wifi.meta.json",
+      "bytes": 358,
+      "sha256": "c6f08ab75cabb1257513b1aa0cb232d412f1fff189c1b80b1e1b095fc4ca05eb"
+    },
+    {
+      "file": "android/actual-verificar-wifi.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/actual-verificar-wifi.stdout.log",
+      "bytes": 73,
+      "sha256": "ccfbe4722905cae908ea7a834f43181ced94682a00d987bb95b82eeaf30a8502"
+    },
+    {
+      "file": "android/adb-enlace-loopback-actual.meta.json",
+      "bytes": 409,
+      "sha256": "a7bda758e699716185966dd61413c94f9fb11826d1ffc70eefb5ff3591ebedfe"
+    },
+    {
+      "file": "android/adb-enlace-loopback-actual.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/adb-enlace-loopback-actual.stdout.log",
+      "bytes": 14,
+      "sha256": "ebb3bf36c4db066fbcccb008c970c2154ba62c1c72e634643209d427109d11ff"
+    },
+    {
+      "file": "android/adb-iniciar-loopback-actual.meta.json",
+      "bytes": 342,
+      "sha256": "a44ad7cf3ad3420d32042974fd3a758946101f7f01b2735571a9ed9553d9d623"
+    },
+    {
+      "file": "android/adb-iniciar-loopback-actual.stderr.log",
+      "bytes": 213,
+      "sha256": "a358ef87663635ec1f993d72e25ef02b36cd4b03fed2552d3682f4bbefad17dc"
+    },
+    {
+      "file": "android/adb-iniciar-loopback-actual.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/adb-iniciar-predeterminado-local.meta.json",
+      "bytes": 297,
+      "sha256": "5b7ab2b65c3f9fc36776812564ac6059741da06147cd4238581be17771d6e782"
+    },
+    {
+      "file": "android/adb-iniciar-predeterminado-local.stderr.log",
+      "bytes": 80,
+      "sha256": "4cb131e3e7b4fc58e176cbfb6a38ce90aa7df3b4f593ce3cee494df520c5b9e8"
+    },
+    {
+      "file": "android/adb-iniciar-predeterminado-local.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/apk-local-compilado-1795981346572-098060.json",
+      "bytes": 707,
+      "sha256": "cb0b48d0368ad1ebe670473bfd60d8674cfef24d0e941be7a9b069996f48167e"
+    },
+    {
+      "file": "android/apk-local-compilado.json",
+      "bytes": 707,
+      "sha256": "98373fa9fa842132a65471e8322ec09a2e5435be77e5ab99268c714c9906c610"
+    },
+    {
+      "file": "android/apk-privado-inspeccion-cierre-corregido.json",
+      "bytes": 247,
+      "sha256": "1f1ab548eb0acd576c342046450e0c50f589e70a8d134c5a903b3e5485d3c45e"
+    },
+    {
+      "file": "android/apk-privado-inspeccion-cierre.json",
+      "bytes": 274,
+      "sha256": "16d31b31fd021792b85bc945683806fb66962fa7c38424d4f6b4658b87af2df6"
+    },
+    {
+      "file": "android/arranque-actual-terminal-1795983059044.meta.json",
+      "bytes": 293,
+      "sha256": "dd40e3c86b18557f62cd91cd2cce214f9b717d3ec1d955d1c45d471badf77f4b"
+    },
+    {
+      "file": "android/arranque-actual-terminal-1795983059044.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/arranque-actual-terminal-1795983059044.stdout.log",
+      "bytes": 40,
+      "sha256": "9b6a4d7ba93dae41956dd1d8f27d7811044f8037d2ecfc185b61ee1a7c03df03"
+    },
+    {
+      "file": "android/arranque-actual-terminal.meta.json",
+      "bytes": 292,
+      "sha256": "11b81d380b0a77e69e7e962ac503cfd18e030936e6c20738a57e271ceb25f638"
+    },
+    {
+      "file": "android/arranque-actual-terminal.stderr.log",
+      "bytes": 247,
+      "sha256": "d83c197090207dc341b16f8cdc13a5950a86934ab3fb382e20f7e19f0fb95e94"
+    },
+    {
+      "file": "android/arranque-actual-terminal.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/avd-actual-identidad.meta.json",
+      "bytes": 342,
+      "sha256": "5588f51923564d5f10e80a9a6b70eaace7d523eec32bead07f84b072c2627452"
+    },
+    {
+      "file": "android/avd-actual-identidad.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/avd-actual-identidad.stdout.log",
+      "bytes": 23,
+      "sha256": "2987b75d1a5c800c86cae1b80fec462e969ca7e39b967845e199f5867a8ce840"
+    },
+    {
+      "file": "android/avd-descartable-crear.json",
+      "bytes": 291,
+      "sha256": "172c511c9f055e8e4a7cf258815f47bcd349b785c8b7bb6e253c15e72fe92ca0"
+    },
+    {
+      "file": "android/capacitor-sync.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "android/capacitor-sync.stdout.log",
+      "bytes": 585,
+      "sha256": "1e548535dcece05d1e004ee453b4ddf34131bd56393ed32b00911371be743af2"
+    },
+    {
+      "file": "android/compilar-actual.meta.json",
+      "bytes": 296,
+      "sha256": "b338a205ad87f53afb0f9625ba93aa05842b40e2eb36ad3183d277ba6887d1d7"
+    },
+    {
+      "file": "android/compilar-actual.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/compilar-actual.stdout.log",
+      "bytes": 149,
+      "sha256": "4f6d5172236bd49d20ed40df4bdd8cae50cbda1f7050008f275fd97cfde2ca6c"
+    },
+    {
+      "file": "android/corregido-aapt.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/corregido-aapt.stdout.log",
+      "bytes": 5076,
+      "sha256": "f3df0f44c881799dbc091c775f7bfae397b0897d084829d342d921b0292144c4"
+    },
+    {
+      "file": "android/corregido-capacitor-sync.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/corregido-capacitor-sync.stdout.log",
+      "bytes": 589,
+      "sha256": "b7f2d126ac7f1b2ae3fe6c0332040306a11f8c1bc6d493aa3052e315da85141d"
+    },
+    {
+      "file": "android/corregido-gradle.stderr.log",
+      "bytes": 945,
+      "sha256": "38972e8af5c35de8d13dee872d337eb449ad535f199fcacf6bddc15bcc04cb70"
+    },
+    {
+      "file": "android/corregido-gradle.stdout.log",
+      "bytes": 16482,
+      "sha256": "cbad85e5f0d07af2c7a8f59ad95a6434dfce4e846916a9a2e4706cd2b8da8db1"
+    },
+    {
+      "file": "android/corregido-signature.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/corregido-signature.stdout.log",
+      "bytes": 352,
+      "sha256": "9a944d4f97f52be1b131a52fa2fbfb462695fa4ceabd1ba9da356e043c02c3c2"
+    },
+    {
+      "file": "android/corregido-web-build.stderr.log",
+      "bytes": 172,
+      "sha256": "16b5819dba1acb586582407247df575af3f72f2bb4932f57cf7666ec47bf7f10"
+    },
+    {
+      "file": "android/corregido-web-build.stdout.log",
+      "bytes": 2846,
+      "sha256": "1c5650f27229931252e5c9b6ed0b1259085cd2a83465550642f231ec77afdd33"
+    },
+    {
+      "file": "android/detener-actual-terminal.meta.json",
+      "bytes": 290,
+      "sha256": "06044b1c90ecdeef5516bf6ff7a420372cb468fe2fcd311e2dd4d30ed2425a9a"
+    },
+    {
+      "file": "android/detener-actual-terminal.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/detener-actual-terminal.stdout.log",
+      "bytes": 113,
+      "sha256": "60a1f7c58fc4594c5438f4ca43e43d3849566d929d962060985b016338b9e82d"
+    },
+    {
+      "file": "android/disponibilidad-actual-nativa.meta.json",
+      "bytes": 409,
+      "sha256": "8668f9b86502f03f54e667d9b30d3f6aa2a58ea3912c8e5ddd366a4f2a3d81bc"
+    },
+    {
+      "file": "android/disponibilidad-actual-nativa.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/disponibilidad-actual-nativa.stdout.log",
+      "bytes": 67,
+      "sha256": "b32a4243c436e3d27ee9f5bbc9ebcc79df15adc2ef39eea836c2f4f1a793d2a5"
+    },
+    {
+      "file": "android/disponibilidad-actual.json",
+      "bytes": 167,
+      "sha256": "f2d9284edcd4ccbfad672c19409d271b2d7137cbfa64671f5ccd37e486775d49"
+    },
+    {
+      "file": "android/disponibilidad-actual.meta.json",
+      "bytes": 398,
+      "sha256": "12735d94188acd359c486e1d66a650087c811cc91c2a0a1a08c8a549f31c42cb"
+    },
+    {
+      "file": "android/disponibilidad-actual.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/disponibilidad-actual.stdout.log",
+      "bytes": 125,
+      "sha256": "731d4dee92ddbf3900f40cab0a1d8054fe7826f8fe52a318bc280d1a473ec512"
+    },
+    {
+      "file": "android/dispositivos-disponibles.json",
+      "bytes": 174,
+      "sha256": "e463d7234881f13905c593163a5e6a48922127a6f299b6f690fe9b1172abec19"
+    },
+    {
+      "file": "android/emulador-arranque-1795903500288-96d0a8.json",
+      "bytes": 7605,
+      "sha256": "1fa42d114b94dcc45cb6f8de7eaf23c58045614be920ab04d7bfed2cd61bd84c"
+    },
+    {
+      "file": "android/emulador-arranque-1795983143344-aaaab8.json",
+      "bytes": 3241,
+      "sha256": "27c3f45c0b3baff2ebc8ca7afca2201eb22f3a6ca4a649870754642dfc5aaaf1"
+    },
+    {
+      "file": "android/emulador-arranque.json",
+      "bytes": 4047,
+      "sha256": "58be1ea7de8969767538d46f2bb50a47d6484be8b919ac7f1262d13d3bd88922"
+    },
+    {
+      "file": "android/fuentes-compilacion-corregida.json",
+      "bytes": 76827,
+      "sha256": "58fdfaf1833d22854da6192c42db41fac1d5d922b703f2d3688a0280bc659e6a"
+    },
+    {
+      "file": "android/fuentes-compilacion-integridad.json",
+      "bytes": 287,
+      "sha256": "dda6eba0b142113384902203611c09c67167f7f333a90dd7b7a1f540abefd659"
+    },
+    {
+      "file": "android/gradle.stderr.log",
+      "bytes": 928,
+      "sha256": "ad9630967be5ef574911961ade3ead0ee1335ebe564db185eb62b5148de2d82a"
+    },
+    {
+      "file": "android/gradle.stdout.log",
+      "bytes": 16456,
+      "sha256": "0de0a07c9ad4023bd8f606d4fc163c2c99bd85b4193dd14f920c81e355ca59b5"
+    },
+    {
+      "file": "android/guardas-herramientas-actuales.meta.json",
+      "bytes": 459,
+      "sha256": "6e184e49357d0277ce5b659f99b11ddb00d14212a965c0fde53e1f386984501e"
+    },
+    {
+      "file": "android/guardas-herramientas-actuales.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/guardas-herramientas-actuales.stdout.log",
+      "bytes": 4982,
+      "sha256": "4a5136b9f2f54a528481206ad58d7bbdc307915168d7d66f42b8d116e036e5ab"
+    },
+    {
+      "file": "android/incidencia-backend-detenido.json",
+      "bytes": 313,
+      "sha256": "1ff5c596c98cb56cfef128a25fc1a3eee4634b55b6b2ed3c2cd9bdf03bbd33e8"
+    },
+    {
+      "file": "android/instalar-actual-terminal.meta.json",
+      "bytes": 293,
+      "sha256": "d3ebbf30d3d8c49f4e4394f6d26f57cd9479662e36acdedd8f83216df5ad1072"
+    },
+    {
+      "file": "android/instalar-actual-terminal.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/instalar-actual-terminal.stdout.log",
+      "bytes": 112,
+      "sha256": "f53451c7883b64de2cf2ff6b0eb8972ebcc9de07397bc9353506fe3dde5e4f8b"
+    },
+    {
+      "file": "android/integridad-apk-actual-20261129194404.json",
+      "bytes": 11709,
+      "sha256": "eb2a1f71c68d2fff27e9d1533c3d3dd30f4ecfb797b2a87bd8c3e05e3868fcc6"
+    },
+    {
+      "file": "android/integridad-apk-actual.json",
+      "bytes": 11709,
+      "sha256": "991f0cc8880a70762b2995f98b2b5d1a9ca49fc5be056b06a9a25958608e2986"
+    },
+    {
+      "file": "android/local-aapt.meta-1795981345713-ad3ca5.json",
+      "bytes": 505,
+      "sha256": "3a205c723e54219d8de4ff2ccdf8acdfeb70e2f1e4b2fac1e41e98782999d69e"
+    },
+    {
+      "file": "android/local-aapt.meta.json",
+      "bytes": 507,
+      "sha256": "7b52b5b9aaac3cad6fed09237b498144916cf7d2cf0bf075933e50e827442b04"
+    },
+    {
+      "file": "android/local-capacitor-sync.meta-1795981175399-a47f1a.json",
+      "bytes": 425,
+      "sha256": "98026b589eb5914674becdca4e9e74f4a7aaddedbcb07dfbf97745292465a6f3"
+    },
+    {
+      "file": "android/local-capacitor-sync.meta.json",
+      "bytes": 425,
+      "sha256": "ddaa1498b745cc5f728dd27e6c7159726ad3c357f830136f171d5c84e4eea6fb"
+    },
+    {
+      "file": "android/local-gradle.meta-1795981345173-2c530d.json",
+      "bytes": 498,
+      "sha256": "135299949f622042c703211a5138851863f6a8121915985b864df86cb9da1391"
+    },
+    {
+      "file": "android/local-gradle.meta.json",
+      "bytes": 498,
+      "sha256": "376e4e5ae121d79896c0a660aff571daffcf75ce7af1191ebecded767d65af97"
+    },
+    {
+      "file": "android/local-signature.meta-1795981346497-90e05d.json",
+      "bytes": 553,
+      "sha256": "fbae52157d6455583269c052b78bc493e22c9678d91cf5b67a117a14770ab168"
+    },
+    {
+      "file": "android/local-signature.meta.json",
+      "bytes": 553,
+      "sha256": "dff122ea07c5d7a382204e08a99d0129390800bbf830487dba8aeb4c4e0cec6a"
+    },
+    {
+      "file": "android/local-web-build.meta-1795981163653-14bf87.json",
+      "bytes": 479,
+      "sha256": "31194baba81718925391305fc1b2940dfc09b8ec278b71a58f59944a3d1cd2ef"
+    },
+    {
+      "file": "android/local-web-build.meta.json",
+      "bytes": 479,
+      "sha256": "7ef3ad6e22981f472fd31564b4b16120ec8dcd746a372b3d88292e9fc6cac6d8"
+    },
+    {
+      "file": "android/recompilar-corregido-backend-listo.meta.json",
+      "bytes": 296,
+      "sha256": "5da42ae161c13d344720368fd96d409325682b0907efb03b52306b7d2bbb8342"
+    },
+    {
+      "file": "android/recompilar-corregido-backend-listo.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/recompilar-corregido-backend-listo.stdout.log",
+      "bytes": 149,
+      "sha256": "ca0dfea0c33527fd25ea554daf418d12ec83a0b2932a96435e4f87c1e72a1afc"
+    },
+    {
+      "file": "android/recompilar-corregido.meta.json",
+      "bytes": 305,
+      "sha256": "6a358ac7f27d89e16ddfa023692897f2c8146fc1404b460d1f41a3c6d712f1be"
+    },
+    {
+      "file": "android/recompilar-corregido.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/recompilar-corregido.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/runtime-emulador-detener-1795983305163.meta.json",
+      "bytes": 330,
+      "sha256": "0ff241a591e4e64c6551640796b5b19d3792f60975c7394d4b73481ff878b30b"
+    },
+    {
+      "file": "android/runtime-emulador-detener-1795983305163.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/runtime-emulador-detener-1795983305163.stdout.log",
+      "bytes": 38,
+      "sha256": "15279539b73b12172f33ce5b426af72e9c65bf7de3871b05cf3b041af537ea88"
+    },
+    {
+      "file": "android/runtime-emulador-detener.meta.json",
+      "bytes": 330,
+      "sha256": "19a1a9e267c1dee177112ced209c7565f961fd027230fbad3a6bcdd9bb4d807c"
+    },
+    {
+      "file": "android/runtime-emulador-detener.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/runtime-emulador-detener.stdout.log",
+      "bytes": 38,
+      "sha256": "15279539b73b12172f33ce5b426af72e9c65bf7de3871b05cf3b041af537ea88"
+    },
+    {
+      "file": "android/runtime-instalar-actual-1795983162465.meta.json",
+      "bytes": 470,
+      "sha256": "1803ef4e749ef9650aea77f7c5e04e99caa44c97b67c2f0304c5c21aada7cc63"
+    },
+    {
+      "file": "android/runtime-instalar-actual-1795983162465.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/runtime-instalar-actual-1795983162465.stdout.log",
+      "bytes": 39,
+      "sha256": "bcfda9289b2fcf207474d23cf4ae3b795a0b705794f21e93e117a5119179c61f"
+    },
+    {
+      "file": "android/runtime-instalar-actual.meta.json",
+      "bytes": 470,
+      "sha256": "68442e33adca2b2fcdf85ba6deca0efb8b8c1dee6dbee382821a8f832a994f22"
+    },
+    {
+      "file": "android/runtime-instalar-actual.stderr.log",
+      "bytes": 279,
+      "sha256": "22af8741099b0d6fff1a852c0a1703d8934398dbd0c9b3fc52cfe0b0478344c8"
+    },
+    {
+      "file": "android/runtime-instalar-actual.stdout.log",
+      "bytes": 30,
+      "sha256": "0921e1b9050b7f57c10f5669d8527879647e6a6a97f9926e712f26a911a07400"
+    },
+    {
+      "file": "android/runtime-install-error-1795903229933-a95217.json",
+      "bytes": 175,
+      "sha256": "47d67288fd2286137e933edc323bd8dc9223537e623f38a627d6c15bd4282554"
+    },
+    {
+      "file": "android/runtime-install-error.json",
+      "bytes": 239,
+      "sha256": "43a73ff2704092c448200d1c18ad3057a3f7c0123157be3f8967511231ee1109"
+    },
+    {
+      "file": "android/runtime-launch-error.json",
+      "bytes": 492,
+      "sha256": "e9ec94a8ba083de5be4abdf6cc7119f92b71f54a253130d2b71afc780de6350e"
+    },
+    {
+      "file": "android/runtime-stop-error.json",
+      "bytes": 167,
+      "sha256": "d0991821925f7d76dff9644e996681a1a8a36065b5998cb5832db95d947367c6"
+    },
+    {
+      "file": "android/signature.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "android/signature.stdout.log",
+      "bytes": 351,
+      "sha256": "b9c6879e48d25a9786d2beb8a15738c06edce7d06f2722dd860894618592bd09"
+    },
+    {
+      "file": "android/web-build.stderr.log",
+      "bytes": 171,
+      "sha256": "cfb94751eabd6e307b62d4d710ed7e0f4ff619d14dbb8f8e120834a341afb14c"
+    },
+    {
+      "file": "android/web-build.stdout.log",
+      "bytes": 2845,
+      "sha256": "4a2b54a546be5c4cf869c42c5d7ba7944d6cad9fdda2af5d2201d6feb696fa4a"
+    },
+    {
+      "file": "android/webview-actual-admin.png",
+      "bytes": 77873,
+      "sha256": "584ef94f06b8e39eae5f08aae6a870ad5ad17ea7d35aae8e12e4c775cea30434"
+    },
+    {
+      "file": "android/webview-actual-apk-huella.meta.json",
+      "bytes": 432,
+      "sha256": "653074fd86dfc2810750a5937e1c8c043019050e527a69908db470cc418fea05"
+    },
+    {
+      "file": "android/webview-actual-apk-huella.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-apk-huella.stdout.log",
+      "bytes": 156,
+      "sha256": "9027f18837c5074fe360aa03aea6b3f0ef63adac80cc977fde548245d5d59680"
+    },
+    {
+      "file": "android/webview-actual-apk-ruta.meta.json",
+      "bytes": 366,
+      "sha256": "b6617a359daad5178aef460695d2c05a9e33f5d813ef885d3b8a43dc1dfbc244"
+    },
+    {
+      "file": "android/webview-actual-apk-ruta.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-apk-ruta.stdout.log",
+      "bytes": 98,
+      "sha256": "de0724c5181977995015a758d2ebac220588667ad9e9ea4be812627557779454"
+    },
+    {
+      "file": "android/webview-actual-detener.meta.json",
+      "bytes": 372,
+      "sha256": "271c2d329b5bad0ca654da6c65cde614badcc264d516949f526b7dc538e2fac6"
+    },
+    {
+      "file": "android/webview-actual-detener.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-detener.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-identidad-avd.meta.json",
+      "bytes": 341,
+      "sha256": "1053983787481c9e56bebd7b0496fcfe866ec850fe0a68e9b77725b826023d0b"
+    },
+    {
+      "file": "android/webview-actual-identidad-avd.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-identidad-avd.stdout.log",
+      "bytes": 23,
+      "sha256": "2987b75d1a5c800c86cae1b80fec462e969ca7e39b967845e199f5867a8ce840"
+    },
+    {
+      "file": "android/webview-actual-iniciar.meta.json",
+      "bytes": 391,
+      "sha256": "7b739e8c62cd16b5b6516012e706093ee3c4c5cb7d954c3cf1ad08b3e21385a1"
+    },
+    {
+      "file": "android/webview-actual-iniciar.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-iniciar.stdout.log",
+      "bytes": 58,
+      "sha256": "0990e86a2624a0019f2c561d8e11004b56e2aa43086e47d2ec7e9e85a39185f9"
+    },
+    {
+      "file": "android/webview-actual-notificaciones-fijar.meta.json",
+      "bytes": 445,
+      "sha256": "6c20b4c82135ec355ced4742f190eeebc55261d9434e3692db4f1a4d30e2babc"
+    },
+    {
+      "file": "android/webview-actual-notificaciones-fijar.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-notificaciones-fijar.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-notificaciones-restaurar.meta.json",
+      "bytes": 447,
+      "sha256": "7858b26c62d08bb3cf2b3bbeba33ad361f6304566f032de0391b65e56c2acd5e"
+    },
+    {
+      "file": "android/webview-actual-notificaciones-restaurar.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-notificaciones-restaurar.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-notificaciones-revocar.meta.json",
+      "bytes": 413,
+      "sha256": "226cb6f96de4c1ca38793f94bf77140882f680455f316f4636bbd02532be02d9"
+    },
+    {
+      "file": "android/webview-actual-notificaciones-revocar.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-notificaciones-revocar.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-student.png",
+      "bytes": 85329,
+      "sha256": "f8e3cae8a3ee0cb3cb6560496187c970c922b8a016fe31973827ca7194c1da70"
+    },
+    {
+      "file": "android/webview-actual-terminal.meta.json",
+      "bytes": 292,
+      "sha256": "a825d2b6fefb2bf115d91f9e020a6d5738058bc618e5ca1743adbcd8d657de26"
+    },
+    {
+      "file": "android/webview-actual-terminal.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-terminal.stdout.log",
+      "bytes": 1020,
+      "sha256": "e9258b5cd364582c4722aaee3b0620e2880615037ef077c4ef7244a09b133d08"
+    },
+    {
+      "file": "android/webview-actual-trainer.png",
+      "bytes": 79545,
+      "sha256": "a2d71914633cbff5d13b5e11eaef4c53f53cae03a4e41c4300f5c2406087b27f"
+    },
+    {
+      "file": "android/webview-actual-tunel-retirar.meta.json",
+      "bytes": 355,
+      "sha256": "e29541121e8bf2e0df06fc482389919a944cec7003371a500e358c1acee225a6"
+    },
+    {
+      "file": "android/webview-actual-tunel-retirar.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-tunel-retirar.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-tunel.meta.json",
+      "bytes": 356,
+      "sha256": "f13e6fb51919d95be09dfdf645fd4140175cca6ac551162bbe2b68cbf3cc32cf"
+    },
+    {
+      "file": "android/webview-actual-tunel.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "android/webview-actual-tunel.stdout.log",
+      "bytes": 8,
+      "sha256": "c8799220bef090ddadcdb73bf93730d2296ffcc4e6342ec6c1cd5be6f4706ec0"
+    },
+    {
+      "file": "android/webview-actual.json",
+      "bytes": 33684,
+      "sha256": "a704379691699c67986be6d4cf72badebabf83909ed956603c54abb7e2666eb6"
+    },
+    {
+      "file": "COMANDOS.json",
+      "bytes": 52212,
+      "sha256": "23bfb28019f99849376a8fd047d2d4e74ab4700a6c4a1aeccde25ddbb3c23bd0"
+    },
+    {
+      "file": "compilacion-web/build-actual-para-e2e-1795981443197-571e6d.json",
+      "bytes": 9764,
+      "sha256": "15d2545f506ff29c545061568b299a931c275ff8617343c231e54c9d63ed82fd"
+    },
+    {
+      "file": "compilacion-web/build-actual-para-e2e.json",
+      "bytes": 9691,
+      "sha256": "05c0dd2ef2539272409c8b75e5fdc74bf294b23266223345114c58b9f8897910"
+    },
+    {
+      "file": "CONTEXTO.json",
+      "bytes": 393,
+      "sha256": "0d52732b38ce7a49a85569b5f4b11bd5e3951be4a24c0289bd1177f6df3669f6"
+    },
+    {
+      "file": "CONTINUACION_20261129.json",
+      "bytes": 347,
+      "sha256": "d488814cb3fa26cd03eb6dcf92a694ae5446ad67383538c559ac7b3ddde6425d"
+    },
+    {
+      "file": "e2e/control-public.meta.json",
+      "bytes": 347,
+      "sha256": "9761b5e4f97d9449afdf6be1c8aa6ac0e80944f78dc373401bdaaa27c9544b20"
+    },
+    {
+      "file": "e2e/control-public.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "e2e/control-public.stdout.log",
+      "bytes": 906,
+      "sha256": "d9f9e3f1e131415382d11276bbbad1d50a711c0b2924f1f57a2e31efb3878c1c"
+    },
+    {
+      "file": "e2e/control-roles.meta.json",
+      "bytes": 348,
+      "sha256": "668711cbeef770c952adbb2d156b9be0aece397ffdc7de89d967f0c7a8e308f8"
+    },
+    {
+      "file": "e2e/control-roles.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "e2e/control-roles.stdout.log",
+      "bytes": 906,
+      "sha256": "be1c3795da6eaaa27044050d224ae19c5821b065dfb5f1d93a33efebf57f2757"
+    },
+    {
+      "file": "e2e/diagnostico-fisicos-corregido.meta.json",
+      "bytes": 476,
+      "sha256": "fa289970416581b2aeeb5ac4a77ffd883ec174ac5ab7aa0acaf34ea1a6e75d74"
+    },
+    {
+      "file": "e2e/diagnostico-fisicos-corregido.stderr.log",
+      "bytes": 985,
+      "sha256": "7a808076d7f410f0f516a8e83c565f168a4d8ea98f1797130124bb17b6c44164"
+    },
+    {
+      "file": "e2e/diagnostico-fisicos-corregido.stdout.log",
+      "bytes": 474,
+      "sha256": "7e0bf118f20e112d7bdfa3d253813dfdd55a7404554e5d2b9a2c4f6438241d76"
+    },
+    {
+      "file": "e2e/fisicos-corregidos/artefactos/.last-run.json",
+      "bytes": 45,
+      "sha256": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+    },
+    {
+      "file": "e2e/fisicos-corregidos/html/index.html",
+      "bytes": 529272,
+      "sha256": "742bab75a8408e0c0b10f836c3d8f34c61465a2407574998c48a7cfdef1bb78d"
+    },
+    {
+      "file": "e2e/fisicos-corregidos/resultados.json",
+      "bytes": 8797,
+      "sha256": "0b30f8677823ba8f240c4543b792722c231658d2781432d3994df4185659b687"
+    },
+    {
+      "file": "e2e/motores-observados.json",
+      "bytes": 298,
+      "sha256": "48b38270f70157f88bd897c29c1347b81b35db89df9f16828d35d357b252786c"
+    },
+    {
+      "file": "e2e/publico-actual/artefactos/.last-run.json",
+      "bytes": 45,
+      "sha256": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+    },
+    {
+      "file": "e2e/publico-actual/ejecucion.meta.json",
+      "bytes": 646,
+      "sha256": "7765273f70f46fda405dde9e90a836c88233d6aaba806ae4f5fe79adeab8bb40"
+    },
+    {
+      "file": "e2e/publico-actual/ejecucion.stderr.log",
+      "bytes": 2289,
+      "sha256": "bc337ce3045e3f378600ce8a5c2fccb41fe96eb4990aba2abbb603e278d1061f"
+    },
+    {
+      "file": "e2e/publico-actual/ejecucion.stdout.log",
+      "bytes": 19513,
+      "sha256": "ae6b4fed5c761e199e1063dcb3bfa9251004b6282c0890419fd46b6539dd13d0"
+    },
+    {
+      "file": "e2e/publico-actual/html/index.html",
+      "bytes": 579964,
+      "sha256": "80e458730dd4f09669ab34607a759b1a9645fb452b2079c2a538b147a7593ff5"
+    },
+    {
+      "file": "e2e/publico-actual/resultados.json",
+      "bytes": 149577,
+      "sha256": "71a35008a2af829645fa90805f98dc45d509a6854b98c8d283a0a5190207bbdd"
+    },
+    {
+      "file": "e2e/publico-corregido/artefactos/.last-run.json",
+      "bytes": 45,
+      "sha256": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+    },
+    {
+      "file": "e2e/publico-corregido/ejecucion.meta.json",
+      "bytes": 646,
+      "sha256": "606d512360e0d696479b5c3a721b9f65b8bfc3901a4c3e17e1fb1c84c3aab29e"
+    },
+    {
+      "file": "e2e/publico-corregido/ejecucion.stderr.log",
+      "bytes": 2293,
+      "sha256": "545284bbfe82bc45acb5b14252870d9cdb96f475a5e68a24df5fff65c0937984"
+    },
+    {
+      "file": "e2e/publico-corregido/ejecucion.stdout.log",
+      "bytes": 19538,
+      "sha256": "da3bc333d95589083289d4e412f8d681efc758fc1b8bbc97cdbae741a24882bf"
+    },
+    {
+      "file": "e2e/publico-corregido/html/index.html",
+      "bytes": 578372,
+      "sha256": "001142fc84bb960344271712298a7bc6d73300487168232477c8fbe1c53c601d"
+    },
+    {
+      "file": "e2e/publico-corregido/resultados.json",
+      "bytes": 149571,
+      "sha256": "ea260d9ca0051cacedf2030367e1317c62ef56c9515092b214b7c6a75a67d80c"
+    },
+    {
+      "file": "e2e/publico-corregido.meta.json",
+      "bytes": 350,
+      "sha256": "c7a8c63e3e322451d6ae36e2819212a0b1239cd455f085ec80c39e112301c10d"
+    },
+    {
+      "file": "e2e/publico-corregido.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "e2e/publico-corregido.stdout.log",
+      "bytes": 909,
+      "sha256": "f5a09f7001e49c80cd9ae506a9b8bab1c319747a3bb859af2b943f1427560255"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.last-run.json",
+      "bytes": 1029,
+      "sha256": "b150238830ba14d501bed738a7161ac5dafa875af9c7731e5f6d5fad7580e772"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/0302cb93cebb9d07de90b8ada7dd0655.png",
+      "bytes": 792595,
+      "sha256": "0dae3d85290f616f75a8b8bc04f199f72e1362ed6268b65a062b41bae988c1e7"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/040db761e3a3a645cbd7dd5f79bb37f6.png",
+      "bytes": 591538,
+      "sha256": "ed18b97d1f4a2a897bf4b9e29a0a0737ee86301cb16db899a2814c06d08a81ef"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/0c41b09fc1b9f24fc9f648ce9619ccf4.png",
+      "bytes": 635215,
+      "sha256": "2632b9935fa2e4e6dd8aba0ad693abafd168e7e62dff4fb8887fc5623b9749d3"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/1120dfd209b522ef1be751afce5ed1e1.png",
+      "bytes": 738095,
+      "sha256": "250513b83bc68b14377f58a2dad3f9da9c1754036701199ebbeb50600971ebea"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/2f4cf53847e05e10679c3df965e256c7.png",
+      "bytes": 9567,
+      "sha256": "3ff63d404ead8653b4258b62ef2699c968a91417b86c9de13a79e5494f9dafe4"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/444583a56bb4759b44da8836f312bdec.png",
+      "bytes": 746905,
+      "sha256": "c82decdeffc2c4869ece5d49eea9676654815d0a27282b35653f3935ca179a06"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/77fe7f58ddf879e6a2700b4ca4bafa12.png",
+      "bytes": 726908,
+      "sha256": "bc06ea7a1b4316f93c26b2ee723ab9c9e04d4413bead8f91b03576e61517d057"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/7a7c4657834c31b5669a7b166439538b.png",
+      "bytes": 710219,
+      "sha256": "438b3267e8b96138df3f8441ebdcf644187817cfbdbd4379c75684e60f8deb00"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/7ba5315fea6a86ac68bebc791c82070f.png",
+      "bytes": 620119,
+      "sha256": "c129a2a32f980d49156bc92096eec7f5ac00c0fb899f861c3422b36a33a8e039"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/95e09044ccaad94d5315c08e5a446d9c.png",
+      "bytes": 730336,
+      "sha256": "34d92b125754671ba0f2e29775cd4b8b78aa688e5c32fe792931669dbbd625ae"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/983a072b9e349e81b15ba1e244ec61a2.png",
+      "bytes": 600135,
+      "sha256": "04bec554155c9cac408af741e9016fcddb036c884692acf432c447c37a3d8337"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/ab542ebc9a603f874dfa768205de7f71.png",
+      "bytes": 668863,
+      "sha256": "43f8f5b5b58432f6b308c4e115bb8ec5a31b0358d881725a23c2a6520c0de202"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/b5421efcf9c81b4e2cd74c7910d0f989.png",
+      "bytes": 576532,
+      "sha256": "9c5adfdb63401eb640446222fbf7ea187462839c2d77ed8843de6895d13a9ce6"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/d5f37ab5033794618fc62c116058b6f7.png",
+      "bytes": 554914,
+      "sha256": "04d010e2ebd0d62d56b751f5d046dd36732b54cc379110743c12fb2b6a14891a"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/db6d8ac2ef7f38bd9627628b856e47e8.png",
+      "bytes": 623283,
+      "sha256": "934196a617f38fd0cd1f05a3d55ee2199cfa8816c59e1ec6bb43c336aaded55a"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/.playwright-artifacts-26/e0b9384e55d431d89c92ba0a41d04cff.png",
+      "bytes": 792482,
+      "sha256": "007c631718f7eda3a8f96b8c68cd1407084dc963d228fd697ff78e1f1b0713c3"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.modules-navigation-a-4426e--without-a-JavaScript-crash-mobile-390/error-context.md",
+      "bytes": 29301,
+      "sha256": "0b3304fca89fcc8cbb0933ebcb1d097e52e69e41bc0167c91d78c2c38750e992"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.modules-navigation-a-4426e--without-a-JavaScript-crash-mobile-390/test-failed-1.png",
+      "bytes": 270890,
+      "sha256": "3eb28406ba27ab1120f7b5cc6eda4612d9505498abca01342caff198f6470794"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.modules-navigation-a-4426e--without-a-JavaScript-crash-mobile-430/error-context.md",
+      "bytes": 29301,
+      "sha256": "0b3304fca89fcc8cbb0933ebcb1d097e52e69e41bc0167c91d78c2c38750e992"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.modules-navigation-a-4426e--without-a-JavaScript-crash-mobile-430/test-failed-1.png",
+      "bytes": 294494,
+      "sha256": "23e959b729f1a65e9a7052a41312fa0cd3b65899c03e1f56ace14c4064493121"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.modules-navigation-a-4426e--without-a-JavaScript-crash-tablet-768/error-context.md",
+      "bytes": 28547,
+      "sha256": "ba732493e57bcff1364dde01769eee21aa7d39bb5611332a1ae9070da4944637"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.modules-navigation-a-4426e--without-a-JavaScript-crash-tablet-768/test-failed-1.png",
+      "bytes": 319918,
+      "sha256": "18e630f033e35b2cdac6d7d3780fd0260af1cde87edbacd713b3306e3c4cca7f"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.provisioning-notific-65bbd-g-notifications-entrypoints-desktop-1440/error-context.md",
+      "bytes": 11192,
+      "sha256": "217eda82a874e99288556e8672738f9de5dfd27a29531aa172e8d975d5815ac4"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.provisioning-notific-65bbd-g-notifications-entrypoints-desktop-1440/test-failed-1.png",
+      "bytes": 567911,
+      "sha256": "6adea8335ecc9b127ba4071308511493bab84ad554f1c9132127b36f15dba4c2"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.provisioning-notific-65bbd-g-notifications-entrypoints-mobile-390/error-context.md",
+      "bytes": 10018,
+      "sha256": "c83471156060667811bf8b5979c7b7258ec0b6a772d60309799d4d02d0ecf277"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.provisioning-notific-65bbd-g-notifications-entrypoints-mobile-390/test-failed-1.png",
+      "bytes": 269451,
+      "sha256": "861f6ed8a5847c240c2c62a86d6d469889ba63e95c357739d89b2f69caad49c1"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.provisioning-notific-65bbd-g-notifications-entrypoints-mobile-430/error-context.md",
+      "bytes": 10018,
+      "sha256": "c83471156060667811bf8b5979c7b7258ec0b6a772d60309799d4d02d0ecf277"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.provisioning-notific-65bbd-g-notifications-entrypoints-mobile-430/test-failed-1.png",
+      "bytes": 297660,
+      "sha256": "dc5f496307c7340c2115c4846729b87425db804ccab59b7a0bf4e86a1d7864e0"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.provisioning-notific-65bbd-g-notifications-entrypoints-mobile-480/error-context.md",
+      "bytes": 10375,
+      "sha256": "fab3ef41bb0ac0fdabf12872665e75bc37e72b8c2af5a282c1d486043e11a77c"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.provisioning-notific-65bbd-g-notifications-entrypoints-mobile-480/test-failed-1.png",
+      "bytes": 255432,
+      "sha256": "4590381650d36508361f421f24b367e5bb8c1d95fb86b36d5cb25d25b3853bd1"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.provisioning-notific-65bbd-g-notifications-entrypoints-tablet-768/error-context.md",
+      "bytes": 10324,
+      "sha256": "0bfd6eaaf654a4d69b883b9ce318e2fe668cb7300392a3f5dcd466bf2777874d"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/admin.provisioning-notific-65bbd-g-notifications-entrypoints-tablet-768/test-failed-1.png",
+      "bytes": 393579,
+      "sha256": "0763e8690d7dff5b2804211971d7650da9737dc63f644002b1cfd55af722a547"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/asistencias.guided.review--62551-ias-quick-mode-per-viewport-desktop-1440/asistencias-quick-desktop-1440.png",
+      "bytes": 3841253,
+      "sha256": "dfed23fe5aff6a97ea796b02c83092b2c73b11d943dd091202b31a40c2cf6e72"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/asistencias.guided.review--62551-ias-quick-mode-per-viewport-desktop-1920/asistencias-quick-desktop-1920.png",
+      "bytes": 4880663,
+      "sha256": "cb617fe9edd9f3dc8a5ada95b117048abc671c12e40cbb7b3174db67e46dc549"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/asistencias.guided.review--62551-ias-quick-mode-per-viewport-mobile-390/asistencias-quick-mobile-390.png",
+      "bytes": 53260,
+      "sha256": "976dbc590f29e37fa6bb912870a1dfb2deda43397224cb2ff43b2c8b315bfeb6"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/asistencias.guided.review--62551-ias-quick-mode-per-viewport-mobile-430/asistencias-quick-mobile-430.png",
+      "bytes": 58490,
+      "sha256": "6e391e605ba7a01f2c19f09d53f5cc3307f161b7559fd30d19b5104385c7c19b"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/asistencias.guided.review--62551-ias-quick-mode-per-viewport-mobile-480/asistencias-quick-mobile-480.png",
+      "bytes": 160342,
+      "sha256": "c569ae36023e3b8ab524c6807af7e9ea1a3d592c2fadcc6d70ebeaa104f14cfc"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/asistencias.guided.review--62551-ias-quick-mode-per-viewport-tablet-1024/asistencias-quick-tablet-1024.png",
+      "bytes": 4333257,
+      "sha256": "d001a7b573f9b9b02892c2eb2a18a2d443a8ffad60ebb8ccfaf4b3088f482196"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/asistencias.guided.review--62551-ias-quick-mode-per-viewport-tablet-768/asistencias-quick-tablet-768.png",
+      "bytes": 1623661,
+      "sha256": "92b23287a772e575e5769b25682c4c758ea2fe48a5ee9294df79237449c5dd91"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-mobile-390/error-context.md",
+      "bytes": 12505,
+      "sha256": "7b22c1c5259c68d2f43579a2143a7eb5a47f6d9da60c8dc8aebd89344bfea413"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-mobile-390/test-failed-1.png",
+      "bytes": 269720,
+      "sha256": "60edbea9f1f6e2205a9af3e806cf97f4b77b5edf744f3f5b680abec35f433503"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-mobile-430/error-context.md",
+      "bytes": 12811,
+      "sha256": "7e61c650dfaa4e742e7d89c713901fc610a13a0dc1e5a69a1bb63de5ebfcde45"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-mobile-430/test-failed-1.png",
+      "bytes": 297497,
+      "sha256": "46dcbf6a2c1f8fed737f9c6a385eea0e138d1afe86be1d6a9f678c91fc3c8540"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-mobile-480/error-context.md",
+      "bytes": 12862,
+      "sha256": "ad75ae92af43a7c27ac04a4beeff0774eeac99cb136c2f59e55400e6c932d802"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-mobile-480/test-failed-1.png",
+      "bytes": 244442,
+      "sha256": "e639ce36b19c7477b53a7da95574469de596419d5135fd9d8fe2cf473a80f5c0"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-tablet-768/error-context.md",
+      "bytes": 12505,
+      "sha256": "7b22c1c5259c68d2f43579a2143a7eb5a47f6d9da60c8dc8aebd89344bfea413"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-tablet-768/test-failed-1.png",
+      "bytes": 393848,
+      "sha256": "fbd748028db5425469c322ba1645631c0341503913cdab4c8cf94976c5271aaf"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.physical-t-28525-ltros-orden-limpiar-filtros-tablet-768/error-context.md",
+      "bytes": 43000,
+      "sha256": "91847577c54bfe062181a64c1a84f20e164d74d81f97d521085ef1064f447dfd"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.physical-t-28525-ltros-orden-limpiar-filtros-tablet-768/test-failed-1.png",
+      "bytes": 258638,
+      "sha256": "aa040e5f81486d1b1086d27025f168653bdcb7297c252e66444d127212376e0a"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-mobile-390/error-context.md",
+      "bytes": 11751,
+      "sha256": "7e40f9864c2711d85cd2a2bca67f186fb6d91f7254689e0ba144b0c642e37799"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-mobile-390/test-failed-1.png",
+      "bytes": 269549,
+      "sha256": "cce56638db11b23dcef567e09e3eb1992f33c764185e265b020db1c0123305e8"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-mobile-430/error-context.md",
+      "bytes": 11751,
+      "sha256": "7e40f9864c2711d85cd2a2bca67f186fb6d91f7254689e0ba144b0c642e37799"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-mobile-430/test-failed-1.png",
+      "bytes": 297532,
+      "sha256": "9b7a5f9fafdc983ce278f6f8026cae013f5ba43006bd1e53e3424cee3173d29a"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-mobile-480/error-context.md",
+      "bytes": 12108,
+      "sha256": "bfc117dbacee225929cc010e25da4e7587b87313ed74f86a7e47c14bfb6f5ffe"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-mobile-480/test-failed-1.png",
+      "bytes": 246876,
+      "sha256": "1afaca07ca8e405f5b18208d12c915eb16230d99a7e5823bd6ea85d73eed870b"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-tablet-768/error-context.md",
+      "bytes": 12057,
+      "sha256": "18ab2c8990d3ae143315e9a75ce6dfbc5a97d6ce3950bccfa071a25779b881e0"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-tablet-768/test-failed-1.png",
+      "bytes": 393662,
+      "sha256": "fef551237c03f7f020857f74ce97b8885fd63b433f127e6c85de3ed582398506"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/roles.modules-navigation-t-5817a--without-a-JavaScript-crash-mobile-390/error-context.md",
+      "bytes": 25461,
+      "sha256": "40d218c110fe4d72837b1953c966fdf88839bfadb413eb5fe018cc03229e57f5"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/roles.modules-navigation-t-5817a--without-a-JavaScript-crash-mobile-390/test-failed-1.png",
+      "bytes": 229484,
+      "sha256": "3250c4872b93165acb5c89f9fa664f0efbd8191f66ae6c37a047aacf5404f495"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/roles.modules-navigation-t-5817a--without-a-JavaScript-crash-mobile-430/error-context.md",
+      "bytes": 18648,
+      "sha256": "76348399b4cf59ba0eba62cd84d7b24574189161d19bde1cf794a47428bd46a2"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/roles.modules-navigation-t-5817a--without-a-JavaScript-crash-mobile-430/test-failed-1.png",
+      "bytes": 245895,
+      "sha256": "d77e144676a74962cfe910cae420286d1f63d66e9a89f13fad7c95c101b4c609"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/roles.modules-navigation-t-5817a--without-a-JavaScript-crash-tablet-768/error-context.md",
+      "bytes": 25461,
+      "sha256": "40d218c110fe4d72837b1953c966fdf88839bfadb413eb5fe018cc03229e57f5"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/roles.modules-navigation-t-5817a--without-a-JavaScript-crash-tablet-768/test-failed-1.png",
+      "bytes": 332813,
+      "sha256": "d57186751555207ce033e7b17e2107d2be09867996f71fe7f954c06dbe35a96d"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/roles.panels-navigation.smoke-role-panel-smoke-trainer-desktop-1920/error-context.md",
+      "bytes": 5397,
+      "sha256": "eaf8b66fb878b7b783a8ca2e110e27c15451258d9522079085d5ff7cb0dcd1cd"
+    },
+    {
+      "file": "e2e/roles-actuales/artefactos/roles.panels-navigation.smoke-role-panel-smoke-trainer-desktop-1920/test-failed-1.png",
+      "bytes": 1541910,
+      "sha256": "3b3e704b84431a7bd33231a1ed9a3c2c4717fcf655c63df49e6a1a4cb5b18e92"
+    },
+    {
+      "file": "e2e/roles-actuales/ejecucion.meta.json",
+      "bytes": 974,
+      "sha256": "46521b4ef75538a066d563c453f02365c7f454c4346b1949999bc96e4faf949b"
+    },
+    {
+      "file": "e2e/roles-actuales/ejecucion.stderr.log",
+      "bytes": 8849,
+      "sha256": "4ebf38ad36bfc0d1123b3c85d43272c4840bfc1f1751d5766240beaf2742a1c6"
+    },
+    {
+      "file": "e2e/roles-actuales/ejecucion.stdout.log",
+      "bytes": 84819,
+      "sha256": "baa1e23648614923fd74ceba21b567d15bd55621eb7be2c62f4a8326183d9477"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/0ac35e9f54223334b88140aa595dae7c1f8d4fe4.png",
+      "bytes": 269451,
+      "sha256": "861f6ed8a5847c240c2c62a86d6d469889ba63e95c357739d89b2f69caad49c1"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/16ecf7ad84456876b453abc8e2c51b35d8aa26d8.png",
+      "bytes": 393848,
+      "sha256": "fbd748028db5425469c322ba1645631c0341503913cdab4c8cf94976c5271aaf"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/296d47f460074b3505b0a652dea5aa0780843b45.md",
+      "bytes": 12862,
+      "sha256": "ad75ae92af43a7c27ac04a4beeff0774eeac99cb136c2f59e55400e6c932d802"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/35a44aa8d22f6145cd486dae4fbc1d5dbc57466f.png",
+      "bytes": 269720,
+      "sha256": "60edbea9f1f6e2205a9af3e806cf97f4b77b5edf744f3f5b680abec35f433503"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/3f72e572ffe76484a447f8f2831efe8ea1399882.md",
+      "bytes": 25461,
+      "sha256": "40d218c110fe4d72837b1953c966fdf88839bfadb413eb5fe018cc03229e57f5"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/429735f42f38a7e329d253b9ce391de946e99035.md",
+      "bytes": 11751,
+      "sha256": "7e40f9864c2711d85cd2a2bca67f186fb6d91f7254689e0ba144b0c642e37799"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/43700ee140def3130e2f3d1f5463de058b52c181.md",
+      "bytes": 10375,
+      "sha256": "fab3ef41bb0ac0fdabf12872665e75bc37e72b8c2af5a282c1d486043e11a77c"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/43dfdcaaf5d0f2fb255b3fc6e72c951142172607.md",
+      "bytes": 12108,
+      "sha256": "bfc117dbacee225929cc010e25da4e7587b87313ed74f86a7e47c14bfb6f5ffe"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/4eed50f5d59deab3556179a01cd0ab9923ff9fd1.md",
+      "bytes": 28547,
+      "sha256": "ba732493e57bcff1364dde01769eee21aa7d39bb5611332a1ae9070da4944637"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/50e60304d09bed816c07b23a04f4c2ba9d051475.md",
+      "bytes": 10324,
+      "sha256": "0bfd6eaaf654a4d69b883b9ce318e2fe668cb7300392a3f5dcd466bf2777874d"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/52dd1519dab4049b2e1d77d1bcac16b6e756cf48.png",
+      "bytes": 269549,
+      "sha256": "cce56638db11b23dcef567e09e3eb1992f33c764185e265b020db1c0123305e8"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/5d3b824a1b05c676b6bbd9276c922f1d424fa735.png",
+      "bytes": 567911,
+      "sha256": "6adea8335ecc9b127ba4071308511493bab84ad554f1c9132127b36f15dba4c2"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/600c4508b97cabe01fa7af1421737b8910d80e79.png",
+      "bytes": 332813,
+      "sha256": "d57186751555207ce033e7b17e2107d2be09867996f71fe7f954c06dbe35a96d"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/6a9f153ce88ff0b570bfab25e6a6cc57f8390c93.png",
+      "bytes": 270890,
+      "sha256": "3eb28406ba27ab1120f7b5cc6eda4612d9505498abca01342caff198f6470794"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/7cde393bd2e5f67c54af65f1649abaeb002111e0.md",
+      "bytes": 12505,
+      "sha256": "7b22c1c5259c68d2f43579a2143a7eb5a47f6d9da60c8dc8aebd89344bfea413"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/8454ed8a7de50dcf1e7dab6acb0a042a520e8e85.md",
+      "bytes": 43000,
+      "sha256": "91847577c54bfe062181a64c1a84f20e164d74d81f97d521085ef1064f447dfd"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/9140f006f57f538bf53fb201fe16b2fa40a49277.png",
+      "bytes": 297532,
+      "sha256": "9b7a5f9fafdc983ce278f6f8026cae013f5ba43006bd1e53e3424cee3173d29a"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/927921c59185bbb597e97a85d0b694cca6b4163f.png",
+      "bytes": 229484,
+      "sha256": "3250c4872b93165acb5c89f9fa664f0efbd8191f66ae6c37a047aacf5404f495"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/9a91275d15a149a5ae611f697021bc9c94845aa5.png",
+      "bytes": 255432,
+      "sha256": "4590381650d36508361f421f24b367e5bb8c1d95fb86b36d5cb25d25b3853bd1"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/b08f73b12c524356604e909795f8cf12edcfc913.png",
+      "bytes": 294494,
+      "sha256": "23e959b729f1a65e9a7052a41312fa0cd3b65899c03e1f56ace14c4064493121"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/ca473dbb1a5fe77eafae9795da406f21c4476523.md",
+      "bytes": 18648,
+      "sha256": "76348399b4cf59ba0eba62cd84d7b24574189161d19bde1cf794a47428bd46a2"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/ccf9ffcbd545169617ea794ac8f7d82eff73c921.md",
+      "bytes": 29301,
+      "sha256": "0b3304fca89fcc8cbb0933ebcb1d097e52e69e41bc0167c91d78c2c38750e992"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/cd694a3e939878190300c8f8d01d7e89fc99c032.png",
+      "bytes": 245895,
+      "sha256": "d77e144676a74962cfe910cae420286d1f63d66e9a89f13fad7c95c101b4c609"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/d1161afeec2cf91f2a9ebe2a832acf56f477d537.md",
+      "bytes": 12811,
+      "sha256": "7e61c650dfaa4e742e7d89c713901fc610a13a0dc1e5a69a1bb63de5ebfcde45"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/d1451d852ca8849ec718843b19b555931ce66e5a.md",
+      "bytes": 10018,
+      "sha256": "c83471156060667811bf8b5979c7b7258ec0b6a772d60309799d4d02d0ecf277"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/d53a44583b46254452a070ede9bf820c516dd521.png",
+      "bytes": 319918,
+      "sha256": "18e630f033e35b2cdac6d7d3780fd0260af1cde87edbacd713b3306e3c4cca7f"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/d76177f2abeb04029f78fd80190021175212f7de.md",
+      "bytes": 11192,
+      "sha256": "217eda82a874e99288556e8672738f9de5dfd27a29531aa172e8d975d5815ac4"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/d799cfc03b3c8eed08bc9f7e7703638362a167c1.png",
+      "bytes": 246876,
+      "sha256": "1afaca07ca8e405f5b18208d12c915eb16230d99a7e5823bd6ea85d73eed870b"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/dfe51214d08dee42e77b3d9c36c917c9a9960d90.png",
+      "bytes": 393579,
+      "sha256": "0763e8690d7dff5b2804211971d7650da9737dc63f644002b1cfd55af722a547"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/e00049ecf03b5f916bf70a1ab90510c13330f295.png",
+      "bytes": 297497,
+      "sha256": "46dcbf6a2c1f8fed737f9c6a385eea0e138d1afe86be1d6a9f678c91fc3c8540"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/eab40f20fe87ddca8df38915dcd17595206fb071.png",
+      "bytes": 297660,
+      "sha256": "dc5f496307c7340c2115c4846729b87425db804ccab59b7a0bf4e86a1d7864e0"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/ef8bbc5571a0be1adbc6ad9c04de7f1e19821ea2.png",
+      "bytes": 258638,
+      "sha256": "aa040e5f81486d1b1086d27025f168653bdcb7297c252e66444d127212376e0a"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/f1ee6fada60a6690f01553599be6fdce183a3ea9.png",
+      "bytes": 393662,
+      "sha256": "fef551237c03f7f020857f74ce97b8885fd63b433f127e6c85de3ed582398506"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/f97c20616e91049b0ef906af07478e1ed96a0827.md",
+      "bytes": 12057,
+      "sha256": "18ab2c8990d3ae143315e9a75ce6dfbc5a97d6ce3950bccfa071a25779b881e0"
+    },
+    {
+      "file": "e2e/roles-actuales/html/data/fd09be01a41ca819cca5b72712cf0ed0729d8a31.png",
+      "bytes": 244442,
+      "sha256": "e639ce36b19c7477b53a7da95574469de596419d5135fd9d8fe2cf473a80f5c0"
+    },
+    {
+      "file": "e2e/roles-actuales/html/index.html",
+      "bytes": 760604,
+      "sha256": "e69c6f3cd9553750852fabeefa287538f1b4cb989040d7f8f31ffe31c40e1a71"
+    },
+    {
+      "file": "e2e/roles-actuales/resultados.json",
+      "bytes": 352970,
+      "sha256": "5026873401f7016947b1ea958042eecd91a9ca8f154ff4d95d25aca7071a6a02"
+    },
+    {
+      "file": "e2e/roles-corregidos/artefactos/.last-run.json",
+      "bytes": 45,
+      "sha256": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+    },
+    {
+      "file": "e2e/roles-corregidos/artefactos/asistencias.guided.review--62551-ias-quick-mode-per-viewport-desktop-1440/asistencias-quick-desktop-1440.png",
+      "bytes": 3717314,
+      "sha256": "2c0e529750a70f508624b4d94f513db7b7ed3216beb144227e6996902d44881e"
+    },
+    {
+      "file": "e2e/roles-corregidos/artefactos/asistencias.guided.review--62551-ias-quick-mode-per-viewport-desktop-1920/asistencias-quick-desktop-1920.png",
+      "bytes": 4761067,
+      "sha256": "1e08fff62e251d2772f2aba6837f5e4e44ebe4ae9bbe26966a596ae822b0a5a9"
+    },
+    {
+      "file": "e2e/roles-corregidos/artefactos/asistencias.guided.review--62551-ias-quick-mode-per-viewport-mobile-390/asistencias-quick-mobile-390.png",
+      "bytes": 53164,
+      "sha256": "ba02f1c703aa962eb0e46551519ae8872542673fe0413aa045d70c9bf8e9e96d"
+    },
+    {
+      "file": "e2e/roles-corregidos/artefactos/asistencias.guided.review--62551-ias-quick-mode-per-viewport-mobile-430/asistencias-quick-mobile-430.png",
+      "bytes": 58579,
+      "sha256": "f80ab69c070477f7b68ce09acca3138598d785b8969a581d28ec46270e544571"
+    },
+    {
+      "file": "e2e/roles-corregidos/artefactos/asistencias.guided.review--62551-ias-quick-mode-per-viewport-mobile-480/asistencias-quick-mobile-480.png",
+      "bytes": 162610,
+      "sha256": "ac1943f0e88dbf32bac71b33bf5b9a0957fd1a65811ea0be4a10c69e80234bc3"
+    },
+    {
+      "file": "e2e/roles-corregidos/artefactos/asistencias.guided.review--62551-ias-quick-mode-per-viewport-tablet-1024/asistencias-quick-tablet-1024.png",
+      "bytes": 4373422,
+      "sha256": "8632a9141f89c87a1d2819524dcd5ca3a1e35e503a17010e703ca3e78e99a4f6"
+    },
+    {
+      "file": "e2e/roles-corregidos/artefactos/asistencias.guided.review--62551-ias-quick-mode-per-viewport-tablet-768/asistencias-quick-tablet-768.png",
+      "bytes": 1540319,
+      "sha256": "a927fc92822141a3dc5fcaf116a5cfce9d7547a9bd5cea008dc91bb5e86d43c2"
+    },
+    {
+      "file": "e2e/roles-corregidos/ejecucion.meta.json",
+      "bytes": 976,
+      "sha256": "f0f0f9ab6982737b54ce220058b5116ed03595ecaa586e5f975db64153e5c455"
+    },
+    {
+      "file": "e2e/roles-corregidos/ejecucion.stderr.log",
+      "bytes": 2293,
+      "sha256": "4a817ba11b137a4fbb5dd3fc47187086a4953a5a1f1cd13893c1befb1123b36b"
+    },
+    {
+      "file": "e2e/roles-corregidos/ejecucion.stdout.log",
+      "bytes": 19694,
+      "sha256": "e02da3f95027585915fef2747cee692c100a439fe0efcb8711ff9bf378584aec"
+    },
+    {
+      "file": "e2e/roles-corregidos/html/index.html",
+      "bytes": 750928,
+      "sha256": "b8c485d4486bfa9af2b5ce7f28564ae1867f20653e0248aa62dc94418cca1094"
+    },
+    {
+      "file": "e2e/roles-corregidos/resultados.json",
+      "bytes": 167868,
+      "sha256": "0617c1fd8653262b1a5e720b347da3c6b940b241df463b0cc7c79f9dceaaffef"
+    },
+    {
+      "file": "e2e/roles-corregidos.meta.json",
+      "bytes": 351,
+      "sha256": "896e687cf2f48b31ba647cbbb3d3799082462106793b1e9e6a79a1c2c387df66"
+    },
+    {
+      "file": "e2e/roles-corregidos.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "e2e/roles-corregidos.stdout.log",
+      "bytes": 908,
+      "sha256": "e7acc6a9c072e92e1794f46c2f229e829027d51afe595f1cab6830e659bd91f5"
+    },
+    {
+      "file": "FUENTES_EVALUADAS_FINALES.json",
+      "bytes": 4173,
+      "sha256": "6e75b7431abd576fe651729e3e4927ea05afc9d50969e003defe1cf18553e023"
+    },
+    {
+      "file": "GAMIFICACION_ALCANCE_15.json",
+      "bytes": 9897,
+      "sha256": "440b0d27e4fb389f856b3b910316f515ced1782fabac4f8303b0d8570d6ba21d"
+    },
+    {
+      "file": "INFORME_VERIFICACION_TECNICA.md",
+      "bytes": 14212,
+      "sha256": "c3cd3a7100788a87e2d8fafee4a8e98b82f68a5669907813e4220bf3c35316a3"
+    },
+    {
+      "file": "integracion/aplicar-local.meta.json",
+      "bytes": 285,
+      "sha256": "601f162958614256dc88bb5e3f92596c359883154bb3bd60d6ba340007fe6581"
+    },
+    {
+      "file": "integracion/aplicar-local.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/aplicar-local.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/aplicar-version-revisada.meta.json",
+      "bytes": 285,
+      "sha256": "c31c0f837f1c7a3f3ca8d0a95ed89977b9df54961810aa4173aa5ab1975a08b9"
+    },
+    {
+      "file": "integracion/aplicar-version-revisada.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/aplicar-version-revisada.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/compatibilidad-extended.json",
+      "bytes": 2906,
+      "sha256": "88d5646740fb407e51c32d623e63915653ccb0c213bffdf82a5dfda3e3941ee9"
+    },
+    {
+      "file": "integracion/compatibilidad-final-1795902458983-c14000.json",
+      "bytes": 3363,
+      "sha256": "fdee7e1b258ca1b93fbe9479bcbe6826dea59651f4cb44b86a0655c7d74d8f46"
+    },
+    {
+      "file": "integracion/compatibilidad-final.json",
+      "bytes": 3363,
+      "sha256": "0e05360c1c5e8f143278685341f77d8486f3224155eb167b724400aa22e6c1df"
+    },
+    {
+      "file": "integracion/compatibilidad-green.json",
+      "bytes": 2046,
+      "sha256": "b2bcf7485023277826d36f618a32cc7f9b04891027840c121bb66e3bd5a81660"
+    },
+    {
+      "file": "integracion/compatibilidad-red.json",
+      "bytes": 2486,
+      "sha256": "185696176e62ae9db8ce4de446105d36f6ba054a3de6c032dcfeb40caffeb71a"
+    },
+    {
+      "file": "integracion/compatibilidad-review-1795902181809-abea11.json",
+      "bytes": 3248,
+      "sha256": "3becaa573a55db373554ba3f6ca60d8aab35c321986753c86767eda785bf71b6"
+    },
+    {
+      "file": "integracion/compatibilidad-review.json",
+      "bytes": 3385,
+      "sha256": "a1bbb0b5ddf7e31b4cef7d483d00b87b382ab4e0767761da9a25707788fc5794"
+    },
+    {
+      "file": "integracion/contratos-edge.meta.json",
+      "bytes": 325,
+      "sha256": "ec49c1c240bcf035d3a349249afd17f5a88765828854195da4eeb14d73f6b0d1"
+    },
+    {
+      "file": "integracion/contratos-edge.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/contratos-edge.stdout.log",
+      "bytes": 7449,
+      "sha256": "900c3ecf315bedd9c394925ff5870797bca1e298784049ec5f1c0d9b2c25d55c"
+    },
+    {
+      "file": "integracion/diagnostico-url-larga.json",
+      "bytes": 493,
+      "sha256": "61c4f3ed80c5178e1e6b947835187533336e3c330a2f347b1991e356ca7b94e6"
+    },
+    {
+      "file": "integracion/final.meta.json",
+      "bytes": 286,
+      "sha256": "4ee76d18953e78322901e3323e11a0013664f58ff146874a8ff25a6845b50465"
+    },
+    {
+      "file": "integracion/final.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/final.stdout.log",
+      "bytes": 70,
+      "sha256": "5b503e255dac4c00ab5fdaff21d7ae883c42e04e6a11c8135ce27fc6e9c58eb9"
+    },
+    {
+      "file": "integracion/green-ampliado.meta.json",
+      "bytes": 289,
+      "sha256": "5623bb89c1d1f0661b5ea229d90eeee02c92a2a5ba5f0f1ba02596a9cc545593"
+    },
+    {
+      "file": "integracion/green-ampliado.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/green-ampliado.stdout.log",
+      "bytes": 73,
+      "sha256": "108f672c6b6dca2970379606850a18c546aef20fdabedbf973d4dd5db9389430"
+    },
+    {
+      "file": "integracion/green.meta.json",
+      "bytes": 286,
+      "sha256": "cfda64f2331cbf74487d474b889f29be0bd48665dc9c98c2822b897d27417b02"
+    },
+    {
+      "file": "integracion/green.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/green.stdout.log",
+      "bytes": 70,
+      "sha256": "5240e8ce976d0aa66a32a042f7d4246a77c45a22d5420d258aae11ba59eecbc7"
+    },
+    {
+      "file": "integracion/incidencia-preparacion.json",
+      "bytes": 273,
+      "sha256": "276b2cfc7cbeb4e3080a226dcd4b7be90b8d5204a309342eccac339713eca5dd"
+    },
+    {
+      "file": "integracion/incidencias-retorno-limpieza.json",
+      "bytes": 559,
+      "sha256": "319296cdfe9cfb116222e3f62b6df2a49a423c5d05dad0913b8bce527b05ce70"
+    },
+    {
+      "file": "integracion/limpieza-1795902462490-689ea7.json",
+      "bytes": 308,
+      "sha256": "2a8ad61163f97eb7d983c91b8514127270d3df6a2bdf3695d62ce69253c66835"
+    },
+    {
+      "file": "integracion/limpieza-final-corregida.meta.json",
+      "bytes": 287,
+      "sha256": "246cc8b040ee33148d6bb0db0e6b2427688027cda4bfe2a946e80b1c28011641"
+    },
+    {
+      "file": "integracion/limpieza-final-corregida.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/limpieza-final-corregida.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/limpieza-final.meta.json",
+      "bytes": 287,
+      "sha256": "a7b1ca0cb47df0f1b280a7ffece16db8ef64f2f8de09a204b3c8b08d7f7e7e63"
+    },
+    {
+      "file": "integracion/limpieza-final.stderr.log",
+      "bytes": 50,
+      "sha256": "1f0d8d9dfd3b7d1cae50141d9da88853bdcfdc9dfe7af155d0ebf501e1e3d2f8"
+    },
+    {
+      "file": "integracion/limpieza-final.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/limpieza.json",
+      "bytes": 308,
+      "sha256": "59b8787d1cb25a615eab0b7487a1e98f6d4ff3a15879aa9ab59dbbde17cea07e"
+    },
+    {
+      "file": "integracion/lotes-finales-reales-confirmados.meta.json",
+      "bytes": 273,
+      "sha256": "ba000d1b0829cdc5282ff2c1417aaef7d28324600704964b2bddf5cb65e5c6ad"
+    },
+    {
+      "file": "integracion/lotes-finales-reales-confirmados.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/lotes-finales-reales-confirmados.stdout.log",
+      "bytes": 73,
+      "sha256": "e4338fa27ad79a80eab4a9ccd6f6674c58be5704883516aa63df448e338cf132"
+    },
+    {
+      "file": "integracion/lotes-finales-reales.meta.json",
+      "bytes": 273,
+      "sha256": "3a69be1c96fb3f1caa0b7ebbb943509aa56ca4e1fcded4d58e085950b91db54a"
+    },
+    {
+      "file": "integracion/lotes-finales-reales.stderr.log",
+      "bytes": 416,
+      "sha256": "918fdbebd99356727dfa080bbdc3b805a77cfab67a6017f6d612b0bb177cac4b"
+    },
+    {
+      "file": "integracion/lotes-finales-reales.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/preparacion-1795902414342-5ea479.json",
+      "bytes": 656,
+      "sha256": "aa51550bd63324f6049a3e9653a4564eb3eb575d29e32165503ee0509e17efd1"
+    },
+    {
+      "file": "integracion/preparacion.json",
+      "bytes": 656,
+      "sha256": "ed97991bbb1d26ed36b9a9732e455b9f8081e19943072b63b932c0c20146578b"
+    },
+    {
+      "file": "integracion/preparar.meta.json",
+      "bytes": 285,
+      "sha256": "af5ec7bae7aafe05a19fd1edc531b4859b2aa7eb69012b54049f9353ad9cce51"
+    },
+    {
+      "file": "integracion/preparar.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/preparar.stdout.log",
+      "bytes": 97,
+      "sha256": "3e09160cbcf4904ff780f434a0738b3c18f0f7caf34fb8db02f2381733a490cd"
+    },
+    {
+      "file": "integracion/red.meta.json",
+      "bytes": 284,
+      "sha256": "4151305120261993ebcd74c3c0b8e70848ce4ac2f7c06cf56961a827061d43a3"
+    },
+    {
+      "file": "integracion/red.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/red.stdout.log",
+      "bytes": 1337,
+      "sha256": "43f651161ec56257bb702af804242e16bc29711797e6a2f2dd591e7d67dc0560"
+    },
+    {
+      "file": "integracion/reproduccion-aplicar.meta.json",
+      "bytes": 285,
+      "sha256": "85f2cfacedf0eb529d29aa09a320919a498ddbbcb60cb4c1b4abe5ff3402723f"
+    },
+    {
+      "file": "integracion/reproduccion-aplicar.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/reproduccion-aplicar.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/reproduccion-final.meta.json",
+      "bytes": 286,
+      "sha256": "a7cc9c9b9ef90e51e19c084bf94e8c2afa979143779ed882cba099b60b2cb28d"
+    },
+    {
+      "file": "integracion/reproduccion-final.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/reproduccion-final.stdout.log",
+      "bytes": 70,
+      "sha256": "5b503e255dac4c00ab5fdaff21d7ae883c42e04e6a11c8135ce27fc6e9c58eb9"
+    },
+    {
+      "file": "integracion/reproduccion-limpieza.meta.json",
+      "bytes": 287,
+      "sha256": "720f36ac785ea204355316479b1c5065c7bd7bb14188aeec2c5da57244eee365"
+    },
+    {
+      "file": "integracion/reproduccion-limpieza.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/reproduccion-limpieza.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/reproduccion-preparar.meta.json",
+      "bytes": 285,
+      "sha256": "494a748cf6f9315c28d52052770a35ab17295203a55be78acf54a647f4028439"
+    },
+    {
+      "file": "integracion/reproduccion-preparar.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/reproduccion-preparar.stdout.log",
+      "bytes": 97,
+      "sha256": "ab426ddf99f22d15d63386a87c9625d29bb3153d7853b3d5d58ac023f9cc09b3"
+    },
+    {
+      "file": "integracion/reproduccion-retorno.meta.json",
+      "bytes": 288,
+      "sha256": "7030b334d7697350446c7b76b06555f5f5a700e22c10058975b75d9db23f3e24"
+    },
+    {
+      "file": "integracion/reproduccion-retorno.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/reproduccion-retorno.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/retornar-primera-version.meta.json",
+      "bytes": 288,
+      "sha256": "08b27676b04f13621493ddb771a1b3b66bd0e342e5ecd1bb4d179d2f6dfc895b"
+    },
+    {
+      "file": "integracion/retornar-primera-version.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/retornar-primera-version.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/retorno-1795902327066-432d57.json",
+      "bytes": 399,
+      "sha256": "fa308a9a1f07acc1792cd6b0a241c1cbc1427705a60e6e8932df5d05b400a775"
+    },
+    {
+      "file": "integracion/retorno-1795902460499-c80517.json",
+      "bytes": 399,
+      "sha256": "da081cebda7016a603b540aae0cf43e0d76f5251659efcd12ab7cf150b7408b9"
+    },
+    {
+      "file": "integracion/retorno-final-corregido.meta.json",
+      "bytes": 288,
+      "sha256": "9a6b7345db2cd929982b0af714c2efd926cb04431847dad30669053291d5429e"
+    },
+    {
+      "file": "integracion/retorno-final-corregido.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/retorno-final-corregido.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/retorno-final.meta.json",
+      "bytes": 288,
+      "sha256": "18dd5dc86b975f1e22f2cd50e84281c426c3eb66b20514990d7c8e5552f4e744"
+    },
+    {
+      "file": "integracion/retorno-final.stderr.log",
+      "bytes": 149,
+      "sha256": "94e6e78b554d20de7b61d1bef51e506688627b2852b55d37d25054cf833b82ee"
+    },
+    {
+      "file": "integracion/retorno-final.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/retorno.json",
+      "bytes": 399,
+      "sha256": "b81d41702d95d700dc575d8ac6dd028a117cd5cf31546ede968d991b0e0f4a8a"
+    },
+    {
+      "file": "integracion/review-green.meta.json",
+      "bytes": 287,
+      "sha256": "13e7b8bda6ee64b3395cbdc1f96f93058569e2227150aea4a22dc54a19a5a504"
+    },
+    {
+      "file": "integracion/review-green.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/review-green.stdout.log",
+      "bytes": 71,
+      "sha256": "a77d6b1eabe2e87cdd5ae5ac998428ddfc3503c39393bcf29ca55d7daa8e4a8e"
+    },
+    {
+      "file": "integracion/review-red.meta.json",
+      "bytes": 287,
+      "sha256": "a1c106ff16932f8e89f628aa9099829a9382928e73b1c7e011fbce529960c014"
+    },
+    {
+      "file": "integracion/review-red.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "integracion/review-red.stdout.log",
+      "bytes": 362,
+      "sha256": "264990b4a0f5712ffa99dbc0909a6c8dc361a1809d141e9206a8d26cb769df49"
+    },
+    {
+      "file": "integracion/sql-aplicado-1795902151861-d25668.json",
+      "bytes": 188,
+      "sha256": "95a3b0eca5e17c55a09c568273ff8b74159aa4b2a417f66edb0d4d96bdb9ee8c"
+    },
+    {
+      "file": "integracion/sql-aplicado-1795902417221-51d080.json",
+      "bytes": 188,
+      "sha256": "95a3b0eca5e17c55a09c568273ff8b74159aa4b2a417f66edb0d4d96bdb9ee8c"
+    },
+    {
+      "file": "integracion/sql-aplicado.json",
+      "bytes": 188,
+      "sha256": "61512b91e31517f3d2cbd8fdf909601bbea376b9a53665cf7e70d7b4e785ba7a"
+    },
+    {
+      "file": "integracion/url-larga-green-real-1795981450513-c77754.json",
+      "bytes": 772,
+      "sha256": "b77677743f4da22d9e0f7ea4e800c04755980edcf45ff14aa9ff96fcd45760a4"
+    },
+    {
+      "file": "integracion/url-larga-green-real.json",
+      "bytes": 772,
+      "sha256": "06cc238f5c63606c38b28d0d1e1517746e97ee91b4cfa6ccdc67a97983286b42"
+    },
+    {
+      "file": "MATRIZ_VERIFICACIONES_TESIS.md",
+      "bytes": 5649,
+      "sha256": "d318f6dd6ce92124420c0fe2581b8ac36c62bc07f767388600e1835f336ab4de"
+    },
+    {
+      "file": "PENDIENTES_PRODUCCION.md",
+      "bytes": 2480,
+      "sha256": "35bc79364b7738da11af2e78b3599fb6eda0d86c809c46aa39bd589c76148760"
+    },
+    {
+      "file": "RESULTADOS_AUTOMATIZADOS.json",
+      "bytes": 65861,
+      "sha256": "49001cc269f245db7fdc7700bbb3333f505cbdd4fc931e6f384e0d6830bbb96d"
+    },
+    {
+      "file": "RESULTADOS_PARA_TESIS_4_5.md",
+      "bytes": 2070,
+      "sha256": "45bbda84230fe9974736081e266ace0f161ff8b8633e8bf616d939314fd9b7f5"
+    },
+    {
+      "file": "seguridad/antes-integracion-main.json",
+      "bytes": 109844,
+      "sha256": "60122c45ba75c7f9a240b18b22527c8a59d9b11f982ca6256d3ffee28783df0c"
+    },
+    {
+      "file": "seguridad/avisos-produccion.json",
+      "bytes": 1561,
+      "sha256": "d3b11013da2ce5a3ef2fe32854e850b84ce48aebb95f4f10850d8802ab2d059e"
+    },
+    {
+      "file": "seguridad/catalogo-diario-produccion.json",
+      "bytes": 2903,
+      "sha256": "24002001653d1d6ea389bb3f859c27e3dc62655dc9427c769fe05cc226a212fd"
+    },
+    {
+      "file": "seguridad/dependencias-auxiliar.json",
+      "bytes": 379,
+      "sha256": "8a5db75382502f124ba92260a9a20eda99ac218e61b704e32066de49748641dd"
+    },
+    {
+      "file": "seguridad/dependencias-functions.json",
+      "bytes": 382,
+      "sha256": "f1d774931aa21e4067d242fdbdcce2ad41946c957a7c5c07b4e207d470ef47bf"
+    },
+    {
+      "file": "seguridad/dependencias-principal.json",
+      "bytes": 383,
+      "sha256": "a7b0aa69866ea92543d31f668e967a938b5277e0a143c9b79ecb0a5d92386c03"
+    },
+    {
+      "file": "seguridad/herramientas-entornos.json",
+      "bytes": 1038,
+      "sha256": "c5e67ba7963b7bdd7dfb433950a4e5abfd39ba228198bf6e51d251674f7e07cc"
+    },
+    {
+      "file": "seguridad/integracion-main.json",
+      "bytes": 628,
+      "sha256": "fcfa81061564bbd506148864f9aa148c8758296a09520a3a12e4ad1da4c7badd"
+    },
+    {
+      "file": "seguridad/npm-audit-auxiliar.meta.json",
+      "bytes": 282,
+      "sha256": "77f657824925d59a6a72cde6c17158da046e0e108acab1d358ec0bca42a5e522"
+    },
+    {
+      "file": "seguridad/npm-audit-auxiliar.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "seguridad/npm-audit-auxiliar.stdout.log",
+      "bytes": 362,
+      "sha256": "e2cdd1f35ea01d633ce6cb248f2627d120097364ab272d8b13543dec89722f65"
+    },
+    {
+      "file": "seguridad/npm-audit-functions.meta.json",
+      "bytes": 283,
+      "sha256": "4e54251007e1fb85f04b42376484f52b21b1269cf6f3e77f082a23347b7d2998"
+    },
+    {
+      "file": "seguridad/npm-audit-functions.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "seguridad/npm-audit-functions.stdout.log",
+      "bytes": 365,
+      "sha256": "36ecb6e347afd1bfa20df891f9041ed14d23fd56172595b8639b9d66daa87268"
+    },
+    {
+      "file": "seguridad/npm-audit-principal.meta.json",
+      "bytes": 275,
+      "sha256": "ce450e30b82056f65120493651a8073a7ae6d24ce2bc0bec77d243b1adc57d33"
+    },
+    {
+      "file": "seguridad/npm-audit-principal.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "seguridad/npm-audit-principal.stdout.log",
+      "bytes": 366,
+      "sha256": "ae71244005570cf2d111590643078340622e91fefc43bc61402495c2182d8114"
+    },
+    {
+      "file": "seguridad/produccion-lectura-20261129.json",
+      "bytes": 1798,
+      "sha256": "b6b8cecb58d2ac2f0117a66edf2dbf75ff31f7434dda01392606f92403c7d5f5"
+    },
+    {
+      "file": "seguridad/vercel-produccion-20261129.json",
+      "bytes": 1016,
+      "sha256": "fbb9d85adf3155ba6ecc1309bdc524036a6936077913408b194a7710a84591d5"
+    },
+    {
+      "file": "TRAZABILIDAD_AUTOMATIZADA.json",
+      "bytes": 2420,
+      "sha256": "b24dfd6a88943b72018744f572c8300934591532aa3f3b073560ff71495d0e59"
+    },
+    {
+      "file": "unitarias/casos-jest-finales.json",
+      "bytes": 75955,
+      "sha256": "f34bd16a868372241d08820704fc0311b05c7d28c6dcea02e56beabf1a028017"
+    },
+    {
+      "file": "unitarias/claves-largas-red-api.json",
+      "bytes": 282,
+      "sha256": "fe6b38a691d2c53d65415818a3d74c65d7b143074c1f983873a923d477cd4fc1"
+    },
+    {
+      "file": "unitarias/claves-largas-red.json",
+      "bytes": 4517,
+      "sha256": "e2f8634d9a25c89ff7d56ff4ba806e9d8f91befcb1a60fd89f73342dc621ae1c"
+    },
+    {
+      "file": "unitarias/claves-largas-red.meta.json",
+      "bytes": 367,
+      "sha256": "0124aaa424a20913cb7e3664f6a7b2404201cdea11c78b1ed50628b615c2d257"
+    },
+    {
+      "file": "unitarias/claves-largas-red.stderr.log",
+      "bytes": 1676,
+      "sha256": "098c0df19efff98d3411699757343ef16003f5cf71a7749c6da15a62115f3b44"
+    },
+    {
+      "file": "unitarias/claves-largas-red.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "unitarias/cobertura-jest-final-auditoria/coverage-summary.json",
+      "bytes": 91641,
+      "sha256": "99660cdc3c44db339790281a3fa193ffa81eb653671620ce7c30dcb91e876d34"
+    },
+    {
+      "file": "unitarias/cobertura-jest-final-correcciones/coverage-summary.json",
+      "bytes": 91637,
+      "sha256": "09e909401620d4abbdee73e26e93e4db727a6ee31fe9e6b53ac7b2fab20f65f2"
+    },
+    {
+      "file": "unitarias/cobertura-jest-final-lotes/coverage-summary.json",
+      "bytes": 91637,
+      "sha256": "78dc7ebe5fcc56685548173322253cea0f3d5bb98435472689609dfd568954a9"
+    },
+    {
+      "file": "unitarias/cobertura-jest-integrado-main/coverage-summary.json",
+      "bytes": 91641,
+      "sha256": "99660cdc3c44db339790281a3fa193ffa81eb653671620ce7c30dcb91e876d34"
+    },
+    {
+      "file": "unitarias/inbox-red-api.json",
+      "bytes": 283,
+      "sha256": "543a4921a9d1258db8253c585b9925bbe895ad1d8828ba38779eabfd32193cef"
+    },
+    {
+      "file": "unitarias/inbox-red.json",
+      "bytes": 4185,
+      "sha256": "9c310c073771138542ae6fdbe1daa6e47c529adc7f7b493f878bdbca0bf1e074"
+    },
+    {
+      "file": "unitarias/inbox-red.meta.json",
+      "bytes": 361,
+      "sha256": "812250ecf39bc4d874daa6594dcb9e20e198fd35fc21d62bb9e70d220b4a54ec"
+    },
+    {
+      "file": "unitarias/inbox-red.stderr.log",
+      "bytes": 1597,
+      "sha256": "1d17de7ef295913b938cc80ca102a8be49e68f6dfac95347936c575f05b7f6f8"
+    },
+    {
+      "file": "unitarias/inbox-red.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "unitarias/incidencia-arranque-jest.json",
+      "bytes": 352,
+      "sha256": "ae0ed5dc03d8181ef52c6be0de2fe59958ef8224504c000233e22a47bfaf1179"
+    },
+    {
+      "file": "unitarias/jest-final-auditoria-api.json",
+      "bytes": 288,
+      "sha256": "97a63e75d1266885ca67651487fcebd4e9bc0b5ec64aafd67950f7df4234804d"
+    },
+    {
+      "file": "unitarias/jest-final-auditoria.json",
+      "bytes": 9592639,
+      "sha256": "ca8b0eaa637a882d32610b32d56766aa72e5fd9c3dc726c12e51de00cb6c4138"
+    },
+    {
+      "file": "unitarias/jest-final-auditoria.meta.json",
+      "bytes": 301,
+      "sha256": "905edaa755615318bebb367f355c20893af8308f357b24b56c9ce1b38f068cfb"
+    },
+    {
+      "file": "unitarias/jest-final-auditoria.stderr.log",
+      "bytes": 7455,
+      "sha256": "cc015b311ec9264d72cee4bae5aa1473fb31d434d9b994e199f97d260a70c191"
+    },
+    {
+      "file": "unitarias/jest-final-auditoria.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "unitarias/jest-final-correcciones-api.json",
+      "bytes": 288,
+      "sha256": "54e86a24bdf8ea2c885f07e2dcc054b338b3057440ae813fdb02d1f496584d6a"
+    },
+    {
+      "file": "unitarias/jest-final-correcciones.json",
+      "bytes": 9584829,
+      "sha256": "49c13dbcdc7c70b2070ff735567176fbbd99a1bbe90ebde2b1d6079377ec86e8"
+    },
+    {
+      "file": "unitarias/jest-final-correcciones.meta.json",
+      "bytes": 304,
+      "sha256": "b8c0643b7f219fd18ffc961a3747d3ba3d6af762831db6c27ea926dab97b274f"
+    },
+    {
+      "file": "unitarias/jest-final-correcciones.stderr.log",
+      "bytes": 7466,
+      "sha256": "43c96c452c7fdb114a90c80463ea57d95ec04a78c42706816359561bceadfb9a"
+    },
+    {
+      "file": "unitarias/jest-final-correcciones.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "unitarias/jest-final-lotes-api.json",
+      "bytes": 288,
+      "sha256": "6168ccf50c81f91695d7a08605d2c77d87c75f8866d54436cce4761f4f61b55d"
+    },
+    {
+      "file": "unitarias/jest-final-lotes.json",
+      "bytes": 9588294,
+      "sha256": "5e8259e2d4bacd1085e96df6e432bf25197fbc12266cb56059924b3d9209f817"
+    },
+    {
+      "file": "unitarias/jest-final-lotes.meta.json",
+      "bytes": 296,
+      "sha256": "260482760544dd48e129c98b2c70beea3285d242cd0455af8237fa6adbd5c4cc"
+    },
+    {
+      "file": "unitarias/jest-final-lotes.stderr.log",
+      "bytes": 7455,
+      "sha256": "9c3570aba34c431f83901437385339d3c14886c982e90e783b8f21e3c6ed3c8d"
+    },
+    {
+      "file": "unitarias/jest-final-lotes.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "unitarias/jest-integrado-main-api.json",
+      "bytes": 607,
+      "sha256": "f87e23cde369ad6094527335462ff38c4923387fb3d7ef1bb4186142232afcd9"
+    },
+    {
+      "file": "unitarias/jest-integrado-main-terminal.meta.json",
+      "bytes": 436,
+      "sha256": "75e65d8e7353a63ae06b467cf3dc500be3b9528e1e16e38fd83ba443792d08de"
+    },
+    {
+      "file": "unitarias/jest-integrado-main-terminal.stderr.log",
+      "bytes": 7477,
+      "sha256": "d9111715390ecfbfab7693e753e0f85ebbc9da06ff6d145a6fef1b665db25c26"
+    },
+    {
+      "file": "unitarias/jest-integrado-main-terminal.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "unitarias/jest-integrado-main.json",
+      "bytes": 9593043,
+      "sha256": "9f42b319484d006ad20e9a355153ee410c37aa28681cc552e562930c9a939e31"
+    },
+    {
+      "file": "unitarias/url-green-api.json",
+      "bytes": 282,
+      "sha256": "3ef0672a03a36cf5feb5b5e846c020065e43a5fba5b871fcfbe819f81ada88b2"
+    },
+    {
+      "file": "unitarias/url-green.json",
+      "bytes": 4749,
+      "sha256": "c9af0f70db6229fab4fd45349deb937e631ff74d8b0849b14968e47a89a0bc7c"
+    },
+    {
+      "file": "unitarias/url-green.meta.json",
+      "bytes": 462,
+      "sha256": "a442c844a0efdc3de5eddcffa2335880d08d43849a1ebcf773f0a647ea5814e5"
+    },
+    {
+      "file": "unitarias/url-green.stderr.log",
+      "bytes": 473,
+      "sha256": "570c89b2b42bdb02e0ef211772e48475bf7e839ac8dfc54ba642455be26a3d6f"
+    },
+    {
+      "file": "unitarias/url-green.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "unitarias/url-larga-red.meta.json",
+      "bytes": 234,
+      "sha256": "8123042eeeb8a2c1853199e338068a2441d12cd28383c5d392c1ee5c7a4b44d7"
+    },
+    {
+      "file": "unitarias/url-larga-red.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "unitarias/url-larga-red.stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "unitarias/url-red-api-api.json",
+      "bytes": 283,
+      "sha256": "a47ab433481d7175a1b69157a4ec1dc8852326845d163792a138b8eaff3a3192"
+    },
+    {
+      "file": "unitarias/url-red-api-cargado-api.json",
+      "bytes": 282,
+      "sha256": "e078ad5fe623b6c868bb7f17c445376dabac4d4e969ba197867f1849c571a7be"
+    },
+    {
+      "file": "unitarias/url-red-api-cargado.json",
+      "bytes": 7130,
+      "sha256": "67ae18307273420894a239a2b2a258e6cefb129d0f257a1984ba7b9e9eaea71b"
+    },
+    {
+      "file": "unitarias/url-red-api-cargado.meta.json",
+      "bytes": 370,
+      "sha256": "445f30646b80911d16a6d8c4f28a598fa7fa24378c29a0cf193ec50adedef668"
+    },
+    {
+      "file": "unitarias/url-red-api-cargado.stderr.log",
+      "bytes": 3592,
+      "sha256": "fce28390b7f90ecb02f18cc2c9a04a57ed3ed291df19ff267055c82d85e318db"
+    },
+    {
+      "file": "unitarias/url-red-api-cargado.stdout.log",
+      "bytes": 875,
+      "sha256": "97df1ef0d919bbee7a035240bc95ab70f5845f07d79a6396066a50cb9c9d7f4d"
+    },
+    {
+      "file": "unitarias/url-red-api.json",
+      "bytes": 2219,
+      "sha256": "7ba777f8e528e2db6da89fad88c72d204525a4b651959bfcea2f46617e4b2894"
+    },
+    {
+      "file": "unitarias/url-red-api.meta.json",
+      "bytes": 363,
+      "sha256": "b45dd863ce0b2129dae526e4cd8271e48874422bfaadab6ac5369721b2ccbdca"
+    },
+    {
+      "file": "unitarias/url-red-api.stderr.log",
+      "bytes": 1263,
+      "sha256": "498092ae9855b67c0a79774dd4c6f3a53bc73c585ef9b17fc87b8359dc842144"
+    },
+    {
+      "file": "unitarias/url-red-api.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "unitarias/url-red-completo.meta.json",
+      "bytes": 907,
+      "sha256": "a2385ae0d52b271eda9c99da9968f3b0de2de5ee9f4b4713fb94d9e9fb34dba1"
+    },
+    {
+      "file": "unitarias/url-red-completo.stderr.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "unitarias/url-red-completo.stdout.log",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    }
+  ]
+}

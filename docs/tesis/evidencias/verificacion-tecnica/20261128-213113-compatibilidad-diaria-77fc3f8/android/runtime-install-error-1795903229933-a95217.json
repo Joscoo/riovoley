@@ -1,0 +1,6 @@
+{
+  "at": "2026-11-28T22:00:29.931Z",
+  "stage": "NATIVE_RUNTIME_FAILED",
+  "message": "android/runtime-instalar-actual terminó con salida 1",
+  "productionChanged": false
+}

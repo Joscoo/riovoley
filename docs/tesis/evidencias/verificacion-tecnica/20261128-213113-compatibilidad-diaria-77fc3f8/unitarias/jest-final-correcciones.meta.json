@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "scripts/audit/maintenance/jest-api.cjs",
+    "--label=jest-final-correcciones"
+  ],
+  "start": "2026-11-29T19:27:29.068Z",
+  "end": "2026-11-29T19:28:42.077Z",
+  "durationSeconds": 73.009,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

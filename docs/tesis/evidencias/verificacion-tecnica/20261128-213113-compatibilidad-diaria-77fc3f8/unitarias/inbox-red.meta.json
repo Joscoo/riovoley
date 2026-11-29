@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "scripts/audit/maintenance/jest-api.cjs",
+    "--label=inbox-red",
+    "src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js"
+  ],
+  "start": "2026-11-29T19:29:42.791Z",
+  "end": "2026-11-29T19:30:03.184Z",
+  "durationSeconds": 20.393,
+  "exitCode": 1,
+  "signal": null,
+  "cwd": "."
+}

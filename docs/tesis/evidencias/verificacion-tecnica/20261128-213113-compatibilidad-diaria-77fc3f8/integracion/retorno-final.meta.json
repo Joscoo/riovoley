@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "scripts/audit/maintenance/daily-compat-lab.cjs",
+    "rollback"
+  ],
+  "start": "2026-11-28T21:45:07.340Z",
+  "end": "2026-11-28T21:45:07.935Z",
+  "durationSeconds": 0.595,
+  "exitCode": 1,
+  "signal": null,
+  "cwd": "."
+}

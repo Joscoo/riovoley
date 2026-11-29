@@ -1,0 +1,74 @@
+{
+  "numFailedTestSuites": 1,
+  "numFailedTests": 3,
+  "numPassedTestSuites": 0,
+  "numPassedTests": 0,
+  "numPendingTestSuites": 0,
+  "numPendingTests": 0,
+  "numRuntimeErrorTestSuites": 0,
+  "numTodoTests": 0,
+  "numTotalTestSuites": 1,
+  "numTotalTests": 3,
+  "openHandles": [],
+  "snapshot": {
+    "added": 0,
+    "didUpdate": false,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0
+  },
+  "startTime": 1795980375121,
+  "success": false,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [],
+          "failureMessages": [
+            "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false\n    at Object.<anonymous> (D:\\Riovoley\\riovoley\\src\\shared\\infrastructure\\http\\supabaseBulkLookup.audit.test.js:46:59)"
+          ],
+          "fullName": "224 athlete profiles retain every joined name without an oversized users query",
+          "location": null,
+          "status": "failed",
+          "title": "224 athlete profiles retain every joined name without an oversized users query"
+        },
+        {
+          "ancestorTitles": [],
+          "failureMessages": [
+            "NotificationsError: URI Too Long\n    at SupabaseNotificationsRepository.listStudentsByIds (D:\\Riovoley\\riovoley\\src\\features\\notifications\\infrastructure\\repositories\\supabaseNotificationsRepository.js:34:13)\n    at Object.<anonymous> (D:\\Riovoley\\riovoley\\src\\shared\\infrastructure\\http\\supabaseBulkLookup.audit.test.js:53:16)"
+          ],
+          "fullName": "224 notification recipients retain every student without an oversized URL",
+          "location": null,
+          "status": "failed",
+          "title": "224 notification recipients retain every student without an oversized URL"
+        },
+        {
+          "ancestorTitles": [],
+          "failureMessages": [
+            "AdminDashboardError: URI Too Long\n    at SupabaseAdminDashboardRepository.listStudentsByIdsForActivity (D:\\Riovoley\\riovoley\\src\\features\\admin-dashboard\\infrastructure\\repositories\\supabaseAdminDashboardRepository.js:169:22)\n    at Object.<anonymous> (D:\\Riovoley\\riovoley\\src\\shared\\infrastructure\\http\\supabaseBulkLookup.audit.test.js:61:16)"
+          ],
+          "fullName": "activity student lookup handles a large selection and duplicate ids without losing rows",
+          "location": null,
+          "status": "failed",
+          "title": "activity student lookup handles a large selection and duplicate ids without losing rows"
+        }
+      ],
+      "endTime": 1795980377352,
+      "message": "  ● 224 athlete profiles retain every joined name without an oversized users query\n\n    expect(received).toBe(expected) // Object.is equality\n\n    Expected: true\n    Received: false\n\n    \u001b[0m \u001b[90m 44 |\u001b[39m   \u001b[36mconst\u001b[39m rows \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mSupabaseUserManagementRepository\u001b[39m()\u001b[33m.\u001b[39mlistAthletes()\u001b[33m;\u001b[39m\n     \u001b[90m 45 |\u001b[39m   expect(rows)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m224\u001b[39m)\u001b[33m;\u001b[39m\n    \u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 46 |\u001b[39m   expect(rows\u001b[33m.\u001b[39mevery((row) \u001b[33m=>\u001b[39m row\u001b[33m.\u001b[39mnombre \u001b[33m&&\u001b[39m row\u001b[33m.\u001b[39mapellido))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n     \u001b[90m    |\u001b[39m                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n     \u001b[90m 47 |\u001b[39m   expect(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(rows\u001b[33m.\u001b[39mmap((row) \u001b[33m=>\u001b[39m row\u001b[33m.\u001b[39muser_id))\u001b[33m.\u001b[39msize)\u001b[33m.\u001b[39mtoBe(\u001b[35m224\u001b[39m)\u001b[33m;\u001b[39m\n     \u001b[90m 48 |\u001b[39m   expect(requests\u001b[33m.\u001b[39mevery((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mlength \u001b[33m<=\u001b[39m \u001b[35m8192\u001b[39m))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n     \u001b[90m 49 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m\n\n      at Object.<anonymous> (src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js:46:59)\n\n  ● 224 notification recipients retain every student without an oversized URL\n\n    NotificationsError: URI Too Long\n\n    \u001b[0m \u001b[90m 32 |\u001b[39m\n     \u001b[90m 33 |\u001b[39m     \u001b[36mif\u001b[39m (error) {\n    \u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mNotificationsError\u001b[39m(normalizeError(error\u001b[33m,\u001b[39m \u001b[32m'Error cargando estudiantes para notificaciones'\u001b[39m)\u001b[33m,\u001b[39m error)\u001b[33m;\u001b[39m\n     \u001b[90m    |\u001b[39m             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n     \u001b[90m 35 |\u001b[39m     }\n     \u001b[90m 36 |\u001b[39m\n     \u001b[90m 37 |\u001b[39m     \u001b[36mreturn\u001b[39m data \u001b[33m||\u001b[39m []\u001b[33m;\u001b[39m\u001b[0m\n\n      at SupabaseNotificationsRepository.listStudentsByIds (src/features/notifications/infrastructure/repositories/supabaseNotificationsRepository.js:34:13)\n      at Object.<anonymous> (src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js:53:16)\n\n  ● activity student lookup handles a large selection and duplicate ids without losing rows\n\n    AdminDashboardError: URI Too Long\n\n    \u001b[0m \u001b[90m 167 |\u001b[39m       \u001b[33m.\u001b[39m\u001b[36min\u001b[39m(\u001b[32m'id'\u001b[39m\u001b[33m,\u001b[39m safeIds)\u001b[33m;\u001b[39m\n     \u001b[90m 168 |\u001b[39m\n    \u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 169 |\u001b[39m     \u001b[36mif\u001b[39m (error) \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mAdminDashboardError\u001b[39m(normalizeError(error\u001b[33m,\u001b[39m \u001b[32m'Error cargando estudiantes para actividad'\u001b[39m)\u001b[33m,\u001b[39m error)\u001b[33m;\u001b[39m\n     \u001b[90m     |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n     \u001b[90m 170 |\u001b[39m     \u001b[36mreturn\u001b[39m data \u001b[33m||\u001b[39m []\u001b[33m;\u001b[39m\n     \u001b[90m 171 |\u001b[39m   }\n     \u001b[90m 172 |\u001b[39m\u001b[0m\n\n      at SupabaseAdminDashboardRepository.listStudentsByIdsForActivity (src/features/admin-dashboard/infrastructure/repositories/supabaseAdminDashboardRepository.js:169:22)\n      at Object.<anonymous> (src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js:61:16)\n",
+      "name": "D:\\Riovoley\\riovoley\\src\\shared\\infrastructure\\http\\supabaseBulkLookup.audit.test.js",
+      "startTime": 1795980375897,
+      "status": "failed",
+      "summary": ""
+    }
+  ],
+  "wasInterrupted": false
+}

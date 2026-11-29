@@ -1,0 +1,1031 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: filters-sorting.physical-tests.spec.js >> physical-tests: filtros + orden + limpiar filtros
+- Location: tests\e2e\filters-sorting.physical-tests.spec.js:7:1
+
+# Error details
+
+```
+Error: expect(locator).toHaveValue(expected) failed
+
+Locator:  locator('#search-tests')
+Expected: "e2e-physical-tests"
+Received: ""
+Timeout:  10000ms
+
+Call log:
+  - Expect "toHaveValue" with timeout 10000ms
+  - waiting for locator('#search-tests')
+    13 × locator resolved to <input value="" type="text" id="search-tests" autocomplete="off" placeholder="Buscar por nombre de atleta..." class="w-full rounded-lg border border-rv-gold/25 bg-slate-900/60 px-3 py-2 text-sm text-white placeholder-slate-500 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rv-gold/80 disabled:cursor-not-allowed disabled:opacity-50"/>
+       - unexpected value ""
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - link "Saltar al contenido" [ref=e3]:
+    - /url: "#main-content"
+  - navigation "Navegación principal" [ref=e4]:
+    - link "Logo Riovoley" [ref=e5]:
+      - /url: /
+      - img "Logo Riovoley" [ref=e6]
+    - generic [ref=e7]:
+      - button "Notificaciones" [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+        - generic [ref=e12]: 9+
+      - button "Abrir menú" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+  - generic [ref=e17]:
+    - button "Abrir secciones del panel" [active] [ref=e18] [cursor=pointer]:
+      - img [ref=e19]
+      - text: Secciones
+    - generic:
+      - navigation:
+        - generic:
+          - button:
+            - img
+        - generic:
+          - generic:
+            - img
+          - generic:
+            - heading [level=3]: Administrador Pruebas
+            - paragraph: Administrador
+        - generic:
+          - generic:
+            - button:
+              - generic:
+                - img
+              - generic:
+                - generic: Resumen
+          - group:
+            - paragraph: Personas y entrenamiento
+            - button:
+              - generic:
+                - img
+              - generic:
+                - generic: Gestión de usuarios
+            - button:
+              - generic:
+                - img
+              - generic:
+                - generic: Asistencias
+            - button:
+              - generic:
+                - img
+              - generic:
+                - generic: Tests físicos
+            - button:
+              - generic:
+                - img
+              - generic:
+                - generic: Horarios
+          - group:
+            - paragraph: Finanzas
+            - button:
+              - generic:
+                - img
+              - generic:
+                - generic: Pagos
+            - button:
+              - generic:
+                - img
+              - generic:
+                - generic: Revisión financiera
+            - button:
+              - generic:
+                - img
+              - generic:
+                - generic: Reportes
+          - group:
+            - paragraph: Club y cuenta
+            - button:
+              - generic:
+                - img
+              - generic:
+                - generic: Anuncios
+            - button:
+              - generic:
+                - img
+              - generic:
+                - generic: Recompensas
+            - button:
+              - generic:
+                - img
+              - generic:
+                - generic: Mi cuenta
+    - main [ref=e21]:
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - paragraph [ref=e26]: Panel de Administración
+          - heading "Tests físicos" [level=1] [ref=e27]
+        - link "Mi cuenta" [ref=e28]:
+          - /url: /admin?section=configuracion
+          - img [ref=e29]
+          - text: Mi cuenta
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - heading "Gestión de Tests Físicos" [level=2] [ref=e36]:
+              - img [ref=e38]
+              - text: Gestión de Tests Físicos
+            - button "Nuevo Test Físico" [ref=e41] [cursor=pointer]:
+              - img [ref=e42]
+              - text: Nuevo Test Físico
+          - generic [ref=e44]:
+            - generic [ref=e45]:
+              - img [ref=e47]
+              - generic [ref=e49]:
+                - heading "224" [level=3] [ref=e50]
+                - paragraph [ref=e51]: Total Estudiantes
+            - generic [ref=e52]:
+              - img [ref=e54]
+              - generic [ref=e56]:
+                - heading "0" [level=3] [ref=e57]
+                - paragraph [ref=e58]: Con Test Este Mes
+            - generic [ref=e59]:
+              - img [ref=e61]
+              - generic [ref=e63]:
+                - heading "224" [level=3] [ref=e64]
+                - paragraph [ref=e65]: Sin Test Este Mes
+            - generic [ref=e66]:
+              - img [ref=e68]
+              - generic [ref=e70]:
+                - heading "0.1" [level=3] [ref=e71]
+                - paragraph [ref=e72]: Tests Promedio/Estudiante
+          - generic [ref=e74]:
+            - heading "Estudiantes Sin Test Este Mes (224)" [level=3] [ref=e75]:
+              - img [ref=e76]
+              - text: Estudiantes Sin Test Este Mes (224)
+            - button "Ver Detalles" [ref=e78] [cursor=pointer]:
+              - img [ref=e79]
+              - text: Ver Detalles
+          - search "Filtros de tests fisicos" [ref=e82]:
+            - generic [ref=e83]:
+              - generic [ref=e84]:
+                - generic [ref=e85]:
+                  - img [ref=e87]
+                  - text: Buscar Estudiante
+                - textbox "Buscar por nombre de atleta..." [ref=e89]
+              - generic [ref=e91]:
+                - paragraph [ref=e92]: "Resultados: 20 tests"
+                - paragraph [ref=e93]: "Filtros activos: 0"
+            - generic [ref=e94]:
+              - generic [ref=e95]:
+                - generic [ref=e96]:
+                  - img [ref=e98]
+                  - text: Atleta
+                - combobox [ref=e100]:
+                  - option "Todos los atletas" [selected]
+                  - option "E2E91175a0fb117 Flow"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "E2E8201a1c91a2b Flow"
+                  - option "E2Eed9682c4a645 Flow"
+                  - option "E2E334fd6c525ce Flow"
+                  - option "E2Ed03076d6b4c0 Flow"
+                  - option "E2Ec03ee1200c00 Flow"
+                  - option "E2E7cfaddab275c Flow"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "E2Eca50e8a14f8e Flow"
+                  - option "E2Eb1a9007bd4ca Flow"
+                  - option "E2E96e87fb9b428 Flow"
+                  - option "E2Ec5163bd43093 Flow"
+                  - option "E2E33ca3f7b1d56 Flow"
+                  - option "E2Ec5a70dc502e3 Flow"
+                  - option "E2E1efd3b3e0e2c Flow"
+                  - option "E2E38f40f0a1e52 Flow"
+                  - option "E2E830f3a41df57 Flow"
+                  - option "E2Ef1c26588d364 Flow"
+                  - option "E2E74179617a293 Flow"
+                  - option "E2E6bd4009a2275 Flow"
+                  - option "Atleta Pruebas"
+                  - option "Fixture1 Auditoria"
+                  - option "Fixture2 Auditoria"
+                  - option "Fixture3 Auditoria"
+                  - option "Fixture4 Auditoria"
+                  - option "Fixture5 Auditoria"
+                  - option "Fixture6 Auditoria"
+                  - option "Fixture7 Auditoria"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "E2Ee86c72218700 Flow"
+                  - option "E2E0657483d13f1 Flow"
+                  - option "E2E0781e6ad9e04 Flow"
+                  - option "E2E8efff5be04d4 Flow"
+                  - option "E2E0b330a5cf926 Flow"
+                  - option "E2E0ea2ce01f579 Flow"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "E2E187f6e4cff91 Flow"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "E2Eb7ced1bce36d Flow"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "E2Eecb6a679cfab Flow"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "E2E13d48e02bf58 Flow"
+                  - option "E2E314f04fcecd7 Flow"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "E2E17d593128749 Flow"
+                  - option "E2E2659726e3fd6 Flow"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "E2E6acec1d8edf7 Flow"
+                  - option "E2E62b03a928299 Flow"
+                  - option "E2Ed43af4aceb85 Flow"
+                  - option "E2E1b296482b31e Flow"
+                  - option "E2E9fc7deff4e26 Flow"
+                  - option "E2E35288867e175 Flow"
+                  - option "E2E5b237535276d Flow"
+                  - option "E2E001d0097b7fe Flow"
+                  - option "E2E286f240de6c7 Flow"
+                  - option "E2Edf8b3c26faac Flow"
+                  - option "E2E206a0712c99b Flow"
+                  - option "E2E2a1850da4d16 Flow"
+                  - option "E2E7e242f27bb3f Flow"
+                  - option "E2Efaea8bc0d941 Flow"
+                  - option "E2E44284ca628f5 Flow"
+                  - option "E2E7c2b8abf9ddb Flow"
+                  - option "E2E25c23123508d Flow"
+                  - option "E2E24d7a5360597 Flow"
+                  - option "E2Edcbcaeca4087 Flow"
+                  - option "E2E242854944af8 Flow"
+                  - option "E2E8973ebcbeff0 Flow"
+                  - option "E2E4d658be3ad82 Flow"
+                  - option "E2Ea65d4724fe99 Flow"
+                  - option "E2Eecab886658a3 Flow"
+                  - option "E2E495bc88c3fe0 Flow"
+                  - option "E2E2a50b7d1332b Flow"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+                  - option "Fixture Cierre"
+              - generic [ref=e101]:
+                - generic [ref=e102]:
+                  - img [ref=e104]
+                  - text: Desde
+                - textbox [ref=e106]
+              - generic [ref=e107]:
+                - generic [ref=e108]:
+                  - img [ref=e110]
+                  - text: Hasta
+                - textbox [ref=e112]
+              - generic [ref=e113]:
+                - generic [ref=e114]: Ordenar por
+                - combobox [ref=e115]:
+                  - option "Fecha test" [selected]
+                  - option "Estatura"
+                  - option "Peso"
+                  - option "Fuerza abdomen"
+              - generic [ref=e116]:
+                - generic [ref=e117]: Direccion
+                - combobox [ref=e118]:
+                  - option "Descendente" [selected]
+                  - option "Ascendente"
+              - generic [ref=e119]:
+                - generic [ref=e120]: Estado
+                - generic [ref=e121] [cursor=pointer]:
+                  - checkbox "Solo sin test este mes" [ref=e122]
+                  - generic [ref=e123]: Solo sin test este mes
+            - button "Limpiar filtros" [ref=e125] [cursor=pointer]
+          - generic [ref=e126]:
+            - generic [ref=e127]:
+              - button "Anterior" [disabled] [ref=e128]
+              - generic [ref=e129]: Página 1 de 3
+              - button "Siguiente" [ref=e130] [cursor=pointer]
+            - generic [ref=e131]:
+              - generic [ref=e132]:
+                - generic [ref=e133]:
+                  - heading "Fixture Cierre" [level=3] [ref=e134]
+                  - generic [ref=e135]: Iniciacion hombres
+                - generic [ref=e136]:
+                  - button "Editar" [ref=e137] [cursor=pointer]:
+                    - img [ref=e138]
+                  - button "Eliminar" [ref=e140] [cursor=pointer]:
+                    - img [ref=e141]
+              - generic [ref=e143]:
+                - img [ref=e144]
+                - generic [ref=e146]: 28 de octubre de 2026
+              - generic [ref=e147]:
+                - generic [ref=e148]:
+                  - generic [ref=e149]:
+                    - img [ref=e150]
+                    - text: "Estatura:"
+                  - generic [ref=e153]: 1.65m
+                - generic [ref=e154]:
+                  - generic [ref=e155]:
+                    - img [ref=e156]
+                    - text: "Peso:"
+                  - generic [ref=e159]: 58kg
+                - generic [ref=e160]:
+                  - generic [ref=e161]:
+                    - img [ref=e162]
+                    - text: "Alcance de pie:"
+                  - generic [ref=e165]: 200cm
+                - generic [ref=e166]:
+                  - generic [ref=e167]:
+                    - img [ref=e168]
+                    - text: "Salto estatico:"
+                  - generic [ref=e171]: 240cm
+                - generic [ref=e172]:
+                  - generic [ref=e173]:
+                    - img [ref=e174]
+                    - text: "Salto con carrera:"
+                  - generic [ref=e177]: 250cm
+                - generic [ref=e178]:
+                  - generic [ref=e179]:
+                    - img [ref=e180]
+                    - text: "Salto largo:"
+                  - generic [ref=e183]: 180m
+                - generic [ref=e184]:
+                  - generic [ref=e185]:
+                    - img [ref=e186]
+                    - text: "Abdominales:"
+                  - generic [ref=e189]: 20 reps
+                - generic [ref=e190]:
+                  - generic [ref=e191]:
+                    - img [ref=e192]
+                    - text: "Flexiones:"
+                  - generic [ref=e195]: 15 reps
+                - generic [ref=e196]:
+                  - generic [ref=e197]:
+                    - img [ref=e198]
+                    - text: "Sentadillas:"
+                  - generic [ref=e201]: 30 reps
+                - generic [ref=e202]:
+                  - generic [ref=e203]:
+                    - img [ref=e204]
+                    - text: "Dominadas en barra:"
+                  - generic [ref=e207]: 3 reps
+            - generic [ref=e208]:
+              - generic [ref=e209]:
+                - generic [ref=e210]:
+                  - heading "Fixture Cierre" [level=3] [ref=e211]
+                  - generic [ref=e212]: Iniciacion hombres
+                - generic [ref=e213]:
+                  - button "Editar" [ref=e214] [cursor=pointer]:
+                    - img [ref=e215]
+                  - button "Eliminar" [ref=e217] [cursor=pointer]:
+                    - img [ref=e218]
+              - generic [ref=e220]:
+                - img [ref=e221]
+                - generic [ref=e223]: 28 de octubre de 2026
+              - generic [ref=e224]:
+                - generic [ref=e225]:
+                  - generic [ref=e226]:
+                    - img [ref=e227]
+                    - text: "Estatura:"
+                  - generic [ref=e230]: 1.65m
+                - generic [ref=e231]:
+                  - generic [ref=e232]:
+                    - img [ref=e233]
+                    - text: "Peso:"
+                  - generic [ref=e236]: 58kg
+                - generic [ref=e237]:
+                  - generic [ref=e238]:
+                    - img [ref=e239]
+                    - text: "Alcance de pie:"
+                  - generic [ref=e242]: 200cm
+                - generic [ref=e243]:
+                  - generic [ref=e244]:
+                    - img [ref=e245]
+                    - text: "Salto estatico:"
+                  - generic [ref=e248]: 240cm
+                - generic [ref=e249]:
+                  - generic [ref=e250]:
+                    - img [ref=e251]
+                    - text: "Salto con carrera:"
+                  - generic [ref=e254]: 250cm
+                - generic [ref=e255]:
+                  - generic [ref=e256]:
+                    - img [ref=e257]
+                    - text: "Salto largo:"
+                  - generic [ref=e260]: 180m
+                - generic [ref=e261]:
+                  - generic [ref=e262]:
+                    - img [ref=e263]
+                    - text: "Abdominales:"
+                  - generic [ref=e266]: 20 reps
+                - generic [ref=e267]:
+                  - generic [ref=e268]:
+                    - img [ref=e269]
+                    - text: "Flexiones:"
+                  - generic [ref=e272]: 15 reps
+                - generic [ref=e273]:
+                  - generic [ref=e274]:
+                    - img [ref=e275]
+                    - text: "Sentadillas:"
+                  - generic [ref=e278]: 30 reps
+                - generic [ref=e279]:
+                  - generic [ref=e280]:
+                    - img [ref=e281]
+                    - text: "Dominadas en barra:"
+                  - generic [ref=e284]: 3 reps
+            - generic [ref=e285]:
+              - generic [ref=e286]:
+                - generic [ref=e287]:
+                  - heading "Fixture Cierre" [level=3] [ref=e288]
+                  - generic [ref=e289]: Iniciacion hombres
+                - generic [ref=e290]:
+                  - button "Editar" [ref=e291] [cursor=pointer]:
+                    - img [ref=e292]
+                  - button "Eliminar" [ref=e294] [cursor=pointer]:
+                    - img [ref=e295]
+              - generic [ref=e297]:
+                - img [ref=e298]
+                - generic [ref=e300]: 28 de octubre de 2026
+              - generic [ref=e301]:
+                - generic [ref=e302]:
+                  - generic [ref=e303]:
+                    - img [ref=e304]
+                    - text: "Estatura:"
+                  - generic [ref=e307]: 1.65m
+                - generic [ref=e308]:
+                  - generic [ref=e309]:
+                    - img [ref=e310]
+                    - text: "Peso:"
+                  - generic [ref=e313]: 58kg
+                - generic [ref=e314]:
+                  - generic [ref=e315]:
+                    - img [ref=e316]
+                    - text: "Alcance de pie:"
+                  - generic [ref=e319]: 200cm
+                - generic [ref=e320]:
+                  - generic [ref=e321]:
+                    - img [ref=e322]
+                    - text: "Salto estatico:"
+                  - generic [ref=e325]: 240cm
+                - generic [ref=e326]:
+                  - generic [ref=e327]:
+                    - img [ref=e328]
+                    - text: "Salto con carrera:"
+                  - generic [ref=e331]: 250cm
+                - generic [ref=e332]:
+                  - generic [ref=e333]:
+                    - img [ref=e334]
+                    - text: "Salto largo:"
+                  - generic [ref=e337]: 180m
+                - generic [ref=e338]:
+                  - generic [ref=e339]:
+                    - img [ref=e340]
+                    - text: "Abdominales:"
+                  - generic [ref=e343]: 20 reps
+                - generic [ref=e344]:
+                  - generic [ref=e345]:
+                    - img [ref=e346]
+                    - text: "Flexiones:"
+                  - generic [ref=e349]: 15 reps
+                - generic [ref=e350]:
+                  - generic [ref=e351]:
+                    - img [ref=e352]
+                    - text: "Sentadillas:"
+                  - generic [ref=e355]: 30 reps
+                - generic [ref=e356]:
+                  - generic [ref=e357]:
+                    - img [ref=e358]
+                    - text: "Dominadas en barra:"
+                  - generic [ref=e361]: 3 reps
+            - generic [ref=e362]:
+              - generic [ref=e363]:
+                - generic [ref=e364]:
+                  - heading "Fixture Cierre" [level=3] [ref=e365]
+                  - generic [ref=e366]: Iniciacion hombres
+                - generic [ref=e367]:
+                  - button "Editar" [ref=e368] [cursor=pointer]:
+                    - img [ref=e369]
+                  - button "Eliminar" [ref=e371] [cursor=pointer]:
+                    - img [ref=e372]
+              - generic [ref=e374]:
+                - img [ref=e375]
+                - generic [ref=e377]: 28 de octubre de 2026
+              - generic [ref=e378]:
+                - generic [ref=e379]:
+                  - generic [ref=e380]:
+                    - img [ref=e381]
+                    - text: "Estatura:"
+                  - generic [ref=e384]: 1.65m
+                - generic [ref=e385]:
+                  - generic [ref=e386]:
+                    - img [ref=e387]
+                    - text: "Peso:"
+                  - generic [ref=e390]: 58kg
+                - generic [ref=e391]:
+                  - generic [ref=e392]:
+                    - img [ref=e393]
+                    - text: "Alcance de pie:"
+                  - generic [ref=e396]: 200cm
+                - generic [ref=e397]:
+                  - generic [ref=e398]:
+                    - img [ref=e399]
+                    - text: "Salto estatico:"
+                  - generic [ref=e402]: 240cm
+                - generic [ref=e403]:
+                  - generic [ref=e404]:
+                    - img [ref=e405]
+                    - text: "Salto con carrera:"
+                  - generic [ref=e408]: 250cm
+                - generic [ref=e409]:
+                  - generic [ref=e410]:
+                    - img [ref=e411]
+                    - text: "Salto largo:"
+                  - generic [ref=e414]: 180m
+                - generic [ref=e415]:
+                  - generic [ref=e416]:
+                    - img [ref=e417]
+                    - text: "Abdominales:"
+                  - generic [ref=e420]: 20 reps
+                - generic [ref=e421]:
+                  - generic [ref=e422]:
+                    - img [ref=e423]
+                    - text: "Flexiones:"
+                  - generic [ref=e426]: 15 reps
+                - generic [ref=e427]:
+                  - generic [ref=e428]:
+                    - img [ref=e429]
+                    - text: "Sentadillas:"
+                  - generic [ref=e432]: 30 reps
+                - generic [ref=e433]:
+                  - generic [ref=e434]:
+                    - img [ref=e435]
+                    - text: "Dominadas en barra:"
+                  - generic [ref=e438]: 3 reps
+            - generic [ref=e439]:
+              - generic [ref=e440]:
+                - generic [ref=e441]:
+                  - heading "Fixture Cierre" [level=3] [ref=e442]
+                  - generic [ref=e443]: Iniciacion hombres
+                - generic [ref=e444]:
+                  - button "Editar" [ref=e445] [cursor=pointer]:
+                    - img [ref=e446]
+                  - button "Eliminar" [ref=e448] [cursor=pointer]:
+                    - img [ref=e449]
+              - generic [ref=e451]:
+                - img [ref=e452]
+                - generic [ref=e454]: 28 de octubre de 2026
+              - generic [ref=e455]:
+                - generic [ref=e456]:
+                  - generic [ref=e457]:
+                    - img [ref=e458]
+                    - text: "Estatura:"
+                  - generic [ref=e461]: 1.65m
+                - generic [ref=e462]:
+                  - generic [ref=e463]:
+                    - img [ref=e464]
+                    - text: "Peso:"
+                  - generic [ref=e467]: 58kg
+                - generic [ref=e468]:
+                  - generic [ref=e469]:
+                    - img [ref=e470]
+                    - text: "Alcance de pie:"
+                  - generic [ref=e473]: 200cm
+                - generic [ref=e474]:
+                  - generic [ref=e475]:
+                    - img [ref=e476]
+                    - text: "Salto estatico:"
+                  - generic [ref=e479]: 240cm
+                - generic [ref=e480]:
+                  - generic [ref=e481]:
+                    - img [ref=e482]
+                    - text: "Salto con carrera:"
+                  - generic [ref=e485]: 250cm
+                - generic [ref=e486]:
+                  - generic [ref=e487]:
+                    - img [ref=e488]
+                    - text: "Salto largo:"
+                  - generic [ref=e491]: 180m
+                - generic [ref=e492]:
+                  - generic [ref=e493]:
+                    - img [ref=e494]
+                    - text: "Abdominales:"
+                  - generic [ref=e497]: 20 reps
+                - generic [ref=e498]:
+                  - generic [ref=e499]:
+                    - img [ref=e500]
+                    - text: "Flexiones:"
+                  - generic [ref=e503]: 15 reps
+                - generic [ref=e504]:
+                  - generic [ref=e505]:
+                    - img [ref=e506]
+                    - text: "Sentadillas:"
+                  - generic [ref=e509]: 30 reps
+                - generic [ref=e510]:
+                  - generic [ref=e511]:
+                    - img [ref=e512]
+                    - text: "Dominadas en barra:"
+                  - generic [ref=e515]: 3 reps
+            - generic [ref=e516]:
+              - generic [ref=e517]:
+                - generic [ref=e518]:
+                  - heading "Fixture Cierre" [level=3] [ref=e519]
+                  - generic [ref=e520]: Iniciacion hombres
+                - generic [ref=e521]:
+                  - button "Editar" [ref=e522] [cursor=pointer]:
+                    - img [ref=e523]
+                  - button "Eliminar" [ref=e525] [cursor=pointer]:
+                    - img [ref=e526]
+              - generic [ref=e528]:
+                - img [ref=e529]
+                - generic [ref=e531]: 27 de octubre de 2026
+              - generic [ref=e532]:
+                - generic [ref=e533]:
+                  - generic [ref=e534]:
+                    - img [ref=e535]
+                    - text: "Estatura:"
+                  - generic [ref=e538]: 1.65m
+                - generic [ref=e539]:
+                  - generic [ref=e540]:
+                    - img [ref=e541]
+                    - text: "Peso:"
+                  - generic [ref=e544]: 58kg
+                - generic [ref=e545]:
+                  - generic [ref=e546]:
+                    - img [ref=e547]
+                    - text: "Alcance de pie:"
+                  - generic [ref=e550]: 200cm
+                - generic [ref=e551]:
+                  - generic [ref=e552]:
+                    - img [ref=e553]
+                    - text: "Salto estatico:"
+                  - generic [ref=e556]: 240cm
+                - generic [ref=e557]:
+                  - generic [ref=e558]:
+                    - img [ref=e559]
+                    - text: "Salto con carrera:"
+                  - generic [ref=e562]: 250cm
+                - generic [ref=e563]:
+                  - generic [ref=e564]:
+                    - img [ref=e565]
+                    - text: "Salto largo:"
+                  - generic [ref=e568]: 180m
+                - generic [ref=e569]:
+                  - generic [ref=e570]:
+                    - img [ref=e571]
+                    - text: "Abdominales:"
+                  - generic [ref=e574]: 20 reps
+                - generic [ref=e575]:
+                  - generic [ref=e576]:
+                    - img [ref=e577]
+                    - text: "Flexiones:"
+                  - generic [ref=e580]: 15 reps
+                - generic [ref=e581]:
+                  - generic [ref=e582]:
+                    - img [ref=e583]
+                    - text: "Sentadillas:"
+                  - generic [ref=e586]: 30 reps
+                - generic [ref=e587]:
+                  - generic [ref=e588]:
+                    - img [ref=e589]
+                    - text: "Dominadas en barra:"
+                  - generic [ref=e592]: 3 reps
+            - generic [ref=e593]:
+              - generic [ref=e594]:
+                - generic [ref=e595]:
+                  - heading "Fixture Cierre" [level=3] [ref=e596]
+                  - generic [ref=e597]: Iniciacion hombres
+                - generic [ref=e598]:
+                  - button "Editar" [ref=e599] [cursor=pointer]:
+                    - img [ref=e600]
+                  - button "Eliminar" [ref=e602] [cursor=pointer]:
+                    - img [ref=e603]
+              - generic [ref=e605]:
+                - img [ref=e606]
+                - generic [ref=e608]: 27 de octubre de 2026
+              - generic [ref=e609]:
+                - generic [ref=e610]:
+                  - generic [ref=e611]:
+                    - img [ref=e612]
+                    - text: "Estatura:"
+                  - generic [ref=e615]: 1.65m
+                - generic [ref=e616]:
+                  - generic [ref=e617]:
+                    - img [ref=e618]
+                    - text: "Peso:"
+                  - generic [ref=e621]: 58kg
+                - generic [ref=e622]:
+                  - generic [ref=e623]:
+                    - img [ref=e624]
+                    - text: "Alcance de pie:"
+                  - generic [ref=e627]: 200cm
+                - generic [ref=e628]:
+                  - generic [ref=e629]:
+                    - img [ref=e630]
+                    - text: "Salto estatico:"
+                  - generic [ref=e633]: 240cm
+                - generic [ref=e634]:
+                  - generic [ref=e635]:
+                    - img [ref=e636]
+                    - text: "Salto con carrera:"
+                  - generic [ref=e639]: 250cm
+                - generic [ref=e640]:
+                  - generic [ref=e641]:
+                    - img [ref=e642]
+                    - text: "Salto largo:"
+                  - generic [ref=e645]: 180m
+                - generic [ref=e646]:
+                  - generic [ref=e647]:
+                    - img [ref=e648]
+                    - text: "Abdominales:"
+                  - generic [ref=e651]: 20 reps
+                - generic [ref=e652]:
+                  - generic [ref=e653]:
+                    - img [ref=e654]
+                    - text: "Flexiones:"
+                  - generic [ref=e657]: 15 reps
+                - generic [ref=e658]:
+                  - generic [ref=e659]:
+                    - img [ref=e660]
+                    - text: "Sentadillas:"
+                  - generic [ref=e663]: 30 reps
+                - generic [ref=e664]:
+                  - generic [ref=e665]:
+                    - img [ref=e666]
+                    - text: "Dominadas en barra:"
+                  - generic [ref=e669]: 3 reps
+            - generic [ref=e670]:
+              - generic [ref=e671]:
+                - generic [ref=e672]:
+                  - heading "Fixture Cierre" [level=3] [ref=e673]
+                  - generic [ref=e674]: Iniciacion hombres
+                - generic [ref=e675]:
+                  - button "Editar" [ref=e676] [cursor=pointer]:
+                    - img [ref=e677]
+                  - button "Eliminar" [ref=e679] [cursor=pointer]:
+                    - img [ref=e680]
+              - generic [ref=e682]:
+                - img [ref=e683]
+                - generic [ref=e685]: 27 de octubre de 2026
+              - generic [ref=e686]:
+                - generic [ref=e687]:
+                  - generic [ref=e688]:
+                    - img [ref=e689]
+                    - text: "Estatura:"
+                  - generic [ref=e692]: 1.65m
+                - generic [ref=e693]:
+                  - generic [ref=e694]:
+                    - img [ref=e695]
+                    - text: "Peso:"
+                  - generic [ref=e698]: 58kg
+                - generic [ref=e699]:
+                  - generic [ref=e700]:
+                    - img [ref=e701]
+                    - text: "Alcance de pie:"
+                  - generic [ref=e704]: 200cm
+                - generic [ref=e705]:
+                  - generic [ref=e706]:
+                    - img [ref=e707]
+                    - text: "Salto estatico:"
+                  - generic [ref=e710]: 240cm
+                - generic [ref=e711]:
+                  - generic [ref=e712]:
+                    - img [ref=e713]
+                    - text: "Salto con carrera:"
+                  - generic [ref=e716]: 250cm
+                - generic [ref=e717]:
+                  - generic [ref=e718]:
+                    - img [ref=e719]
+                    - text: "Salto largo:"
+                  - generic [ref=e722]: 180m
+                - generic [ref=e723]:
+                  - generic [ref=e724]:
+                    - img [ref=e725]
+                    - text: "Abdominales:"
+                  - generic [ref=e728]: 20 reps
+                - generic [ref=e729]:
+                  - generic [ref=e730]:
+                    - img [ref=e731]
+                    - text: "Flexiones:"
+                  - generic [ref=e734]: 15 reps
+                - generic [ref=e735]:
+                  - generic [ref=e736]:
+                    - img [ref=e737]
+                    - text: "Sentadillas:"
+                  - generic [ref=e740]: 30 reps
+                - generic [ref=e741]:
+                  - generic [ref=e742]:
+                    - img [ref=e743]
+                    - text: "Dominadas en barra:"
+                  - generic [ref=e746]: 3 reps
+            - generic [ref=e747]:
+              - button "Anterior" [disabled] [ref=e748]
+              - generic [ref=e749]: Página 1 de 3
+              - button "Siguiente" [ref=e750] [cursor=pointer]
+        - button "Abrir guia del panel" [ref=e751] [cursor=pointer]:
+          - img [ref=e752]
+```
+
+# Test source
+
+```ts
+  1  | const { test, expect } = require('@playwright/test');
+  2  | const { openAdminSection, loginAsAdmin } = require('./helpers/adminNavigation');
+  3  | 
+  4  | const ADMIN_EMAIL = process.env.E2E_ADMIN_EMAIL;
+  5  | const ADMIN_PASSWORD = process.env.E2E_ADMIN_PASSWORD;
+  6  | 
+  7  | test('physical-tests: filtros + orden + limpiar filtros', async ({ page }) => {
+  8  |   test.skip(!ADMIN_EMAIL || !ADMIN_PASSWORD, 'Missing E2E_ADMIN_EMAIL/E2E_ADMIN_PASSWORD environment variables.');
+  9  | 
+  10 |   await loginAsAdmin(page);
+  11 |   await openAdminSection(page, 'tests-fisicos');
+  12 |   await expect(page.getByRole('main').getByRole('heading', { name: /gesti[oó]n de tests f[ií]sicos/i })).toBeVisible();
+  13 | 
+  14 |   const search = page.locator('#search-tests');
+  15 |   const athleteFilter = page.locator('#physical-tests-athlete-filter');
+  16 |   const startDate = page.locator('#physical-tests-start-date');
+  17 |   const endDate = page.locator('#physical-tests-end-date');
+  18 |   const sortField = page.locator('#physical-tests-sort-field');
+  19 |   const sortDirection = page.locator('#physical-tests-sort-direction');
+  20 |   const onlyPending = page.locator('#physical-tests-only-pending');
+  21 |   const clearFilters = page.locator('#physical-tests-clear-filters');
+  22 | 
+  23 |   await expect(search).toBeVisible();
+  24 |   await expect(athleteFilter).toBeVisible();
+  25 |   await expect(startDate).toBeVisible();
+  26 |   await expect(endDate).toBeVisible();
+  27 |   await expect(sortField).toBeVisible();
+  28 |   await expect(sortDirection).toBeVisible();
+  29 |   await expect(onlyPending).toBeVisible();
+  30 |   await expect(clearFilters).toBeVisible();
+  31 | 
+  32 |   await search.fill('e2e-physical-tests');
+> 33 |   await expect(search).toHaveValue('e2e-physical-tests');
+     |                        ^ Error: expect(locator).toHaveValue(expected) failed
+  34 | 
+  35 |   const athleteOptionsCount = await athleteFilter.locator('option').count();
+  36 |   if (athleteOptionsCount > 1) {
+  37 |     await athleteFilter.selectOption({ index: 1 });
+  38 |     await expect(athleteFilter).not.toHaveValue('');
+  39 |   }
+  40 | 
+  41 |   await startDate.fill('2026-01-01');
+  42 |   await endDate.fill('2026-12-31');
+  43 |   await expect(startDate).toHaveValue('2026-01-01');
+  44 |   await expect(endDate).toHaveValue('2026-12-31');
+  45 | 
+  46 |   await sortField.selectOption('peso');
+  47 |   await expect(sortField).toHaveValue('peso');
+  48 |   await sortDirection.selectOption('asc');
+  49 |   await expect(sortDirection).toHaveValue('asc');
+  50 | 
+  51 |   await onlyPending.check();
+  52 |   await expect(onlyPending).toBeChecked();
+  53 | 
+  54 |   await clearFilters.click();
+  55 |   await expect(search).toHaveValue('');
+  56 |   await expect(athleteFilter).toHaveValue('');
+  57 |   await expect(startDate).toHaveValue('');
+  58 |   await expect(endDate).toHaveValue('');
+  59 |   await expect(sortField).toHaveValue('fecha_test');
+  60 |   await expect(sortDirection).toHaveValue('desc');
+  61 |   await expect(onlyPending).not.toBeChecked();
+  62 | });
+  63 | 
+```

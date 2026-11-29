@@ -1,0 +1,58 @@
+{
+  "observedAt": "2026-11-28",
+  "method": "Supabase MCP execute_sql; BEGIN READ ONLY; pg_class, pg_namespace, pg_policies, pg_trigger; COMMIT",
+  "institutionalRowsRead": false,
+  "productionChanged": false,
+  "metadata": {
+    "views": [
+      {
+        "name": "gamification_login_rewards",
+        "options": [
+          "security_invoker=true"
+        ],
+        "definition": " SELECT user_id,\n    reward_date,\n    reward_count,\n    updated_at\n   FROM gamification.login_rewards;"
+      },
+      {
+        "name": "gamification_xp_ledger",
+        "options": [
+          "security_invoker=true"
+        ],
+        "definition": " SELECT id,\n    student_id,\n    source_type,\n    source_ref,\n    xp_delta,\n    label,\n    description,\n    metadata,\n    occurred_at,\n    created_at\n   FROM gamification.xp_ledger;"
+      }
+    ],
+    "policies": [
+      {
+        "cmd": "ALL",
+        "qual": "(( SELECT is_admin_or_trainer() AS is_admin_or_trainer) OR (user_id = ( SELECT auth.uid() AS uid)))",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "login_rewards",
+        "permissive": "PERMISSIVE",
+        "policyname": "rls_login_rewards_owner",
+        "schemaname": "gamification",
+        "with_check": "(( SELECT is_admin_or_trainer() AS is_admin_or_trainer) OR (user_id = ( SELECT auth.uid() AS uid)))"
+      },
+      {
+        "cmd": "ALL",
+        "qual": "(( SELECT is_admin_or_trainer() AS is_admin_or_trainer) OR (EXISTS ( SELECT 1\n   FROM core.students s\n  WHERE ((s.id = xp_ledger.student_id) AND (s.user_id = ( SELECT auth.uid() AS uid))))))",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "xp_ledger",
+        "permissive": "PERMISSIVE",
+        "policyname": "rls_xp_ledger_owner",
+        "schemaname": "gamification",
+        "with_check": "(( SELECT is_admin_or_trainer() AS is_admin_or_trainer) OR (EXISTS ( SELECT 1\n   FROM core.students s\n  WHERE ((s.id = xp_ledger.student_id) AND (s.user_id = ( SELECT auth.uid() AS uid))))))"
+      }
+    ],
+    "triggers": [
+      {
+        "name": "trg_skip_duplicate_daily_login_xp_ledger",
+        "table": "xp_ledger",
+        "function": "CREATE OR REPLACE FUNCTION gamification.skip_duplicate_daily_login_xp_ledger()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nbegin\n  if new.source_type = 'daily_login' and exists (\n    select 1\n    from gamification.xp_ledger existing\n    where existing.student_id = new.student_id\n      and existing.source_type = new.source_type\n      and coalesce(existing.source_ref, '') = coalesce(new.source_ref, '')\n  ) then\n    return null;\n  end if;\n\n  return new;\nend;\n$function$\n",
+        "definition": "CREATE TRIGGER trg_skip_duplicate_daily_login_xp_ledger BEFORE INSERT ON gamification.xp_ledger FOR EACH ROW EXECUTE FUNCTION gamification.skip_duplicate_daily_login_xp_ledger()"
+      }
+    ]
+  }
+}

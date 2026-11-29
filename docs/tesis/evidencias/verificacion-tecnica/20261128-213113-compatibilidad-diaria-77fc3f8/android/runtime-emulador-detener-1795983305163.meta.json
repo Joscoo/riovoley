@@ -1,0 +1,15 @@
+{
+  "command": [
+    "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+    "-s",
+    "emulator-5580",
+    "emu",
+    "kill"
+  ],
+  "cwd": "",
+  "start": "2026-11-29T20:15:05.163Z",
+  "end": "2026-11-29T20:15:05.271Z",
+  "durationSeconds": 0.108,
+  "exitCode": 0,
+  "signal": null
+}

@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "scripts/e2e/local/run.cjs",
+    "pending",
+    "--label=roles-actuales",
+    "--workers=1",
+    "--global-timeout=900000"
+  ],
+  "start": "2026-11-28T21:54:30.377Z",
+  "end": "2026-11-28T22:09:33.456Z",
+  "durationSeconds": 903.079,
+  "exitCode": 1,
+  "signal": null,
+  "cwd": "."
+}

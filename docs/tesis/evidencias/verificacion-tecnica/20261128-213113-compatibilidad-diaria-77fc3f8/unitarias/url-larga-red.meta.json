@@ -1,0 +1,11 @@
+{
+  "command": [
+    "node",
+    "react-scripts/scripts/test.js",
+    "--runTestsByPath",
+    "supabaseBulkLookup.audit.test.js"
+  ],
+  "startedAt": "2026-11-28T22:04:54.821Z",
+  "end": "2026-11-28T22:05:54.892Z",
+  "exitCode": null
+}

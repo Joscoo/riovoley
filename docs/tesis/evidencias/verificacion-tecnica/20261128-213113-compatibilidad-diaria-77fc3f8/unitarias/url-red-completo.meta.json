@@ -1,0 +1,24 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "--require",
+    "./scripts/production/cra-release-preload.cjs",
+    "--require",
+    "./scripts/audit/maintenance/coverage-preload.cjs",
+    "node_modules/react-scripts/scripts/test.js",
+    "--watchAll=false",
+    "--runInBand",
+    "--no-cache",
+    "--coverage",
+    "--coverageReporters=json-summary",
+    "--coverageDirectory=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261128-213113-compatibilidad-diaria-77fc3f8\\unitarias\\cobertura-url-red-completo",
+    "--json",
+    "--outputFile=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261128-213113-compatibilidad-diaria-77fc3f8\\unitarias\\url-red-completo.json"
+  ],
+  "start": "2026-11-29T19:20:22.312Z",
+  "end": "2026-11-29T19:24:10.602Z",
+  "durationSeconds": 228.29,
+  "exitCode": 4294967295,
+  "signal": null,
+  "cwd": "."
+}

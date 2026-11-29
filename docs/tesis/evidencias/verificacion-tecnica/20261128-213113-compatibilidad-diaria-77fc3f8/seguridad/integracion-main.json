@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-29T20:07:09.815Z",
+  "beforeCommit": "ed6c895",
+  "candidateCommit": "5bfd27088c6727f2cb08f233fe80ed41f1f2d4ff",
+  "upstreamMain": "3091c0977857766ad88646ed3336f5e92d8411c4",
+  "changedFilesSinceTestedApplication": [
+    "src/features/gamification/infrastructure/repositories/supabaseGamificationRepository.test.js"
+  ],
+  "applicationCodeUnchanged": true,
+  "conflictResolution": "Retained audited local changes: conditional panel headings, mobile navbar width and derived-state write restriction; both upstream UI changes already present. Main adds one RPC repository test.",
+  "productionChanged": false
+}

@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "scripts/audit/maintenance/jest-api.cjs",
+    "--label=jest-final-lotes"
+  ],
+  "start": "2026-11-29T19:30:26.553Z",
+  "end": "2026-11-29T19:31:10.013Z",
+  "durationSeconds": 43.46,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

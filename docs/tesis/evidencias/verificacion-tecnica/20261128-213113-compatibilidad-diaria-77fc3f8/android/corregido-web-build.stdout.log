@@ -1,0 +1,62 @@
+Creating an optimized production build...
+Compiled successfully.
+
+File sizes after gzip:
+
+  201.92 kB  build-safe\static\js\main.2644130c.js
+  137.32 kB  build-safe\static\js\291.2c352763.chunk.js
+  103.56 kB  build-safe\static\js\743.989676f4.chunk.js
+  46.31 kB   build-safe\static\js\52.63675f85.chunk.js
+  33.51 kB   build-safe\static\js\265.19ca3487.chunk.js
+  27.14 kB   build-safe\static\js\881.e66168aa.chunk.js
+  25.8 kB    build-safe\static\js\681.691b362e.chunk.js
+  24.83 kB   build-safe\static\css\main.14c5e8ac.css
+  17.38 kB   build-safe\static\js\175.e5cf2316.chunk.js
+  17.07 kB   build-safe\static\js\819.8dfac7ad.chunk.js
+  16.81 kB   build-safe\static\js\51.66a84b3c.chunk.js
+  14.62 kB   build-safe\static\js\153.6fe4df76.chunk.js
+  13.9 kB    build-safe\static\js\327.465f55ec.chunk.js
+  13.28 kB   build-safe\static\js\516.8bac3147.chunk.js
+  11.7 kB    build-safe\static\js\82.36c20ece.chunk.js
+  10.46 kB   build-safe\static\js\963.b578e43f.chunk.js
+  9.31 kB    build-safe\static\js\957.a07f87b5.chunk.js
+  8.99 kB    build-safe\static\js\377.f47d8f66.chunk.js
+  8.5 kB     build-safe\static\js\116.d0fbb6ab.chunk.js
+  7.9 kB     build-safe\static\js\331.ee3873b3.chunk.js
+  7.2 kB     build-safe\static\js\271.9728002a.chunk.js
+  6.9 kB     build-safe\static\js\798.f051d4fc.chunk.js
+  5.87 kB    build-safe\static\js\50.8c71acc0.chunk.js
+  5.48 kB    build-safe\static\js\145.ff4118d1.chunk.js
+  5.45 kB    build-safe\static\js\982.d3bcbf92.chunk.js
+  4.14 kB    build-safe\static\js\290.5d9df275.chunk.js
+  3.57 kB    build-safe\static\js\588.16223d5f.chunk.js
+  3.34 kB    build-safe\static\js\656.4627002a.chunk.js
+  3.24 kB    build-safe\static\js\323.7fa02d82.chunk.js
+  3.14 kB    build-safe\static\js\365.4f7bb0f8.chunk.js
+  3.1 kB     build-safe\static\js\601.371ce1a4.chunk.js
+  2.94 kB    build-safe\static\js\126.97cd30b5.chunk.js
+  2.59 kB    build-safe\static\js\747.cf8ee776.chunk.js
+  2.25 kB    build-safe\static\js\403.a323feda.chunk.js
+  2.21 kB    build-safe\static\js\275.79c1f2cb.chunk.js
+  2.16 kB    build-safe\static\js\245.0492fd37.chunk.js
+  1.72 kB    build-safe\static\js\206.5267047a.chunk.js
+  1.35 kB    build-safe\static\js\133.a038b162.chunk.js
+  620 B      build-safe\static\js\789.23a8067d.chunk.js
+  443 B      build-safe\static\js\970.00274ca8.chunk.js
+  310 B      build-safe\static\js\722.2d0be2be.chunk.js
+  292 B      build-safe\static\js\127.2f3b5bc8.chunk.js
+
+The project was built assuming it is hosted at /.
+You can control this with the homepage field in your package.json.
+
+The .e2e-local\native-local\20261129193643\project\build-safe folder is ready to be deployed.
+You may serve it with a static server:
+
+  npm install -g serve
+  serve -s .e2e-local\native-local\20261129193643\project\build-safe
+
+Find out more about deployment here:
+
+  https://cra.link/deployment
+
+

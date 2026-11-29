@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-28T21:42:29.854Z",
+  "exitCode": 0,
+  "sqlSha256": "070ca1506187117dec4c572b568eb9f540949441b22e23391f342e73b6627b1e",
+  "baselineFingerprint": "f7bf167b696c3ed5e3cc601a97e132f5",
+  "returnedFingerprint": "f7bf167b696c3ed5e3cc601a97e132f5",
+  "fingerprintMatches": true,
+  "comparedRelations": 4,
+  "contentsMatch": true,
+  "sequencesReset": false,
+  "productionChanged": false
+}

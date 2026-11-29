@@ -1,0 +1,100 @@
+{
+  "at": "2026-11-28T21:36:34.260Z",
+  "phase": "red",
+  "executed": 18,
+  "passed": 5,
+  "failed": 13,
+  "results": [
+    {
+      "name": "current-invoker-rpc-awards-exactly-eight",
+      "state": "FALLIDO",
+      "message": "HTTP_403_42501"
+    },
+    {
+      "name": "repeat-rpc-no-second-award",
+      "state": "FALLIDO",
+      "message": "HTTP_403_42501"
+    },
+    {
+      "name": "legacy-state-interruption-already-has-one-ledger",
+      "state": "FALLIDO",
+      "message": "HTTP_403_42501"
+    },
+    {
+      "name": "legacy-two-singular-responses-and-duplicate-existing-id",
+      "state": "FALLIDO",
+      "message": "HTTP_403_42501"
+    },
+    {
+      "name": "legacy-state-then-new-rpc-then-old-ledger",
+      "state": "FALLIDO",
+      "message": "HTTP_403_42501"
+    },
+    {
+      "name": "new-rpc-then-legacy-two-requests",
+      "state": "FALLIDO",
+      "message": "HTTP_403_42501"
+    },
+    {
+      "name": "twelve-concurrent-mixed-requests-one-ledger",
+      "state": "FALLIDO",
+      "message": "HTTP_403_42501"
+    },
+    {
+      "name": "concurrent-rpcs-have-one-awarded-result",
+      "state": "FALLIDO",
+      "message": "HTTP_403_42501"
+    },
+    {
+      "name": "repair-today-state-without-ledger",
+      "state": "FALLIDO",
+      "message": "HTTP_403_42501"
+    },
+    {
+      "name": "forged-state-date-and-count-rejected-or-canonical",
+      "state": "FALLIDO",
+      "message": "HTTP_403_42501"
+    },
+    {
+      "name": "forged-ledger-date-and-amount-rejected-or-canonical",
+      "state": "FALLIDO",
+      "message": "HTTP_403_42501"
+    },
+    {
+      "name": "another-user-ledger-and-state-denied",
+      "state": "APROBADO"
+    },
+    {
+      "name": "anonymous-rpc-and-both-legacy-routes-denied",
+      "state": "APROBADO"
+    },
+    {
+      "name": "suspended-rpc-and-both-legacy-routes-denied",
+      "state": "APROBADO"
+    },
+    {
+      "name": "athlete-non-daily-source-denied",
+      "state": "APROBADO"
+    },
+    {
+      "name": "athlete-cannot-edit-or-delete-daily-xp",
+      "state": "FALLIDO",
+      "message": "HTTP_403_42501"
+    },
+    {
+      "name": "athlete-cannot-delete-reward-state",
+      "state": "FALLIDO",
+      "message": "HTTP_403_42501"
+    },
+    {
+      "name": "staff-rpc-skips-and-staff-non-daily-insert-retained",
+      "state": "APROBADO"
+    }
+  ],
+  "realPostgreSQL": true,
+  "realPostgREST": true,
+  "syntheticJwt": true,
+  "realAuthLogin": false,
+  "providerRequests": false,
+  "productionChanged": false
+}

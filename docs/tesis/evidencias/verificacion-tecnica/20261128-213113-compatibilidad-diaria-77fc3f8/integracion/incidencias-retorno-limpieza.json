@@ -1,0 +1,13 @@
+{
+  "at": "2026-11-28T21:46:23.373Z",
+  "returnFirstAttempt": {
+    "exitCode": 1,
+    "cause": "EEXIST: earlier return SQL preserved; changed naming to append timestamp, no SQL executed by this failed attempt"
+  },
+  "cleanupFirstAttempt": {
+    "exitCode": 1,
+    "cause": "students_user_id_fkey: fixture student rows must be removed before fixture core users; first auth delete had committed",
+    "fix": "Cleanup now removes only the four owned fixture identities in FK order inside one transaction; no sequence reset"
+  },
+  "productionChanged": false
+}

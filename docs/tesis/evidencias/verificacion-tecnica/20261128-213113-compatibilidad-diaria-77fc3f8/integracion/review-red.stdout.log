@@ -1,0 +1,2 @@
+{"phase":"review","executed":29,"passed":27,"failed":2,"failures":[{"name":"null-canonical-role-cannot-obtain-daily-xp","state":"FALLIDO","message":"Expected values to be strictly equal:\n+ actual - expected\n\n+ undefined\n- true\n"},{"name":"student-account-without-athlete-relation-preserves-skipped-contract","state":"FALLIDO","message":"HTTP_500_P0002"}]}
+

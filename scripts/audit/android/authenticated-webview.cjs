@@ -32,9 +32,11 @@ const {connect}=require('../security/local-db.cjs');
  async function verify(code,name,fn){const start=Date.now();try{await fn();cases.push({code,name,state:'APROBADO',seconds:(Date.now()-start)/1000});}catch(e){cases.push({code,name,state:'FALLIDO',seconds:(Date.now()-start)/1000,error:c.scrub(e.message)});throw e;}}
  try {
   before=await reward();
-  const inspection=JSON.parse(fs.readFileSync(path.join(h.evidence,'android/apk-privado-inspeccion-cierre.json'),'utf8'));
+  const inspectionFiles=fs.readdirSync(path.join(h.evidence,'android')).filter(n=>n.startsWith('apk-privado-inspeccion-cierre')&&n.endsWith('.json'));
+  const inspection=inspectionFiles.map(n=>JSON.parse(fs.readFileSync(path.join(h.evidence,'android',n),'utf8'))).find(item=>item.sha256===expectedSha256);
+  assert.ok(inspection,'La inspeccion debe corresponder al APK actual');
   assert.equal(inspection.state,'APROBADO');assert.equal(inspection.sha256,expectedSha256);
-  const avd=await adbRun('identidad-avd',['emu','avd','name']);assert.equal(avd.stdout.trim().split(/\r?\n/)[0].trim(),profile.avdName);
+  const avd=await adbRun('identidad-avd',['emu','avd','name']);assert.equal(avd.stdout.trim().split(/[\r\n]+/)[0].trim(),profile.avdName);
   identityVerified=true;
   await verify('N-artefacto','El paquete instalado coincide con el APK privado compilado',async()=>{
    const installed=await adbRun('apk-ruta',['shell','pm','path',pkg]);

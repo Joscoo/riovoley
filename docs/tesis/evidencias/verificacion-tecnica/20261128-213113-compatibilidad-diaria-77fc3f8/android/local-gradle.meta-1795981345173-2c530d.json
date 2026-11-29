@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\WINDOWS\\system32\\cmd.exe",
+    "/d",
+    "/c",
+    "gradlew.bat :app:assembleDebug :app:testDebugUnitTest --offline --no-daemon --no-configuration-cache --console=plain --stacktrace --max-workers=2"
+  ],
+  "cwd": ".e2e-local/native-local/20261129193643/project/android",
+  "startedAt": "2026-11-29T19:39:35.399Z",
+  "finishedAt": "2026-11-29T19:42:25.130Z",
+  "durationSeconds": 169.731,
+  "exitCode": 0,
+  "rawLogsPrivate": true,
+  "environmentValuesRecorded": false
+}

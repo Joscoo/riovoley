@@ -1,0 +1,13 @@
+{
+  "at": "2026-11-29T19:44:05.400Z",
+  "deviceDefaults": {
+    "iPad (gen 7)": "webkit",
+    "iPhone 12": "webkit",
+    "iPhone 14 Pro Max": "webkit",
+    "Desktop Chrome": "chromium"
+  },
+  "configuredProfiles": 7,
+  "webkitProfiles": 3,
+  "chromiumProfiles": 4,
+  "physicalDevicesUsed": false
+}

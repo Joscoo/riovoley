@@ -1,0 +1,272 @@
+[
+  {
+    "item": "XP acumulada",
+    "file": "src/features/gamification/application/useCases/createGamificationUseCases.test.js",
+    "cases": [
+      {
+        "name": "createGamificationUseCases loadStudentGamificationByStudentIdUseCase deriva progreso cuando no existe perfil persistido",
+        "status": "passed"
+      },
+      {
+        "name": "createGamificationUseCases processPhysicalTestRecordedUseCase persiste perfil y proyecciones derivadas",
+        "status": "passed"
+      }
+    ],
+    "executed": 2,
+    "passed": 2,
+    "dependency": "Mocks or in-memory repository",
+    "limitation": "XP positiva y proyección numérica; no prueba todos los umbrales."
+  },
+  {
+    "item": "Niveles y progreso",
+    "file": "src/features/gamification/application/useCases/createGamificationUseCases.test.js",
+    "cases": [
+      {
+        "name": "createGamificationUseCases loadStudentGamificationByStudentIdUseCase deriva progreso cuando no existe perfil persistido",
+        "status": "passed"
+      },
+      {
+        "name": "createGamificationUseCases processPhysicalTestRecordedUseCase persiste perfil y proyecciones derivadas",
+        "status": "passed"
+      }
+    ],
+    "executed": 2,
+    "passed": 2,
+    "dependency": "Mocks or in-memory repository",
+    "limitation": "Progreso no negativo y nivel numérico; sin cobertura exhaustiva de límites entre niveles."
+  },
+  {
+    "item": "Historial XP y persistencia lógica",
+    "file": "src/features/gamification/application/useCases/gamification.audit.integration.test.js",
+    "cases": [
+      {
+        "name": "auditoria: registrar asistencia produce XP mediante el servicio y casos de uso reales",
+        "status": "passed"
+      },
+      {
+        "name": "auditoria: actualizar la misma asistencia no duplica XP ni monedas",
+        "status": "passed"
+      },
+      {
+        "name": "auditoria: crear y modificar un pago recalcula el ledger sin duplicar la fuente",
+        "status": "passed"
+      },
+      {
+        "name": "auditoria: crear y modificar una evaluacion conserva un unico movimiento base de XP",
+        "status": "passed"
+      }
+    ],
+    "executed": 4,
+    "passed": 4,
+    "dependency": "Mocks or in-memory repository",
+    "limitation": "Estado en memoria y fuentes sin duplicados; no PostgreSQL."
+  },
+  {
+    "item": "Rachas",
+    "file": "src/features/gamification/application/useCases/createGamificationUseCases.test.js",
+    "cases": [
+      {
+        "name": "createGamificationUseCases loadStudentGamificationByStudentIdUseCase deriva progreso cuando no existe perfil persistido",
+        "status": "passed"
+      }
+    ],
+    "executed": 1,
+    "passed": 1,
+    "dependency": "Mocks or in-memory repository",
+    "limitation": "Una racha semanal esperada en fixture; no todos los calendarios."
+  },
+  {
+    "item": "Logros",
+    "file": "src/features/gamification/application/useCases/createGamificationUseCases.test.js",
+    "cases": [
+      {
+        "name": "createGamificationUseCases loadStudentGamificationByStudentIdUseCase deriva progreso cuando no existe perfil persistido",
+        "status": "passed"
+      }
+    ],
+    "executed": 1,
+    "passed": 1,
+    "dependency": "Mocks or in-memory repository",
+    "limitation": "Primer test, primer pago y logros bloqueados en fixture."
+  },
+  {
+    "item": "Retos y campañas",
+    "file": "src/features/gamification/application/useCases/createGamificationUseCases.test.js",
+    "cases": [
+      {
+        "name": "createGamificationUseCases loadStudentGamificationByStudentIdUseCase deriva progreso cuando no existe perfil persistido",
+        "status": "passed"
+      },
+      {
+        "name": "createGamificationUseCases processPhysicalTestRecordedUseCase persiste perfil y proyecciones derivadas",
+        "status": "passed"
+      }
+    ],
+    "executed": 2,
+    "passed": 2,
+    "dependency": "Mocks or in-memory repository",
+    "limitation": "Proyecciones y llamadas a reemplazo simuladas; no persistencia real de campañas."
+  },
+  {
+    "item": "Clasificaciones por categoría",
+    "file": "src/features/gamification/application/useCases/createGamificationUseCases.test.js",
+    "cases": [
+      {
+        "name": "createGamificationUseCases loadStudentGamificationByStudentIdUseCase construye ranking derivado cuando no hay snapshot publico",
+        "status": "passed"
+      },
+      {
+        "name": "createGamificationUseCases listCategoryLeaderboardsUseCase prioriza la categoria aunque reciba un ageBand",
+        "status": "passed"
+      }
+    ],
+    "executed": 2,
+    "passed": 2,
+    "dependency": "Mocks or in-memory repository",
+    "limitation": "Categoría y filas derivadas; repositorio simulado."
+  },
+  {
+    "item": "Identidad, títulos y avatar",
+    "file": "src/features/gamification/application/useCases/createGamificationUseCases.test.js",
+    "cases": [
+      {
+        "name": "createGamificationUseCases updateStudentIdentityUseCase permite guardar apodo y titulo desbloqueado",
+        "status": "passed"
+      },
+      {
+        "name": "createGamificationUseCases avatarCatalog expone modelos fijos por estilo con opciones disponibles y bloqueadas",
+        "status": "passed"
+      },
+      {
+        "name": "createGamificationUseCases buildAvatarUrl varia de forma determinista por modelSlug",
+        "status": "passed"
+      },
+      {
+        "name": "createGamificationUseCases proyecta el shape esperado para avatarModelOptions con grupos disponibles y bloqueados",
+        "status": "passed"
+      },
+      {
+        "name": "createGamificationUseCases preserves a readable variant label for expanded cosmetics inside the projected catalog",
+        "status": "passed"
+      }
+    ],
+    "executed": 5,
+    "passed": 5,
+    "dependency": "Mocks or in-memory repository",
+    "limitation": "Identidad y catálogo; servicio y repositorio simulados."
+  },
+  {
+    "item": "Wallet y monedas",
+    "file": "src/features/gamification/application/useCases/gamification.audit.integration.test.js",
+    "cases": [
+      {
+        "name": "auditoria: registrar asistencia produce XP mediante el servicio y casos de uso reales",
+        "status": "passed"
+      },
+      {
+        "name": "auditoria: actualizar la misma asistencia no duplica XP ni monedas",
+        "status": "passed"
+      }
+    ],
+    "executed": 2,
+    "passed": 2,
+    "dependency": "Mocks or in-memory repository",
+    "limitation": "Saldo en memoria; se complementa con formateo del wallet en Foundation."
+  },
+  {
+    "item": "Compras cosméticas",
+    "file": "src/features/gamification/application/useCases/createGamificationUseCases.test.js",
+    "cases": [
+      {
+        "name": "createGamificationUseCases purchaseCosmeticItemUseCase compra sin recargar el agregado completo",
+        "status": "passed"
+      },
+      {
+        "name": "createGamificationUseCases purchaseCosmeticItemUseCase bloquea cosmeticos de prestigio que aun no se han desbloqueado",
+        "status": "passed"
+      }
+    ],
+    "executed": 2,
+    "passed": 2,
+    "dependency": "Mocks or in-memory repository",
+    "limitation": "Delegación, bloqueo por prestigio y respuesta; no transacción de compra en PostgreSQL."
+  },
+  {
+    "item": "Equipar y desequipar",
+    "file": "src/features/gamification/application/useCases/createGamificationUseCases.test.js",
+    "cases": [
+      {
+        "name": "createGamificationUseCases equipCosmeticItemUseCase equipa un item ya adquirido sin recargar el agregado",
+        "status": "passed"
+      },
+      {
+        "name": "createGamificationUseCases unequipCosmeticItemUseCase retira un slot equipado sin recargar el agregado",
+        "status": "passed"
+      }
+    ],
+    "executed": 2,
+    "passed": 2,
+    "dependency": "Mocks or in-memory repository",
+    "limitation": "Delegación y proyección con repositorio simulado."
+  },
+  {
+    "item": "Recompensa diaria",
+    "file": "src/features/gamification/application/useCases/gamification.audit.integration.test.js",
+    "cases": [
+      {
+        "name": "auditoria: el servicio de recompensa diaria conserva el estado entre dos llamadas",
+        "status": "passed"
+      }
+    ],
+    "executed": 1,
+    "passed": 1,
+    "dependency": "Mocks or in-memory repository",
+    "limitation": "Memoria; además 30 controles PostgreSQL/PostgREST en clon separado."
+  },
+  {
+    "item": "Asistencia y gamificación",
+    "file": "src/features/gamification/application/useCases/gamification.audit.integration.test.js",
+    "cases": [
+      {
+        "name": "auditoria: registrar asistencia produce XP mediante el servicio y casos de uso reales",
+        "status": "passed"
+      },
+      {
+        "name": "auditoria: actualizar la misma asistencia no duplica XP ni monedas",
+        "status": "passed"
+      }
+    ],
+    "executed": 2,
+    "passed": 2,
+    "dependency": "Mocks or in-memory repository",
+    "limitation": "Módulos reales y repositorio en memoria."
+  },
+  {
+    "item": "Pagos y gamificación",
+    "file": "src/features/gamification/application/useCases/gamification.audit.integration.test.js",
+    "cases": [
+      {
+        "name": "auditoria: crear y modificar un pago recalcula el ledger sin duplicar la fuente",
+        "status": "passed"
+      }
+    ],
+    "executed": 1,
+    "passed": 1,
+    "dependency": "Mocks or in-memory repository",
+    "limitation": "Crear/modificar y recalcular en memoria; sin pago institucional."
+  },
+  {
+    "item": "Evaluación física y gamificación",
+    "file": "src/features/gamification/application/useCases/gamification.audit.integration.test.js",
+    "cases": [
+      {
+        "name": "auditoria: crear y modificar una evaluacion conserva un unico movimiento base de XP",
+        "status": "passed"
+      }
+    ],
+    "executed": 1,
+    "passed": 1,
+    "dependency": "Mocks or in-memory repository",
+    "limitation": "Crear/modificar y movimiento único en memoria."
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "-NoProfile",
+    "-Command",
+    "Get-CimInstance Win32_OperatingSystem | Select-Object FreePhysicalMemory,TotalVisibleMemorySize | ConvertTo-Json -Compress"
+  ],
+  "start": "2026-11-29T20:10:15.936Z",
+  "end": "2026-11-29T20:10:16.571Z",
+  "durationSeconds": 0.635,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

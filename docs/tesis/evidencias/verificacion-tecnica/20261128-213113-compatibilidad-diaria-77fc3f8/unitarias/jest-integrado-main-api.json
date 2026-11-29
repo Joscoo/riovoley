@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-29T20:09:05.579Z",
+  "startedAt": "2026-11-29T20:07:14.200Z",
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "D:\\Riovoley\\riovoley\\scripts\\audit\\maintenance\\jest-api.cjs",
+    "--label=jest-integrado-main",
+    "--evidence=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261128-213113-compatibilidad-diaria-77fc3f8"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 111.379,
+  "configuration": "Installed react-scripts createJestConfig, unchanged; Jest runCLI API audit entry point",
+  "tests": 453,
+  "passed": 453,
+  "failed": 0,
+  "suites": 93
+}

@@ -1,0 +1,21 @@
+{
+  "at": "2026-11-28T22:03:22.708Z",
+  "method": "GET students user_id plus HEAD users id.in, existing local dummy service key, loopback only",
+  "studentIds": 224,
+  "observed": [
+    {
+      "path": "/rest/v1/students",
+      "requestTargetBytes": 32,
+      "status": 200
+    },
+    {
+      "path": "/rest/v1/users",
+      "requestTargetBytes": 8770,
+      "status": 414
+    }
+  ],
+  "errorCode": null,
+  "errorStatus": 414,
+  "productionChanged": false,
+  "returnedRowsPublished": false
+}

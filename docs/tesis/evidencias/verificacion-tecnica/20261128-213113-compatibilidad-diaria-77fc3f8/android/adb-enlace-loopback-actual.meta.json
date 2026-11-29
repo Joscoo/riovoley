@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "-NoProfile",
+    "-Command",
+    "Get-NetTCPConnection -State Listen -LocalPort 5037 | Select-Object -ExpandProperty LocalAddress | ConvertTo-Json -Compress"
+  ],
+  "start": "2026-11-29T20:10:58.002Z",
+  "end": "2026-11-29T20:10:59.041Z",
+  "durationSeconds": 1.039,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

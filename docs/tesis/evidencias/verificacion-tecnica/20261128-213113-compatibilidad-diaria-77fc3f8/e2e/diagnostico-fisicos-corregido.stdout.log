@@ -1,0 +1,9 @@
+
+Running 3 tests using 1 worker
+
+  ✓  1 [tablet-768] › tests\e2e\filters-sorting.physical-tests.spec.js:7:1 › physical-tests: filtros + orden + limpiar filtros (6.5s)
+  ✓  2 [tablet-768] › tests\e2e\filters-sorting.physical-tests.spec.js:7:1 › physical-tests: filtros + orden + limpiar filtros (5.9s)
+  ✓  3 [tablet-768] › tests\e2e\filters-sorting.physical-tests.spec.js:7:1 › physical-tests: filtros + orden + limpiar filtros (5.4s)
+
+  3 passed (22.4s)
+

@@ -1,0 +1,27 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "D:\\Riovoley\\riovoley\\node_modules\\@playwright\\test\\cli.js",
+    "test",
+    "tests/e2e/admin.modules-navigation.spec.js",
+    "tests/e2e/admin.provisioning-notifications.smoke.spec.js",
+    "tests/e2e/asistencias.guided.review.spec.js",
+    "tests/e2e/filters-sorting.phase2-lists.spec.js",
+    "tests/e2e/filters-sorting.physical-tests.spec.js",
+    "tests/e2e/filters-sorting.tables.spec.js",
+    "tests/e2e/filters-sorting.user-management.spec.js",
+    "tests/e2e/responsive.smoke.spec.js",
+    "tests/e2e/roles.modules-navigation.spec.js",
+    "tests/e2e/roles.panels-navigation.smoke.spec.js",
+    "--config=playwright.local.config.cjs",
+    "--grep-invert=public route responsive guard",
+    "--workers=1",
+    "--global-timeout=900000"
+  ],
+  "start": "2026-11-28T21:54:30.543Z",
+  "end": "2026-11-28T22:09:33.433Z",
+  "durationSeconds": 902.89,
+  "exitCode": 1,
+  "signal": null,
+  "cwd": "."
+}

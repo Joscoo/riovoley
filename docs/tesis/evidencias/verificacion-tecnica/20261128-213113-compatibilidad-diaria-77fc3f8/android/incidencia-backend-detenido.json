@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-29T19:35:32.899Z",
+  "stage": "LOCAL_DOCKER_AND_API_UNAVAILABLE",
+  "apiConnectionRefused": true,
+  "dockerEngineAvailable": false,
+  "nativeCompilationNotYetExecuted": true,
+  "ownStalledAuditBuilderStopped": true,
+  "localAuthProbeNowHas15SecondTimeout": true,
+  "productionChanged": false
+}

@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "--max-old-space-size=768",
+    "--require",
+    "D:\\Riovoley\\riovoley\\scripts\\production\\cra-release-preload.cjs",
+    "D:\\Riovoley\\riovoley\\node_modules\\react-scripts\\scripts\\build.js"
+  ],
+  "cwd": "",
+  "startedAt": "2026-11-29T19:36:51.744Z",
+  "finishedAt": "2026-11-29T19:39:23.598Z",
+  "durationSeconds": 151.854,
+  "exitCode": 0,
+  "rawLogsPrivate": true,
+  "environmentValuesRecorded": false
+}

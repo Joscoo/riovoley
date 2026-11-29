@@ -1,0 +1,13 @@
+{
+  "at": "2026-11-29T19:24:05.923Z",
+  "firstTargetedRun": {
+    "exitCode": null,
+    "timedOutAfterSeconds": 60,
+    "noTestResultsGenerated": true
+  },
+  "fullRetry": {
+    "stoppedBeforeAnyResults": true,
+    "processIdCheckedBeforeStopping": true
+  },
+  "scope": "Tool startup issue, no assertion results; not counted as failed business cases"
+}

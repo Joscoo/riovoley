@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "scripts/audit/maintenance/jest-api.cjs",
+    "--label=jest-final-auditoria"
+  ],
+  "start": "2026-11-29T19:32:23.222Z",
+  "end": "2026-11-29T19:33:05.694Z",
+  "durationSeconds": 42.472,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

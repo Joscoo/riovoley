@@ -1,0 +1,11 @@
+{
+  "at": "2026-11-29T20:18:48.117Z",
+  "firstSealAttempt": "Blocked by broken relative link, before seal creation",
+  "file": "MATRIZ_VERIFICACIONES_TESIS.md",
+  "beforeSha256": "d318f6dd6ce92124420c0fe2581b8ac36c62bc07f767388600e1835f336ab4de",
+  "afterSha256": "ccb6b0c9627eafc5a039ea5d2be26a461df120549b41f5bd5441c2760aca25ee",
+  "generator": "scripts/audit/maintenance/write-current-audit.cjs",
+  "generatorBeforeSha256": "eae4b54916b78f2aa4f8b90f70fcd7a0b62adf0e053279ef9453758daa8a9cd5",
+  "generatorAfterSha256": "5e83512c4f8060a9825ea8bc9a083340287542ae31abbefae590f1a43903dbdd",
+  "testResultStatesChanged": false
+}

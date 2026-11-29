@@ -1,0 +1,351 @@
+{
+  "at": "2026-11-28T21:52:56.647013+00:00",
+  "apkHashVerified": true,
+  "apkSha256": "f5273cca88318fd34d46b5e02f71c48df8e15d72025f593b35178b45fcec25e2",
+  "webAssetsCompared": 66,
+  "webAssets": [
+    {
+      "file": "404.html",
+      "sha256": "e563e1ff4560580c7c3df289ee273261e581077bbfef8dc3a9a58d1c3952c8ab",
+      "matches": true
+    },
+    {
+      "file": "apple-touch-icon.png",
+      "sha256": "12f642b105c2a77c89ef3315f7b9f6d2ee14160ec78079e2a9f63f646b36c915",
+      "matches": true
+    },
+    {
+      "file": "asset-manifest.json",
+      "sha256": "7989d338fe6cb469c9c8b2042777f47df8dce11d3b4e95f892abe922397117da",
+      "matches": true
+    },
+    {
+      "file": "favicon-48x48.png",
+      "sha256": "6a664d1b4558d49d420fe53a154890f5a24b313fbc6421cbf2b0b1f077cdfeed",
+      "matches": true
+    },
+    {
+      "file": "favicon-96x96.png",
+      "sha256": "b0676da3dd3f3fab7183121b1ce3f058408e7dd9aa762269dafe87c2b4612021",
+      "matches": true
+    },
+    {
+      "file": "favicon.ico",
+      "sha256": "3d10f7da6c603178340081668c4ac5b3ae9743ca9a262ab0fcd312fbb9f48bdd",
+      "matches": true
+    },
+    {
+      "file": "images/2.png",
+      "sha256": "83f833f4b66116b45e8cbd101e06664343781a4b124f736ef76fa84ef9ac2859",
+      "matches": true
+    },
+    {
+      "file": "images/court-poster.webp",
+      "sha256": "853a1dc737f8e4bc2142d3bed1c934b60207e212904761e9eca31be3e37fa2e4",
+      "matches": true
+    },
+    {
+      "file": "images/logoRio-nav.webp",
+      "sha256": "5364c6581aed273608bf0c5b02fb5b3220b525c1edfdcfc2c185a036d8dfc9a6",
+      "matches": true
+    },
+    {
+      "file": "images/logoRio.png",
+      "sha256": "8339b916cc6a0a7e9cc6aea7509dc608b50775589c8a3ed69c9e1a6e768cbb57",
+      "matches": true
+    },
+    {
+      "file": "index.html",
+      "sha256": "7be44b5ab3cf82d0e922ba31aba21556195489f54870ea0e1f946301102d415e",
+      "matches": true
+    },
+    {
+      "file": "logo192.png",
+      "sha256": "093ba7f5f816b8a55175b637a6be72112843bc52424374016bdf06ac0905d6ab",
+      "matches": true
+    },
+    {
+      "file": "logo512.png",
+      "sha256": "c466f041fff2eee3a084154de16216b32acd59a51994d67c9927139e4ace900b",
+      "matches": true
+    },
+    {
+      "file": "logoRio.ico",
+      "sha256": "c5a09b73634565b031b0380ed2c60a4daab140c949b1da084848475c8beed7de",
+      "matches": true
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "fe96404cf250253191f98b621067ba7646b6d96bb20a1b8307adc3d7ca5621bb",
+      "matches": true
+    },
+    {
+      "file": "robots.txt",
+      "sha256": "d371fe79c32a33248d79bc4b1dc44b824fe75b7d97bddfe54856e6568749005f",
+      "matches": true
+    },
+    {
+      "file": "sitemap.xml",
+      "sha256": "d96568aad0f7000c1084bc1563674eb381b8ee724dbf51f64fccd098de7e4a36",
+      "matches": true
+    },
+    {
+      "file": "static/css/main.14c5e8ac.css",
+      "sha256": "6937f98f89f046770ecd828a81bfb49a4562e9ea35ca1a4b367fe03d383b9613",
+      "matches": true
+    },
+    {
+      "file": "static/js/116.d0fbb6ab.chunk.js",
+      "sha256": "3392ad343142af0da596496bc6cc4c5737fda5e7c2e97158ffc9364b73d3458e",
+      "matches": true
+    },
+    {
+      "file": "static/js/126.97cd30b5.chunk.js",
+      "sha256": "83b3144d91f3c3e4d409de9b30082fb7137d1004933b217d97e3333671d869c3",
+      "matches": true
+    },
+    {
+      "file": "static/js/127.2f3b5bc8.chunk.js",
+      "sha256": "ff16adb3f9e90f11576e76ae1d4a4978ee914344dde533b97fb9c31bb8ff4443",
+      "matches": true
+    },
+    {
+      "file": "static/js/133.a038b162.chunk.js",
+      "sha256": "74b1ac27c3f335f105b3b0b3893a56bc7000fde9245b3c15bded2fbd57cae08f",
+      "matches": true
+    },
+    {
+      "file": "static/js/145.ff4118d1.chunk.js",
+      "sha256": "f22299fdb51199398929fa4490207ade1ddc253726beb4316632365819b80a0b",
+      "matches": true
+    },
+    {
+      "file": "static/js/153.f84e2053.chunk.js",
+      "sha256": "28911c23531578624797242652dfb782c078e4ec5bc9eb65227fd155ff4eb42f",
+      "matches": true
+    },
+    {
+      "file": "static/js/175.e5cf2316.chunk.js",
+      "sha256": "4242308f3abf1bc9e116e07503c1f14c0d288786691c06e1a85aabb5ade63c99",
+      "matches": true
+    },
+    {
+      "file": "static/js/206.5267047a.chunk.js",
+      "sha256": "366e94545fb537bf17110306dfb7e3f34877f9cc0da769cead94db86f95ba899",
+      "matches": true
+    },
+    {
+      "file": "static/js/245.0492fd37.chunk.js",
+      "sha256": "54771432b280286096ac71e2c0712897ddfd0158a7615422c34587ee3bc33e5a",
+      "matches": true
+    },
+    {
+      "file": "static/js/265.19ca3487.chunk.js",
+      "sha256": "6945c10c3a55ccf7a2b56a91dc6b77fb2a536337ee37f50b9090a210d921ecfe",
+      "matches": true
+    },
+    {
+      "file": "static/js/271.9728002a.chunk.js",
+      "sha256": "670de000236316f8577ed2c975cdb0f85b003453ba7d3e5448818c279a8fabe4",
+      "matches": true
+    },
+    {
+      "file": "static/js/275.d8cc1068.chunk.js",
+      "sha256": "7d81ffc1fe40fa1fc664147aafe77ccbe78fb9de197a70c2003d1b68b8207e11",
+      "matches": true
+    },
+    {
+      "file": "static/js/290.5d9df275.chunk.js",
+      "sha256": "c7c03e494f4b211c0c6f4139d4fd296afb191c8417d619003ad2f7d0e4292165",
+      "matches": true
+    },
+    {
+      "file": "static/js/291.2c352763.chunk.js",
+      "sha256": "975bcb4d7f66da848ea810bbf89af13021b667cb4c97edc507951d67566866ec",
+      "matches": true
+    },
+    {
+      "file": "static/js/291.2c352763.chunk.js.LICENSE.txt",
+      "sha256": "80958b6372e26c25a362941c5fe0a9ef3601a973c8cb55105a4b42124e632134",
+      "matches": true
+    },
+    {
+      "file": "static/js/323.7fa02d82.chunk.js",
+      "sha256": "50c0a7692c62f40a158117768e7c8e3142fa96d208ac4f608074c482828a3caa",
+      "matches": true
+    },
+    {
+      "file": "static/js/327.465f55ec.chunk.js",
+      "sha256": "e242b5433846a46e99a1d0dbeec7c79005e9d76ff61e29ea31d5020aed7011fb",
+      "matches": true
+    },
+    {
+      "file": "static/js/331.ee3873b3.chunk.js",
+      "sha256": "cb76558789e8a145d0488e98e372a0c7cceda46f9570a915f63568198252bf74",
+      "matches": true
+    },
+    {
+      "file": "static/js/365.4f7bb0f8.chunk.js",
+      "sha256": "d8cd287d0519c386853bc564831b7910261aab74e3b12c1ddad26f5261617f2e",
+      "matches": true
+    },
+    {
+      "file": "static/js/377.f47d8f66.chunk.js",
+      "sha256": "8ead6fe56bdac3f0c3c860214c532e3990f6d1658fd2d4b15554027a67cfd5b5",
+      "matches": true
+    },
+    {
+      "file": "static/js/403.e58eb429.chunk.js",
+      "sha256": "3ace2f101438a59f5aa34c1268c33319fc8803a742e2f2f0b644fd91d7671cf6",
+      "matches": true
+    },
+    {
+      "file": "static/js/50.ee5da837.chunk.js",
+      "sha256": "93c171e2075baad475fe9cfc3b8da8c76381e16d5f692ad6fa1a479486bc9699",
+      "matches": true
+    },
+    {
+      "file": "static/js/51.66a84b3c.chunk.js",
+      "sha256": "ac9461ebb2fe686fb073b80ac7b70ce0082e92304be24a043a91f9afa898cd6e",
+      "matches": true
+    },
+    {
+      "file": "static/js/516.8bac3147.chunk.js",
+      "sha256": "73f42ea1954f8c5bf8263c649bd7070b00a8126b4ef065a1fb435c5ad1c2763e",
+      "matches": true
+    },
+    {
+      "file": "static/js/52.63675f85.chunk.js",
+      "sha256": "d94c662732e6e04644a3e2507ce8d6c80189249b7cbf314215269e76488c09ef",
+      "matches": true
+    },
+    {
+      "file": "static/js/52.63675f85.chunk.js.LICENSE.txt",
+      "sha256": "14df695afae02547795a493bf9378ec07ec67068d6289412b54e3b2d7db0c626",
+      "matches": true
+    },
+    {
+      "file": "static/js/588.16223d5f.chunk.js",
+      "sha256": "28d779ba6f0e3a271164f71e01638cccca858bb3d0f854965a33f12d9ea1b042",
+      "matches": true
+    },
+    {
+      "file": "static/js/601.371ce1a4.chunk.js",
+      "sha256": "aeb91b62debd04c49edd8d5854584be244b003ef50f9312e705f0886ed7ee38f",
+      "matches": true
+    },
+    {
+      "file": "static/js/656.4627002a.chunk.js",
+      "sha256": "ee033f11641e6692540693103f3c37c14a80c16074b127873f18c8763212175e",
+      "matches": true
+    },
+    {
+      "file": "static/js/681.cd61d7aa.chunk.js",
+      "sha256": "32e9cb71c06eca8f322284d6e1237245582865e1ae05497cc3ceb522dc6a4c30",
+      "matches": true
+    },
+    {
+      "file": "static/js/722.2d0be2be.chunk.js",
+      "sha256": "98c99bf5d34c51905b543b58fe7766ab4f5d43bdb9fef8534fc3e3b0522e6ece",
+      "matches": true
+    },
+    {
+      "file": "static/js/743.989676f4.chunk.js",
+      "sha256": "85177f75af089518cb3692873db2778998ee2e429937413f740a6aaa2a87ff13",
+      "matches": true
+    },
+    {
+      "file": "static/js/743.989676f4.chunk.js.LICENSE.txt",
+      "sha256": "c7d8505a1d02e6d89f8bf3126cf8b1671d623271dd09b0569c21d3dad514891c",
+      "matches": true
+    },
+    {
+      "file": "static/js/747.cf8ee776.chunk.js",
+      "sha256": "faaa93750f309a324365524fcd61fffa2987bb25703b9fa513f252f61b27d429",
+      "matches": true
+    },
+    {
+      "file": "static/js/789.23a8067d.chunk.js",
+      "sha256": "c83fc9f628b826b2d70cff8436d2b7404597925c5b746c3c0316dc23d9bf8ef3",
+      "matches": true
+    },
+    {
+      "file": "static/js/798.f051d4fc.chunk.js",
+      "sha256": "4f959a3ecbd1efea25826670c37ca6188598cd554c51e2baa8cde63a06873c2c",
+      "matches": true
+    },
+    {
+      "file": "static/js/819.8dfac7ad.chunk.js",
+      "sha256": "bd15568e01bddd6eb5cdb0c4530cef60f9ab6be01bfe0a64e84a28fa263abd85",
+      "matches": true
+    },
+    {
+      "file": "static/js/82.36c20ece.chunk.js",
+      "sha256": "aa08d831df38a4e563977ea4a43a37e10275e430d27270ef4477155530da5598",
+      "matches": true
+    },
+    {
+      "file": "static/js/82.36c20ece.chunk.js.LICENSE.txt",
+      "sha256": "8725b3b894c0bfbae3c65f4dc284212d8b76d1da041af93e0cf2d30315bc1f35",
+      "matches": true
+    },
+    {
+      "file": "static/js/881.e66168aa.chunk.js",
+      "sha256": "16e97502a39d507b47637a0083d0ecba3a5a6ace58377acc9708eee2541bc7b9",
+      "matches": true
+    },
+    {
+      "file": "static/js/957.6218fedd.chunk.js",
+      "sha256": "1bc3cc7d79e95d103d8a139f41da43008f9276b1c4e9a1668fe243e77ae17128",
+      "matches": true
+    },
+    {
+      "file": "static/js/963.b578e43f.chunk.js",
+      "sha256": "4c8a7b6a50f7c4586afa3a945a6be4626ccfe801c57077cb0b5b62b2fbac5fb7",
+      "matches": true
+    },
+    {
+      "file": "static/js/970.00274ca8.chunk.js",
+      "sha256": "571df9dcadcd760b9c469258b01a39e1f149d495b4aaea64ad21d8787dc88588",
+      "matches": true
+    },
+    {
+      "file": "static/js/982.d3bcbf92.chunk.js",
+      "sha256": "c3f84bb86d09b0cf5830634c66e33bd1a4a64aaf89f9f7b469bc7a91ad3d167a",
+      "matches": true
+    },
+    {
+      "file": "static/js/main.f5edbd73.js",
+      "sha256": "0b306faef20ebe338fc85e73cef74438e9b6f00484a4adc94841b42df038d9fc",
+      "matches": true
+    },
+    {
+      "file": "static/js/main.f5edbd73.js.LICENSE.txt",
+      "sha256": "52deabdf413d8a51ee2f82b14062506927b9b7240265d75e3b601b3c1404887a",
+      "matches": true
+    },
+    {
+      "file": "videos/bg-video-mobile.mp4",
+      "sha256": "304bb9da41585813af86f24306f4d100dc4ebe5d700f4ad7588c559c25d3ff8a",
+      "matches": true
+    },
+    {
+      "file": "videos/bg-video.mp4",
+      "sha256": "e39e00ae97e58e093147e1653c2338239b5354c44034e5c5476e8e61507e3b9c",
+      "matches": true
+    }
+  ],
+  "nativeJUnit": [
+    {
+      "suite": "com.getcapacitor.myapp.ExampleUnitTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "nativeJUnitScope": "Template unit test; not business-module validation",
+  "installed": false,
+  "distributed": false,
+  "productionChanged": false
+}

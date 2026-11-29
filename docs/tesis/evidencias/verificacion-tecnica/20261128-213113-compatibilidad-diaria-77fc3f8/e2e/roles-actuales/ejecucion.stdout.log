@@ -1,0 +1,773 @@
+
+Running 126 tests using 1 worker
+
+  ✘    1 [mobile-390] › tests\e2e\admin.modules-navigation.spec.js:4:1 › admin: every module opens without a JavaScript crash (14.0s)
+  ✘    2 [mobile-390] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints (7.4s)
+GUIDED_REVIEW_METRICS[mobile-390]: {"rowCount":132,"nameCount":132,"actionGroupCount":132,"minRow":296,"maxRow":296,"minName":136,"maxName":209,"maxActions":270,"hasHorizontalOverflow":false,"scrollWidth":390,"viewport":390}
+  ✓    3 [mobile-390] › tests\e2e\asistencias.guided.review.spec.js:50:1 › guided review: admin asistencias quick mode per viewport (7.5s)
+  ✘    4 [mobile-390] › tests\e2e\filters-sorting.phase2-lists.spec.js:7:1 › phase2 athletes tab: filtros y orden con reset consistente (6.0s)
+  ✓    5 [mobile-390] › tests\e2e\filters-sorting.phase2-lists.spec.js:51:1 › phase2 schedules: filtros y orden con limpiar filtros (7.9s)
+  ✓    6 [mobile-390] › tests\e2e\filters-sorting.physical-tests.spec.js:7:1 › physical-tests: filtros + orden + limpiar filtros (9.4s)
+  ✓    7 [mobile-390] › tests\e2e\filters-sorting.tables.spec.js:20:1 › pagos: filtros base + orden de columnas por header (35.3s)
+  ✓    8 [mobile-390] › tests\e2e\filters-sorting.tables.spec.js:80:1 › asistencias: filtros del historial + orden por columnas (9.0s)
+  ✘    9 [mobile-390] › tests\e2e\filters-sorting.user-management.spec.js:53:1 › user-management tabs: filtros y orden se actualizan y resetean por tab (8.0s)
+  ✓   10 [mobile-390] › tests\e2e\responsive.smoke.spec.js:99:1 › role dashboards responsive guard (optional env credentials) (6.2s)
+  ✘   11 [mobile-390] › tests\e2e\roles.modules-navigation.spec.js:8:3 › trainer: every module renders without a JavaScript crash (9.2s)
+  ✓   12 [mobile-390] › tests\e2e\roles.modules-navigation.spec.js:8:3 › student: every module renders without a JavaScript crash (19.5s)
+  ✓   13 [mobile-390] › tests\e2e\roles.modules-navigation.spec.js:29:3 › admin: dashboard details and grouped modules stay easy to reach (11.8s)
+  ✓   14 [mobile-390] › tests\e2e\roles.modules-navigation.spec.js:29:3 › trainer: dashboard details and grouped modules stay easy to reach (13.8s)
+  ✓   15 [mobile-390] › tests\e2e\roles.modules-navigation.spec.js:61:1 › student: profile, progress and store shortcuts reach their visible destinations (17.3s)
+  ✓   16 [mobile-390] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: admin (5.7s)
+  ✓   17 [mobile-390] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: trainer (5.6s)
+  ✓   18 [mobile-390] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: student (4.7s)
+  ✘   19 [mobile-430] › tests\e2e\admin.modules-navigation.spec.js:4:1 › admin: every module opens without a JavaScript crash (26.4s)
+  ✘   20 [mobile-430] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints (10.5s)
+GUIDED_REVIEW_METRICS[mobile-430]: {"rowCount":132,"nameCount":132,"actionGroupCount":132,"minRow":336,"maxRow":336,"minName":136,"maxName":206,"maxActions":310,"hasHorizontalOverflow":false,"scrollWidth":430,"viewport":430}
+  ✓   21 [mobile-430] › tests\e2e\asistencias.guided.review.spec.js:50:1 › guided review: admin asistencias quick mode per viewport (11.4s)
+  ✘   22 [mobile-430] › tests\e2e\filters-sorting.phase2-lists.spec.js:7:1 › phase2 athletes tab: filtros y orden con reset consistente (7.9s)
+  ✓   23 [mobile-430] › tests\e2e\filters-sorting.phase2-lists.spec.js:51:1 › phase2 schedules: filtros y orden con limpiar filtros (11.3s)
+  ✓   24 [mobile-430] › tests\e2e\filters-sorting.physical-tests.spec.js:7:1 › physical-tests: filtros + orden + limpiar filtros (10.2s)
+  ✓   25 [mobile-430] › tests\e2e\filters-sorting.tables.spec.js:20:1 › pagos: filtros base + orden de columnas por header (47.5s)
+  ✓   26 [mobile-430] › tests\e2e\filters-sorting.tables.spec.js:80:1 › asistencias: filtros del historial + orden por columnas (11.2s)
+  ✘   27 [mobile-430] › tests\e2e\filters-sorting.user-management.spec.js:53:1 › user-management tabs: filtros y orden se actualizan y resetean por tab (8.6s)
+  ✓   28 [mobile-430] › tests\e2e\responsive.smoke.spec.js:99:1 › role dashboards responsive guard (optional env credentials) (5.8s)
+  ✘   29 [mobile-430] › tests\e2e\roles.modules-navigation.spec.js:8:3 › trainer: every module renders without a JavaScript crash (9.9s)
+  ✓   30 [mobile-430] › tests\e2e\roles.modules-navigation.spec.js:8:3 › student: every module renders without a JavaScript crash (21.2s)
+  ✓   31 [mobile-430] › tests\e2e\roles.modules-navigation.spec.js:29:3 › admin: dashboard details and grouped modules stay easy to reach (9.6s)
+  ✓   32 [mobile-430] › tests\e2e\roles.modules-navigation.spec.js:29:3 › trainer: dashboard details and grouped modules stay easy to reach (9.3s)
+  ✓   33 [mobile-430] › tests\e2e\roles.modules-navigation.spec.js:61:1 › student: profile, progress and store shortcuts reach their visible destinations (12.5s)
+  ✓   34 [mobile-430] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: admin (4.9s)
+  ✓   35 [mobile-430] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: trainer (4.4s)
+  ✓   36 [mobile-430] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: student (4.1s)
+  ✓   37 [mobile-480] › tests\e2e\admin.modules-navigation.spec.js:4:1 › admin: every module opens without a JavaScript crash (9.6s)
+  ✘   38 [mobile-480] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints (2.0s)
+GUIDED_REVIEW_METRICS[mobile-480]: {"rowCount":132,"nameCount":132,"actionGroupCount":132,"minRow":174,"maxRow":174,"minName":136,"maxName":148,"maxActions":148,"hasHorizontalOverflow":false,"scrollWidth":480,"viewport":480}
+  ✓   39 [mobile-480] › tests\e2e\asistencias.guided.review.spec.js:50:1 › guided review: admin asistencias quick mode per viewport (3.1s)
+  ✘   40 [mobile-480] › tests\e2e\filters-sorting.phase2-lists.spec.js:7:1 › phase2 athletes tab: filtros y orden con reset consistente (2.6s)
+  ✓   41 [mobile-480] › tests\e2e\filters-sorting.phase2-lists.spec.js:51:1 › phase2 schedules: filtros y orden con limpiar filtros (3.6s)
+  ✓   42 [mobile-480] › tests\e2e\filters-sorting.physical-tests.spec.js:7:1 › physical-tests: filtros + orden + limpiar filtros (3.0s)
+  ✓   43 [mobile-480] › tests\e2e\filters-sorting.tables.spec.js:20:1 › pagos: filtros base + orden de columnas por header (9.0s)
+  ✓   44 [mobile-480] › tests\e2e\filters-sorting.tables.spec.js:80:1 › asistencias: filtros del historial + orden por columnas (3.3s)
+  ✘   45 [mobile-480] › tests\e2e\filters-sorting.user-management.spec.js:53:1 › user-management tabs: filtros y orden se actualizan y resetean por tab (2.9s)
+  ✓   46 [mobile-480] › tests\e2e\responsive.smoke.spec.js:99:1 › role dashboards responsive guard (optional env credentials) (2.4s)
+  ✓   47 [mobile-480] › tests\e2e\roles.modules-navigation.spec.js:8:3 › trainer: every module renders without a JavaScript crash (6.5s)
+  ✓   48 [mobile-480] › tests\e2e\roles.modules-navigation.spec.js:8:3 › student: every module renders without a JavaScript crash (6.4s)
+  ✓   49 [mobile-480] › tests\e2e\roles.modules-navigation.spec.js:29:3 › admin: dashboard details and grouped modules stay easy to reach (3.3s)
+  ✓   50 [mobile-480] › tests\e2e\roles.modules-navigation.spec.js:29:3 › trainer: dashboard details and grouped modules stay easy to reach (3.6s)
+  ✓   51 [mobile-480] › tests\e2e\roles.modules-navigation.spec.js:61:1 › student: profile, progress and store shortcuts reach their visible destinations (3.9s)
+  ✓   52 [mobile-480] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: admin (2.4s)
+  ✓   53 [mobile-480] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: trainer (2.0s)
+  ✓   54 [mobile-480] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: student (2.0s)
+  ✘   55 [tablet-768] › tests\e2e\admin.modules-navigation.spec.js:4:1 › admin: every module opens without a JavaScript crash (13.3s)
+  ✘   56 [tablet-768] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints (6.6s)
+GUIDED_REVIEW_METRICS[tablet-768]: {"rowCount":132,"nameCount":132,"actionGroupCount":132,"minRow":314,"maxRow":314,"minName":136,"maxName":209,"maxActions":76,"hasHorizontalOverflow":false,"scrollWidth":768,"viewport":768}
+  ✓   57 [tablet-768] › tests\e2e\asistencias.guided.review.spec.js:50:1 › guided review: admin asistencias quick mode per viewport (9.1s)
+  ✘   58 [tablet-768] › tests\e2e\filters-sorting.phase2-lists.spec.js:7:1 › phase2 athletes tab: filtros y orden con reset consistente (6.7s)
+  ✓   59 [tablet-768] › tests\e2e\filters-sorting.phase2-lists.spec.js:51:1 › phase2 schedules: filtros y orden con limpiar filtros (9.2s)
+  ✘   60 [tablet-768] › tests\e2e\filters-sorting.physical-tests.spec.js:7:1 › physical-tests: filtros + orden + limpiar filtros (19.6s)
+  ✓   61 [tablet-768] › tests\e2e\filters-sorting.tables.spec.js:20:1 › pagos: filtros base + orden de columnas por header (34.3s)
+  ✓   62 [tablet-768] › tests\e2e\filters-sorting.tables.spec.js:80:1 › asistencias: filtros del historial + orden por columnas (6.6s)
+  ✘   63 [tablet-768] › tests\e2e\filters-sorting.user-management.spec.js:53:1 › user-management tabs: filtros y orden se actualizan y resetean por tab (5.2s)
+  ✓   64 [tablet-768] › tests\e2e\responsive.smoke.spec.js:99:1 › role dashboards responsive guard (optional env credentials) (4.7s)
+  ✘   65 [tablet-768] › tests\e2e\roles.modules-navigation.spec.js:8:3 › trainer: every module renders without a JavaScript crash (6.0s)
+  ✓   66 [tablet-768] › tests\e2e\roles.modules-navigation.spec.js:8:3 › student: every module renders without a JavaScript crash (12.7s)
+  ✓   67 [tablet-768] › tests\e2e\roles.modules-navigation.spec.js:29:3 › admin: dashboard details and grouped modules stay easy to reach (6.4s)
+  ✓   68 [tablet-768] › tests\e2e\roles.modules-navigation.spec.js:29:3 › trainer: dashboard details and grouped modules stay easy to reach (6.4s)
+  ✓   69 [tablet-768] › tests\e2e\roles.modules-navigation.spec.js:61:1 › student: profile, progress and store shortcuts reach their visible destinations (8.5s)
+  ✓   70 [tablet-768] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: admin (3.1s)
+  ✓   71 [tablet-768] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: trainer (3.1s)
+  ✓   72 [tablet-768] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: student (3.0s)
+  ✓   73 [tablet-1024] › tests\e2e\admin.modules-navigation.spec.js:4:1 › admin: every module opens without a JavaScript crash (4.0s)
+  ✓   74 [tablet-1024] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints (2.5s)
+GUIDED_REVIEW_METRICS[tablet-1024]: {"rowCount":132,"nameCount":132,"actionGroupCount":132,"minRow":290,"maxRow":290,"minName":136,"maxName":209,"maxActions":52,"hasHorizontalOverflow":false,"scrollWidth":1024,"viewport":1024}
+  ✓   75 [tablet-1024] › tests\e2e\asistencias.guided.review.spec.js:50:1 › guided review: admin asistencias quick mode per viewport (4.3s)
+  ✓   76 [tablet-1024] › tests\e2e\filters-sorting.phase2-lists.spec.js:7:1 › phase2 athletes tab: filtros y orden con reset consistente (1.9s)
+  ✓   77 [tablet-1024] › tests\e2e\filters-sorting.phase2-lists.spec.js:51:1 › phase2 schedules: filtros y orden con limpiar filtros (2.4s)
+  ✓   78 [tablet-1024] › tests\e2e\filters-sorting.physical-tests.spec.js:7:1 › physical-tests: filtros + orden + limpiar filtros (2.1s)
+  ✓   79 [tablet-1024] › tests\e2e\filters-sorting.tables.spec.js:20:1 › pagos: filtros base + orden de columnas por header (5.3s)
+  ✓   80 [tablet-1024] › tests\e2e\filters-sorting.tables.spec.js:80:1 › asistencias: filtros del historial + orden por columnas (1.8s)
+  ✓   81 [tablet-1024] › tests\e2e\filters-sorting.user-management.spec.js:53:1 › user-management tabs: filtros y orden se actualizan y resetean por tab (2.2s)
+  ✓   82 [tablet-1024] › tests\e2e\responsive.smoke.spec.js:99:1 › role dashboards responsive guard (optional env credentials) (1.9s)
+  ✓   83 [tablet-1024] › tests\e2e\roles.modules-navigation.spec.js:8:3 › trainer: every module renders without a JavaScript crash (2.1s)
+  ✓   84 [tablet-1024] › tests\e2e\roles.modules-navigation.spec.js:8:3 › student: every module renders without a JavaScript crash (2.7s)
+  ✓   85 [tablet-1024] › tests\e2e\roles.modules-navigation.spec.js:29:3 › admin: dashboard details and grouped modules stay easy to reach (2.2s)
+  ✓   86 [tablet-1024] › tests\e2e\roles.modules-navigation.spec.js:29:3 › trainer: dashboard details and grouped modules stay easy to reach (2.9s)
+  ✓   87 [tablet-1024] › tests\e2e\roles.modules-navigation.spec.js:61:1 › student: profile, progress and store shortcuts reach their visible destinations (3.6s)
+  ✓   88 [tablet-1024] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: admin (1.4s)
+  ✓   89 [tablet-1024] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: trainer (1.6s)
+  ✓   90 [tablet-1024] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: student (2.2s)
+  ✓   91 [desktop-1440] › tests\e2e\admin.modules-navigation.spec.js:4:1 › admin: every module opens without a JavaScript crash (4.6s)
+  ✘   92 [desktop-1440] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints (2.8s)
+GUIDED_REVIEW_METRICS[desktop-1440]: {"rowCount":132,"nameCount":132,"actionGroupCount":132,"minRow":498,"maxRow":498,"minName":136,"maxName":209,"maxActions":136,"hasHorizontalOverflow":false,"scrollWidth":1440,"viewport":1440}
+  ✓   93 [desktop-1440] › tests\e2e\asistencias.guided.review.spec.js:50:1 › guided review: admin asistencias quick mode per viewport (4.0s)
+  ✓   94 [desktop-1440] › tests\e2e\filters-sorting.phase2-lists.spec.js:7:1 › phase2 athletes tab: filtros y orden con reset consistente (2.1s)
+  ✓   95 [desktop-1440] › tests\e2e\filters-sorting.phase2-lists.spec.js:51:1 › phase2 schedules: filtros y orden con limpiar filtros (2.8s)
+  ✓   96 [desktop-1440] › tests\e2e\filters-sorting.physical-tests.spec.js:7:1 › physical-tests: filtros + orden + limpiar filtros (2.6s)
+  ✓   97 [desktop-1440] › tests\e2e\filters-sorting.tables.spec.js:20:1 › pagos: filtros base + orden de columnas por header (6.7s)
+  ✓   98 [desktop-1440] › tests\e2e\filters-sorting.tables.spec.js:80:1 › asistencias: filtros del historial + orden por columnas (2.0s)
+  ✓   99 [desktop-1440] › tests\e2e\filters-sorting.user-management.spec.js:53:1 › user-management tabs: filtros y orden se actualizan y resetean por tab (2.4s)
+  ✓  100 [desktop-1440] › tests\e2e\responsive.smoke.spec.js:99:1 › role dashboards responsive guard (optional env credentials) (1.8s)
+  ✓  101 [desktop-1440] › tests\e2e\roles.modules-navigation.spec.js:8:3 › trainer: every module renders without a JavaScript crash (2.6s)
+  ✓  102 [desktop-1440] › tests\e2e\roles.modules-navigation.spec.js:8:3 › student: every module renders without a JavaScript crash (3.0s)
+  ✓  103 [desktop-1440] › tests\e2e\roles.modules-navigation.spec.js:29:3 › admin: dashboard details and grouped modules stay easy to reach (2.5s)
+  ✓  104 [desktop-1440] › tests\e2e\roles.modules-navigation.spec.js:29:3 › trainer: dashboard details and grouped modules stay easy to reach (2.7s)
+  ✓  105 [desktop-1440] › tests\e2e\roles.modules-navigation.spec.js:61:1 › student: profile, progress and store shortcuts reach their visible destinations (3.2s)
+  ✓  106 [desktop-1440] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: admin (1.5s)
+  ✓  107 [desktop-1440] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: trainer (1.5s)
+  ✓  108 [desktop-1440] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: student (1.7s)
+  ✓  109 [desktop-1920] › tests\e2e\admin.modules-navigation.spec.js:4:1 › admin: every module opens without a JavaScript crash (4.4s)
+  ✓  110 [desktop-1920] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints (2.2s)
+GUIDED_REVIEW_METRICS[desktop-1920]: {"rowCount":132,"nameCount":132,"actionGroupCount":132,"minRow":586,"maxRow":586,"minName":136,"maxName":209,"maxActions":136,"hasHorizontalOverflow":false,"scrollWidth":1920,"viewport":1920}
+  ✓  111 [desktop-1920] › tests\e2e\asistencias.guided.review.spec.js:50:1 › guided review: admin asistencias quick mode per viewport (4.5s)
+  ✓  112 [desktop-1920] › tests\e2e\filters-sorting.phase2-lists.spec.js:7:1 › phase2 athletes tab: filtros y orden con reset consistente (2.1s)
+  ✓  113 [desktop-1920] › tests\e2e\filters-sorting.phase2-lists.spec.js:51:1 › phase2 schedules: filtros y orden con limpiar filtros (2.8s)
+  ✓  114 [desktop-1920] › tests\e2e\filters-sorting.physical-tests.spec.js:7:1 › physical-tests: filtros + orden + limpiar filtros (2.2s)
+  ✓  115 [desktop-1920] › tests\e2e\filters-sorting.tables.spec.js:20:1 › pagos: filtros base + orden de columnas por header (7.0s)
+  ✓  116 [desktop-1920] › tests\e2e\filters-sorting.tables.spec.js:80:1 › asistencias: filtros del historial + orden por columnas (2.3s)
+  ✓  117 [desktop-1920] › tests\e2e\filters-sorting.user-management.spec.js:53:1 › user-management tabs: filtros y orden se actualizan y resetean por tab (2.6s)
+  ✓  118 [desktop-1920] › tests\e2e\responsive.smoke.spec.js:99:1 › role dashboards responsive guard (optional env credentials) (2.0s)
+  ✓  119 [desktop-1920] › tests\e2e\roles.modules-navigation.spec.js:8:3 › trainer: every module renders without a JavaScript crash (3.2s)
+  ✓  120 [desktop-1920] › tests\e2e\roles.modules-navigation.spec.js:8:3 › student: every module renders without a JavaScript crash (2.8s)
+  ✓  121 [desktop-1920] › tests\e2e\roles.modules-navigation.spec.js:29:3 › admin: dashboard details and grouped modules stay easy to reach (2.7s)
+  ✓  122 [desktop-1920] › tests\e2e\roles.modules-navigation.spec.js:29:3 › trainer: dashboard details and grouped modules stay easy to reach (3.1s)
+  ✓  123 [desktop-1920] › tests\e2e\roles.modules-navigation.spec.js:61:1 › student: profile, progress and store shortcuts reach their visible destinations (3.9s)
+  ✓  124 [desktop-1920] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: admin (1.6s)
+[31mTimed out waiting 900s for the test suite to run[39m
+[31mTimed out waiting 900s for the teardown for test suite to run[39m
+
+
+  1) [mobile-390] › tests\e2e\admin.modules-navigation.spec.js:4:1 › admin: every module opens without a JavaScript crash › revision-financiera 
+
+    Error: JavaScript errors after opening revision-financiera
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
+
+    [32m- Expected  - 1[39m
+    [31m+ Received  + 5[39m
+
+    [32m- Array [][39m
+    [31m+ Array [[39m
+    [31m+   "/127.0.0.1:55321/rest/v1/users?select=*&id=in.%28927b2d4f-733d-4bd6-9677-18fe26244f7d%2C6f1db1c2-0552-4310-b583-55ee736f93c5%2C398767bd-3cb8-4844-bd34-4228f391b132%2C9578fe6e-915f-4cca-9fff-4896a42925af%2C00644550-de5d-4739-88c5-bc26efd8b9fc%2Cd88424a8-42b0-4d12-8eef-00708312e559%2C14f05fbc-ec06-4e21-99e0-971ffb872656%2C66eaa9aa-7bdc-4c77-8d54-41fa03eb275d%2C3130a46f-cb16-4904-a214-a088f3f2cc3c%2Ca545b642-db85-4938-b6ae-c91b46d52e29%2C9786bd21-9bb5-46e8-9498-eebd8e10b109%2C99718d89-5649-473d-ac70-0aa...%2Cf208e0a2-a9c2-4a4c-b52d-644f63933593%2C393da725-f435-42d6-b604-888d39fdae42%2C46b55696-a344-49f0-a617-d4e90a907414%2C54de0b8b-350d-4130-b9ae-0a7ec40cc45d%2C19713713-b878-43fe-a57d-3b57091f27b7%2C61d8598d-efb4-4228-9f3e-cd610fee40b9%2C4a403eeb-d3cb-4944-b28b-362a21b9325c%2Ce8037c75-eca6-4a98-ae8b-01e5af7c1085%2Ce3f727bb-70b8-4a17-879a-a8bd05076660%2C196ffe15-baa2-4714-8f6b-7e515369a288%2C549b0c3b-10f5-4cdd-b0f4-9cc1b0789a8a%2Cea9167e2-bd00-40a9-a336-aa35dce8730b%2C0da9a2a6-f070-4ba2-bb33-f0424ff42ab3%29 due to access control checks.",[39m
+    [31m+   "/127.0.0.1:55321/rest/v1/users?select=*&id=in.%28927b2d4f-733d-4bd6-9677-18fe26244f7d%2C6f1db1c2-0552-4310-b583-55ee736f93c5%2C398767bd-3cb8-4844-bd34-4228f391b132%2C9578fe6e-915f-4cca-9fff-4896a42925af%2C00644550-de5d-4739-88c5-bc26efd8b9fc%2Cd88424a8-42b0-4d12-8eef-00708312e559%2C14f05fbc-ec06-4e21-99e0-971ffb872656%2C66eaa9aa-7bdc-4c77-8d54-41fa03eb275d%2C3130a46f-cb16-4904-a214-a088f3f2cc3c%2Ca545b642-db85-4938-b6ae-c91b46d52e29%2C9786bd21-9bb5-46e8-9498-eebd8e10b109%2C99718d89-5649-473d-ac70-0aa...%2Cf208e0a2-a9c2-4a4c-b52d-644f63933593%2C393da725-f435-42d6-b604-888d39fdae42%2C46b55696-a344-49f0-a617-d4e90a907414%2C54de0b8b-350d-4130-b9ae-0a7ec40cc45d%2C19713713-b878-43fe-a57d-3b57091f27b7%2C61d8598d-efb4-4228-9f3e-cd610fee40b9%2C4a403eeb-d3cb-4944-b28b-362a21b9325c%2Ce8037c75-eca6-4a98-ae8b-01e5af7c1085%2Ce3f727bb-70b8-4a17-879a-a8bd05076660%2C196ffe15-baa2-4714-8f6b-7e515369a288%2C549b0c3b-10f5-4cdd-b0f4-9cc1b0789a8a%2Cea9167e2-bd00-40a9-a336-aa35dce8730b%2C0da9a2a6-f070-4ba2-bb33-f0424ff42ab3%29 due to access control checks.",[39m
+    [31m+   "/127.0.0.1:55321/rest/v1/users?select=*&id=in.%28927b2d4f-733d-4bd6-9677-18fe26244f7d%2C6f1db1c2-0552-4310-b583-55ee736f93c5%2C398767bd-3cb8-4844-bd34-4228f391b132%2C9578fe6e-915f-4cca-9fff-4896a42925af%2C00644550-de5d-4739-88c5-bc26efd8b9fc%2Cd88424a8-42b0-4d12-8eef-00708312e559%2C14f05fbc-ec06-4e21-99e0-971ffb872656%2C66eaa9aa-7bdc-4c77-8d54-41fa03eb275d%2C3130a46f-cb16-4904-a214-a088f3f2cc3c%2Ca545b642-db85-4938-b6ae-c91b46d52e29%2C9786bd21-9bb5-46e8-9498-eebd8e10b109%2C99718d89-5649-473d-ac70-0aa...%2Cf208e0a2-a9c2-4a4c-b52d-644f63933593%2C393da725-f435-42d6-b604-888d39fdae42%2C46b55696-a344-49f0-a617-d4e90a907414%2C54de0b8b-350d-4130-b9ae-0a7ec40cc45d%2C19713713-b878-43fe-a57d-3b57091f27b7%2C61d8598d-efb4-4228-9f3e-cd610fee40b9%2C4a403eeb-d3cb-4944-b28b-362a21b9325c%2Ce8037c75-eca6-4a98-ae8b-01e5af7c1085%2Ce3f727bb-70b8-4a17-879a-a8bd05076660%2C196ffe15-baa2-4714-8f6b-7e515369a288%2C549b0c3b-10f5-4cdd-b0f4-9cc1b0789a8a%2Cea9167e2-bd00-40a9-a336-aa35dce8730b%2C0da9a2a6-f070-4ba2-bb33-f0424ff42ab3%29 due to access control checks.",[39m
+    [31m+ ][39m
+
+      25 |       await openAdminSection(page, section);
+      26 |       await expect(page.getByRole('main').getByRole('heading', { name: heading }).first()).toBeVisible();
+    > 27 |       expect(errors, `JavaScript errors after opening ${section}`).toEqual([]);
+         |                                                                    ^
+      28 |     });
+      29 |   }
+      30 | });
+        at D:\Riovoley\riovoley\tests\e2e\admin.modules-navigation.spec.js:27:68
+        at D:\Riovoley\riovoley\tests\e2e\admin.modules-navigation.spec.js:24:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.modules-navigation-a-4426e--without-a-JavaScript-crash-mobile-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.modules-navigation-a-4426e--without-a-JavaScript-crash-mobile-390\error-context.md
+
+  2) [mobile-390] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })
+    Expected: visible
+    Error: strict mode violation: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i }) resolved to 2 elements:
+        1) <h1 class="mt-0.5 break-words text-lg font-black leading-tight text-white">Gestión de usuarios</h1> aka getByRole('heading', { name: 'Gestión de usuarios', exact: true })
+        2) <h1 class="text-2xl font-black text-white">Gestión de Usuarios</h1> aka getByRole('heading', { name: 'Gestión de Usuarios', exact: true })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })[22m
+
+
+      10 |   await loginAsAdmin(page);
+      11 |   await openAdminSection(page, 'usuarios');
+    > 12 |   await expect(page.getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })).toBeVisible();
+         |                                                                                                  ^
+      13 |
+      14 |   const athletesTab = page.getByRole('tab', { name: /estudiantes/i }).first();
+      15 |   await expect(athletesTab).toBeVisible({ timeout: 10000 });
+        at D:\Riovoley\riovoley\tests\e2e\admin.provisioning-notifications.smoke.spec.js:12:98
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.provisioning-notific-65bbd-g-notifications-entrypoints-mobile-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.provisioning-notific-65bbd-g-notifications-entrypoints-mobile-390\error-context.md
+
+  3) [mobile-390] › tests\e2e\filters-sorting.phase2-lists.spec.js:7:1 › phase2 athletes tab: filtros y orden con reset consistente 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })
+    Expected: visible
+    Error: strict mode violation: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i }) resolved to 2 elements:
+        1) <h1 class="mt-0.5 break-words text-lg font-black leading-tight text-white">Gestión de usuarios</h1> aka getByRole('heading', { name: 'Gestión de usuarios', exact: true })
+        2) <h1 class="text-2xl font-black text-white">Gestión de Usuarios</h1> aka getByRole('heading', { name: 'Gestión de Usuarios', exact: true })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })[22m
+
+
+      10 |   await loginAsAdmin(page);
+      11 |   await openAdminSection(page, 'usuarios');
+    > 12 |   await expect(page.getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })).toBeVisible();
+         |                                                                                                  ^
+      13 |
+      14 |   const athletesTab = page.getByRole('tab', { name: /estudiantes/i }).first();
+      15 |   await expect(athletesTab).toBeVisible();
+        at D:\Riovoley\riovoley\tests\e2e\filters-sorting.phase2-lists.spec.js:12:98
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-mobile-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-mobile-390\error-context.md
+
+  4) [mobile-390] › tests\e2e\filters-sorting.user-management.spec.js:53:1 › user-management tabs: filtros y orden se actualizan y resetean por tab 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })
+    Expected: visible
+    Error: strict mode violation: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i }) resolved to 2 elements:
+        1) <h1 class="mt-0.5 break-words text-lg font-black leading-tight text-white">Gestión de usuarios</h1> aka getByRole('heading', { name: 'Gestión de usuarios', exact: true })
+        2) <h1 class="text-2xl font-black text-white">Gestión de Usuarios</h1> aka getByRole('heading', { name: 'Gestión de Usuarios', exact: true })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })[22m
+
+
+      56 |   await loginAsAdmin(page);
+      57 |   await openAdminSection(page, 'usuarios');
+    > 58 |   await expect(page.getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })).toBeVisible();
+         |                                                                                                  ^
+      59 |
+      60 |   const athletesTab = page.getByRole('tab', { name: /estudiantes/i }).first();
+      61 |   await expect(athletesTab).toBeVisible();
+        at D:\Riovoley\riovoley\tests\e2e\filters-sorting.user-management.spec.js:58:98
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-mobile-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-mobile-390\error-context.md
+
+  5) [mobile-390] › tests\e2e\roles.modules-navigation.spec.js:8:3 › trainer: every module renders without a JavaScript crash › asistencias 
+
+    Error: JavaScript errors in trainer/asistencias
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
+
+    [32m- Expected  - 1[39m
+    [31m+ Received  + 4[39m
+
+    [32m- Array [][39m
+    [31m+ Array [[39m
+    [31m+   "/127.0.0.1:55321/rest/v1/users?select=*&id=in.%28927b2d4f-733d-4bd6-9677-18fe26244f7d%2C6f1db1c2-0552-4310-b583-55ee736f93c5%2C398767bd-3cb8-4844-bd34-4228f391b132%2C9578fe6e-915f-4cca-9fff-4896a42925af%2C00644550-de5d-4739-88c5-bc26efd8b9fc%2Cd88424a8-42b0-4d12-8eef-00708312e559%2C14f05fbc-ec06-4e21-99e0-971ffb872656%2C66eaa9aa-7bdc-4c77-8d54-41fa03eb275d%2C3130a46f-cb16-4904-a214-a088f3f2cc3c%2Ca545b642-db85-4938-b6ae-c91b46d52e29%2C9786bd21-9bb5-46e8-9498-eebd8e10b109%2C99718d89-5649-473d-ac70-0aa...4c-b52d-644f63933593%2C393da725-f435-42d6-b604-888d39fdae42%2C46b55696-a344-49f0-a617-d4e90a907414%2C54de0b8b-350d-4130-b9ae-0a7ec40cc45d%2C19713713-b878-43fe-a57d-3b57091f27b7%2C61d8598d-efb4-4228-9f3e-cd610fee40b9%2C4a403eeb-d3cb-4944-b28b-362a21b9325c%2Ce8037c75-eca6-4a98-ae8b-01e5af7c1085%2Ce3f727bb-70b8-4a17-879a-a8bd05076660%2C196ffe15-baa2-4714-8f6b-7e515369a288%2C549b0c3b-10f5-4cdd-b0f4-9cc1b0789a8a%2Cea9167e2-bd00-40a9-a336-aa35dce8730b%2C0da9a2a6-f070-4ba2-bb33-f0424ff42ab3%29&order=apellido.asc due to access control checks.",[39m
+    [31m+   "/127.0.0.1:55321/rest/v1/users?select=*&id=in.%28927b2d4f-733d-4bd6-9677-18fe26244f7d%2C6f1db1c2-0552-4310-b583-55ee736f93c5%2C398767bd-3cb8-4844-bd34-4228f391b132%2C9578fe6e-915f-4cca-9fff-4896a42925af%2C00644550-de5d-4739-88c5-bc26efd8b9fc%2Cd88424a8-42b0-4d12-8eef-00708312e559%2C14f05fbc-ec06-4e21-99e0-971ffb872656%2C66eaa9aa-7bdc-4c77-8d54-41fa03eb275d%2C3130a46f-cb16-4904-a214-a088f3f2cc3c%2Ca545b642-db85-4938-b6ae-c91b46d52e29%2C9786bd21-9bb5-46e8-9498-eebd8e10b109%2C99718d89-5649-473d-ac70-0aa...4c-b52d-644f63933593%2C393da725-f435-42d6-b604-888d39fdae42%2C46b55696-a344-49f0-a617-d4e90a907414%2C54de0b8b-350d-4130-b9ae-0a7ec40cc45d%2C19713713-b878-43fe-a57d-3b57091f27b7%2C61d8598d-efb4-4228-9f3e-cd610fee40b9%2C4a403eeb-d3cb-4944-b28b-362a21b9325c%2Ce8037c75-eca6-4a98-ae8b-01e5af7c1085%2Ce3f727bb-70b8-4a17-879a-a8bd05076660%2C196ffe15-baa2-4714-8f6b-7e515369a288%2C549b0c3b-10f5-4cdd-b0f4-9cc1b0789a8a%2Cea9167e2-bd00-40a9-a336-aa35dce8730b%2C0da9a2a6-f070-4ba2-bb33-f0424ff42ab3%29&order=apellido.asc due to access control checks.",[39m
+    [31m+ ][39m
+
+      17 |         await expect(page.locator(`[data-guide-id="${role}-menu-${section}"]:visible`)).toHaveAttribute('aria-current', 'page');
+      18 |         await expect(page.getByRole('main').getByRole('heading').first()).toBeVisible();
+    > 19 |         expect(errors, `JavaScript errors in ${role}/${section}`).toEqual([]);
+         |                                                                   ^
+      20 |       });
+      21 |     }
+      22 |   });
+        at D:\Riovoley\riovoley\tests\e2e\roles.modules-navigation.spec.js:19:67
+        at D:\Riovoley\riovoley\tests\e2e\roles.modules-navigation.spec.js:15:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\roles.modules-navigation-t-5817a--without-a-JavaScript-crash-mobile-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\roles.modules-navigation-t-5817a--without-a-JavaScript-crash-mobile-390\error-context.md
+
+  6) [mobile-430] › tests\e2e\admin.modules-navigation.spec.js:4:1 › admin: every module opens without a JavaScript crash › revision-financiera 
+
+    Error: JavaScript errors after opening revision-financiera
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
+
+    [32m- Expected  - 1[39m
+    [31m+ Received  + 5[39m
+
+    [32m- Array [][39m
+    [31m+ Array [[39m
+    [31m+   "/127.0.0.1:55321/rest/v1/users?select=*&id=in.%28927b2d4f-733d-4bd6-9677-18fe26244f7d%2C6f1db1c2-0552-4310-b583-55ee736f93c5%2C398767bd-3cb8-4844-bd34-4228f391b132%2C9578fe6e-915f-4cca-9fff-4896a42925af%2C00644550-de5d-4739-88c5-bc26efd8b9fc%2Cd88424a8-42b0-4d12-8eef-00708312e559%2C14f05fbc-ec06-4e21-99e0-971ffb872656%2C66eaa9aa-7bdc-4c77-8d54-41fa03eb275d%2C3130a46f-cb16-4904-a214-a088f3f2cc3c%2Ca545b642-db85-4938-b6ae-c91b46d52e29%2C9786bd21-9bb5-46e8-9498-eebd8e10b109%2C99718d89-5649-473d-ac70-0aa...%2Cf208e0a2-a9c2-4a4c-b52d-644f63933593%2C393da725-f435-42d6-b604-888d39fdae42%2C46b55696-a344-49f0-a617-d4e90a907414%2C54de0b8b-350d-4130-b9ae-0a7ec40cc45d%2C19713713-b878-43fe-a57d-3b57091f27b7%2C61d8598d-efb4-4228-9f3e-cd610fee40b9%2C4a403eeb-d3cb-4944-b28b-362a21b9325c%2Ce8037c75-eca6-4a98-ae8b-01e5af7c1085%2Ce3f727bb-70b8-4a17-879a-a8bd05076660%2C196ffe15-baa2-4714-8f6b-7e515369a288%2C549b0c3b-10f5-4cdd-b0f4-9cc1b0789a8a%2Cea9167e2-bd00-40a9-a336-aa35dce8730b%2C0da9a2a6-f070-4ba2-bb33-f0424ff42ab3%29 due to access control checks.",[39m
+    [31m+   "/127.0.0.1:55321/rest/v1/users?select=*&id=in.%28927b2d4f-733d-4bd6-9677-18fe26244f7d%2C6f1db1c2-0552-4310-b583-55ee736f93c5%2C398767bd-3cb8-4844-bd34-4228f391b132%2C9578fe6e-915f-4cca-9fff-4896a42925af%2C00644550-de5d-4739-88c5-bc26efd8b9fc%2Cd88424a8-42b0-4d12-8eef-00708312e559%2C14f05fbc-ec06-4e21-99e0-971ffb872656%2C66eaa9aa-7bdc-4c77-8d54-41fa03eb275d%2C3130a46f-cb16-4904-a214-a088f3f2cc3c%2Ca545b642-db85-4938-b6ae-c91b46d52e29%2C9786bd21-9bb5-46e8-9498-eebd8e10b109%2C99718d89-5649-473d-ac70-0aa...%2Cf208e0a2-a9c2-4a4c-b52d-644f63933593%2C393da725-f435-42d6-b604-888d39fdae42%2C46b55696-a344-49f0-a617-d4e90a907414%2C54de0b8b-350d-4130-b9ae-0a7ec40cc45d%2C19713713-b878-43fe-a57d-3b57091f27b7%2C61d8598d-efb4-4228-9f3e-cd610fee40b9%2C4a403eeb-d3cb-4944-b28b-362a21b9325c%2Ce8037c75-eca6-4a98-ae8b-01e5af7c1085%2Ce3f727bb-70b8-4a17-879a-a8bd05076660%2C196ffe15-baa2-4714-8f6b-7e515369a288%2C549b0c3b-10f5-4cdd-b0f4-9cc1b0789a8a%2Cea9167e2-bd00-40a9-a336-aa35dce8730b%2C0da9a2a6-f070-4ba2-bb33-f0424ff42ab3%29 due to access control checks.",[39m
+    [31m+   "/127.0.0.1:55321/rest/v1/users?select=*&id=in.%28927b2d4f-733d-4bd6-9677-18fe26244f7d%2C6f1db1c2-0552-4310-b583-55ee736f93c5%2C398767bd-3cb8-4844-bd34-4228f391b132%2C9578fe6e-915f-4cca-9fff-4896a42925af%2C00644550-de5d-4739-88c5-bc26efd8b9fc%2Cd88424a8-42b0-4d12-8eef-00708312e559%2C14f05fbc-ec06-4e21-99e0-971ffb872656%2C66eaa9aa-7bdc-4c77-8d54-41fa03eb275d%2C3130a46f-cb16-4904-a214-a088f3f2cc3c%2Ca545b642-db85-4938-b6ae-c91b46d52e29%2C9786bd21-9bb5-46e8-9498-eebd8e10b109%2C99718d89-5649-473d-ac70-0aa...%2Cf208e0a2-a9c2-4a4c-b52d-644f63933593%2C393da725-f435-42d6-b604-888d39fdae42%2C46b55696-a344-49f0-a617-d4e90a907414%2C54de0b8b-350d-4130-b9ae-0a7ec40cc45d%2C19713713-b878-43fe-a57d-3b57091f27b7%2C61d8598d-efb4-4228-9f3e-cd610fee40b9%2C4a403eeb-d3cb-4944-b28b-362a21b9325c%2Ce8037c75-eca6-4a98-ae8b-01e5af7c1085%2Ce3f727bb-70b8-4a17-879a-a8bd05076660%2C196ffe15-baa2-4714-8f6b-7e515369a288%2C549b0c3b-10f5-4cdd-b0f4-9cc1b0789a8a%2Cea9167e2-bd00-40a9-a336-aa35dce8730b%2C0da9a2a6-f070-4ba2-bb33-f0424ff42ab3%29 due to access control checks.",[39m
+    [31m+ ][39m
+
+      25 |       await openAdminSection(page, section);
+      26 |       await expect(page.getByRole('main').getByRole('heading', { name: heading }).first()).toBeVisible();
+    > 27 |       expect(errors, `JavaScript errors after opening ${section}`).toEqual([]);
+         |                                                                    ^
+      28 |     });
+      29 |   }
+      30 | });
+        at D:\Riovoley\riovoley\tests\e2e\admin.modules-navigation.spec.js:27:68
+        at D:\Riovoley\riovoley\tests\e2e\admin.modules-navigation.spec.js:24:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.modules-navigation-a-4426e--without-a-JavaScript-crash-mobile-430\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.modules-navigation-a-4426e--without-a-JavaScript-crash-mobile-430\error-context.md
+
+  7) [mobile-430] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })
+    Expected: visible
+    Error: strict mode violation: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i }) resolved to 2 elements:
+        1) <h1 class="mt-0.5 break-words text-lg font-black leading-tight text-white">Gestión de usuarios</h1> aka getByRole('heading', { name: 'Gestión de usuarios', exact: true })
+        2) <h1 class="text-2xl font-black text-white">Gestión de Usuarios</h1> aka getByRole('heading', { name: 'Gestión de Usuarios', exact: true })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })[22m
+
+
+      10 |   await loginAsAdmin(page);
+      11 |   await openAdminSection(page, 'usuarios');
+    > 12 |   await expect(page.getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })).toBeVisible();
+         |                                                                                                  ^
+      13 |
+      14 |   const athletesTab = page.getByRole('tab', { name: /estudiantes/i }).first();
+      15 |   await expect(athletesTab).toBeVisible({ timeout: 10000 });
+        at D:\Riovoley\riovoley\tests\e2e\admin.provisioning-notifications.smoke.spec.js:12:98
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.provisioning-notific-65bbd-g-notifications-entrypoints-mobile-430\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.provisioning-notific-65bbd-g-notifications-entrypoints-mobile-430\error-context.md
+
+  8) [mobile-430] › tests\e2e\filters-sorting.phase2-lists.spec.js:7:1 › phase2 athletes tab: filtros y orden con reset consistente 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })
+    Expected: visible
+    Error: strict mode violation: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i }) resolved to 2 elements:
+        1) <h1 class="mt-0.5 break-words text-lg font-black leading-tight text-white">Gestión de usuarios</h1> aka getByRole('heading', { name: 'Gestión de usuarios', exact: true })
+        2) <h1 class="text-2xl font-black text-white">Gestión de Usuarios</h1> aka getByRole('heading', { name: 'Gestión de Usuarios', exact: true })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })[22m
+
+
+      10 |   await loginAsAdmin(page);
+      11 |   await openAdminSection(page, 'usuarios');
+    > 12 |   await expect(page.getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })).toBeVisible();
+         |                                                                                                  ^
+      13 |
+      14 |   const athletesTab = page.getByRole('tab', { name: /estudiantes/i }).first();
+      15 |   await expect(athletesTab).toBeVisible();
+        at D:\Riovoley\riovoley\tests\e2e\filters-sorting.phase2-lists.spec.js:12:98
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-mobile-430\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-mobile-430\error-context.md
+
+  9) [mobile-430] › tests\e2e\filters-sorting.user-management.spec.js:53:1 › user-management tabs: filtros y orden se actualizan y resetean por tab 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })
+    Expected: visible
+    Error: strict mode violation: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i }) resolved to 2 elements:
+        1) <h1 class="mt-0.5 break-words text-lg font-black leading-tight text-white">Gestión de usuarios</h1> aka getByRole('heading', { name: 'Gestión de usuarios', exact: true })
+        2) <h1 class="text-2xl font-black text-white">Gestión de Usuarios</h1> aka getByRole('heading', { name: 'Gestión de Usuarios', exact: true })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })[22m
+
+
+      56 |   await loginAsAdmin(page);
+      57 |   await openAdminSection(page, 'usuarios');
+    > 58 |   await expect(page.getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })).toBeVisible();
+         |                                                                                                  ^
+      59 |
+      60 |   const athletesTab = page.getByRole('tab', { name: /estudiantes/i }).first();
+      61 |   await expect(athletesTab).toBeVisible();
+        at D:\Riovoley\riovoley\tests\e2e\filters-sorting.user-management.spec.js:58:98
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-mobile-430\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-mobile-430\error-context.md
+
+  10) [mobile-430] › tests\e2e\roles.modules-navigation.spec.js:8:3 › trainer: every module renders without a JavaScript crash › asistencias 
+
+    Error: JavaScript errors in trainer/asistencias
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
+
+    [32m- Expected  - 1[39m
+    [31m+ Received  + 4[39m
+
+    [32m- Array [][39m
+    [31m+ Array [[39m
+    [31m+   "/127.0.0.1:55321/rest/v1/users?select=*&id=in.%28927b2d4f-733d-4bd6-9677-18fe26244f7d%2C6f1db1c2-0552-4310-b583-55ee736f93c5%2C398767bd-3cb8-4844-bd34-4228f391b132%2C9578fe6e-915f-4cca-9fff-4896a42925af%2C00644550-de5d-4739-88c5-bc26efd8b9fc%2Cd88424a8-42b0-4d12-8eef-00708312e559%2C14f05fbc-ec06-4e21-99e0-971ffb872656%2C66eaa9aa-7bdc-4c77-8d54-41fa03eb275d%2C3130a46f-cb16-4904-a214-a088f3f2cc3c%2Ca545b642-db85-4938-b6ae-c91b46d52e29%2C9786bd21-9bb5-46e8-9498-eebd8e10b109%2C99718d89-5649-473d-ac70-0aa...4c-b52d-644f63933593%2C393da725-f435-42d6-b604-888d39fdae42%2C46b55696-a344-49f0-a617-d4e90a907414%2C54de0b8b-350d-4130-b9ae-0a7ec40cc45d%2C19713713-b878-43fe-a57d-3b57091f27b7%2C61d8598d-efb4-4228-9f3e-cd610fee40b9%2C4a403eeb-d3cb-4944-b28b-362a21b9325c%2Ce8037c75-eca6-4a98-ae8b-01e5af7c1085%2Ce3f727bb-70b8-4a17-879a-a8bd05076660%2C196ffe15-baa2-4714-8f6b-7e515369a288%2C549b0c3b-10f5-4cdd-b0f4-9cc1b0789a8a%2Cea9167e2-bd00-40a9-a336-aa35dce8730b%2C0da9a2a6-f070-4ba2-bb33-f0424ff42ab3%29&order=apellido.asc due to access control checks.",[39m
+    [31m+   "/127.0.0.1:55321/rest/v1/users?select=*&id=in.%28927b2d4f-733d-4bd6-9677-18fe26244f7d%2C6f1db1c2-0552-4310-b583-55ee736f93c5%2C398767bd-3cb8-4844-bd34-4228f391b132%2C9578fe6e-915f-4cca-9fff-4896a42925af%2C00644550-de5d-4739-88c5-bc26efd8b9fc%2Cd88424a8-42b0-4d12-8eef-00708312e559%2C14f05fbc-ec06-4e21-99e0-971ffb872656%2C66eaa9aa-7bdc-4c77-8d54-41fa03eb275d%2C3130a46f-cb16-4904-a214-a088f3f2cc3c%2Ca545b642-db85-4938-b6ae-c91b46d52e29%2C9786bd21-9bb5-46e8-9498-eebd8e10b109%2C99718d89-5649-473d-ac70-0aa...4c-b52d-644f63933593%2C393da725-f435-42d6-b604-888d39fdae42%2C46b55696-a344-49f0-a617-d4e90a907414%2C54de0b8b-350d-4130-b9ae-0a7ec40cc45d%2C19713713-b878-43fe-a57d-3b57091f27b7%2C61d8598d-efb4-4228-9f3e-cd610fee40b9%2C4a403eeb-d3cb-4944-b28b-362a21b9325c%2Ce8037c75-eca6-4a98-ae8b-01e5af7c1085%2Ce3f727bb-70b8-4a17-879a-a8bd05076660%2C196ffe15-baa2-4714-8f6b-7e515369a288%2C549b0c3b-10f5-4cdd-b0f4-9cc1b0789a8a%2Cea9167e2-bd00-40a9-a336-aa35dce8730b%2C0da9a2a6-f070-4ba2-bb33-f0424ff42ab3%29&order=apellido.asc due to access control checks.",[39m
+    [31m+ ][39m
+
+      17 |         await expect(page.locator(`[data-guide-id="${role}-menu-${section}"]:visible`)).toHaveAttribute('aria-current', 'page');
+      18 |         await expect(page.getByRole('main').getByRole('heading').first()).toBeVisible();
+    > 19 |         expect(errors, `JavaScript errors in ${role}/${section}`).toEqual([]);
+         |                                                                   ^
+      20 |       });
+      21 |     }
+      22 |   });
+        at D:\Riovoley\riovoley\tests\e2e\roles.modules-navigation.spec.js:19:67
+        at D:\Riovoley\riovoley\tests\e2e\roles.modules-navigation.spec.js:15:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\roles.modules-navigation-t-5817a--without-a-JavaScript-crash-mobile-430\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\roles.modules-navigation-t-5817a--without-a-JavaScript-crash-mobile-430\error-context.md
+
+  11) [mobile-480] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })
+    Expected: visible
+    Error: strict mode violation: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i }) resolved to 2 elements:
+        1) <h1 class="mt-0.5 break-words text-lg font-black leading-tight text-white">Gestión de usuarios</h1> aka getByRole('heading', { name: 'Gestión de usuarios', exact: true })
+        2) <h1 class="text-2xl font-black text-white">Gestión de Usuarios</h1> aka getByRole('heading', { name: 'Gestión de Usuarios', exact: true })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })[22m
+
+
+      10 |   await loginAsAdmin(page);
+      11 |   await openAdminSection(page, 'usuarios');
+    > 12 |   await expect(page.getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })).toBeVisible();
+         |                                                                                                  ^
+      13 |
+      14 |   const athletesTab = page.getByRole('tab', { name: /estudiantes/i }).first();
+      15 |   await expect(athletesTab).toBeVisible({ timeout: 10000 });
+        at D:\Riovoley\riovoley\tests\e2e\admin.provisioning-notifications.smoke.spec.js:12:98
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.provisioning-notific-65bbd-g-notifications-entrypoints-mobile-480\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.provisioning-notific-65bbd-g-notifications-entrypoints-mobile-480\error-context.md
+
+  12) [mobile-480] › tests\e2e\filters-sorting.phase2-lists.spec.js:7:1 › phase2 athletes tab: filtros y orden con reset consistente 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })
+    Expected: visible
+    Error: strict mode violation: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i }) resolved to 2 elements:
+        1) <h1 class="mt-0.5 break-words text-lg font-black leading-tight text-white">Gestión de usuarios</h1> aka getByRole('heading', { name: 'Gestión de usuarios', exact: true })
+        2) <h1 class="text-2xl font-black text-white">Gestión de Usuarios</h1> aka getByRole('heading', { name: 'Gestión de Usuarios', exact: true })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })[22m
+
+
+      10 |   await loginAsAdmin(page);
+      11 |   await openAdminSection(page, 'usuarios');
+    > 12 |   await expect(page.getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })).toBeVisible();
+         |                                                                                                  ^
+      13 |
+      14 |   const athletesTab = page.getByRole('tab', { name: /estudiantes/i }).first();
+      15 |   await expect(athletesTab).toBeVisible();
+        at D:\Riovoley\riovoley\tests\e2e\filters-sorting.phase2-lists.spec.js:12:98
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-mobile-480\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-mobile-480\error-context.md
+
+  13) [mobile-480] › tests\e2e\filters-sorting.user-management.spec.js:53:1 › user-management tabs: filtros y orden se actualizan y resetean por tab 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })
+    Expected: visible
+    Error: strict mode violation: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i }) resolved to 2 elements:
+        1) <h1 class="mt-0.5 break-words text-lg font-black leading-tight text-white">Gestión de usuarios</h1> aka getByRole('heading', { name: 'Gestión de usuarios', exact: true })
+        2) <h1 class="text-2xl font-black text-white">Gestión de Usuarios</h1> aka getByRole('heading', { name: 'Gestión de Usuarios', exact: true })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })[22m
+
+
+      56 |   await loginAsAdmin(page);
+      57 |   await openAdminSection(page, 'usuarios');
+    > 58 |   await expect(page.getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })).toBeVisible();
+         |                                                                                                  ^
+      59 |
+      60 |   const athletesTab = page.getByRole('tab', { name: /estudiantes/i }).first();
+      61 |   await expect(athletesTab).toBeVisible();
+        at D:\Riovoley\riovoley\tests\e2e\filters-sorting.user-management.spec.js:58:98
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-mobile-480\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-mobile-480\error-context.md
+
+  14) [tablet-768] › tests\e2e\admin.modules-navigation.spec.js:4:1 › admin: every module opens without a JavaScript crash › revision-financiera 
+
+    Error: JavaScript errors after opening revision-financiera
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
+
+    [32m- Expected  - 1[39m
+    [31m+ Received  + 4[39m
+
+    [32m- Array [][39m
+    [31m+ Array [[39m
+    [31m+   "/127.0.0.1:55321/rest/v1/users?select=*&id=in.%28927b2d4f-733d-4bd6-9677-18fe26244f7d%2C6f1db1c2-0552-4310-b583-55ee736f93c5%2C398767bd-3cb8-4844-bd34-4228f391b132%2C9578fe6e-915f-4cca-9fff-4896a42925af%2C00644550-de5d-4739-88c5-bc26efd8b9fc%2Cd88424a8-42b0-4d12-8eef-00708312e559%2C14f05fbc-ec06-4e21-99e0-971ffb872656%2C66eaa9aa-7bdc-4c77-8d54-41fa03eb275d%2C3130a46f-cb16-4904-a214-a088f3f2cc3c%2Ca545b642-db85-4938-b6ae-c91b46d52e29%2C9786bd21-9bb5-46e8-9498-eebd8e10b109%2C99718d89-5649-473d-ac70-0aa...%2Cf208e0a2-a9c2-4a4c-b52d-644f63933593%2C393da725-f435-42d6-b604-888d39fdae42%2C46b55696-a344-49f0-a617-d4e90a907414%2C54de0b8b-350d-4130-b9ae-0a7ec40cc45d%2C19713713-b878-43fe-a57d-3b57091f27b7%2C61d8598d-efb4-4228-9f3e-cd610fee40b9%2C4a403eeb-d3cb-4944-b28b-362a21b9325c%2Ce8037c75-eca6-4a98-ae8b-01e5af7c1085%2Ce3f727bb-70b8-4a17-879a-a8bd05076660%2C196ffe15-baa2-4714-8f6b-7e515369a288%2C549b0c3b-10f5-4cdd-b0f4-9cc1b0789a8a%2Cea9167e2-bd00-40a9-a336-aa35dce8730b%2C0da9a2a6-f070-4ba2-bb33-f0424ff42ab3%29 due to access control checks.",[39m
+    [31m+   "/127.0.0.1:55321/rest/v1/users?select=*&id=in.%28927b2d4f-733d-4bd6-9677-18fe26244f7d%2C6f1db1c2-0552-4310-b583-55ee736f93c5%2C398767bd-3cb8-4844-bd34-4228f391b132%2C9578fe6e-915f-4cca-9fff-4896a42925af%2C00644550-de5d-4739-88c5-bc26efd8b9fc%2Cd88424a8-42b0-4d12-8eef-00708312e559%2C14f05fbc-ec06-4e21-99e0-971ffb872656%2C66eaa9aa-7bdc-4c77-8d54-41fa03eb275d%2C3130a46f-cb16-4904-a214-a088f3f2cc3c%2Ca545b642-db85-4938-b6ae-c91b46d52e29%2C9786bd21-9bb5-46e8-9498-eebd8e10b109%2C99718d89-5649-473d-ac70-0aa...%2Cf208e0a2-a9c2-4a4c-b52d-644f63933593%2C393da725-f435-42d6-b604-888d39fdae42%2C46b55696-a344-49f0-a617-d4e90a907414%2C54de0b8b-350d-4130-b9ae-0a7ec40cc45d%2C19713713-b878-43fe-a57d-3b57091f27b7%2C61d8598d-efb4-4228-9f3e-cd610fee40b9%2C4a403eeb-d3cb-4944-b28b-362a21b9325c%2Ce8037c75-eca6-4a98-ae8b-01e5af7c1085%2Ce3f727bb-70b8-4a17-879a-a8bd05076660%2C196ffe15-baa2-4714-8f6b-7e515369a288%2C549b0c3b-10f5-4cdd-b0f4-9cc1b0789a8a%2Cea9167e2-bd00-40a9-a336-aa35dce8730b%2C0da9a2a6-f070-4ba2-bb33-f0424ff42ab3%29 due to access control checks.",[39m
+    [31m+ ][39m
+
+      25 |       await openAdminSection(page, section);
+      26 |       await expect(page.getByRole('main').getByRole('heading', { name: heading }).first()).toBeVisible();
+    > 27 |       expect(errors, `JavaScript errors after opening ${section}`).toEqual([]);
+         |                                                                    ^
+      28 |     });
+      29 |   }
+      30 | });
+        at D:\Riovoley\riovoley\tests\e2e\admin.modules-navigation.spec.js:27:68
+        at D:\Riovoley\riovoley\tests\e2e\admin.modules-navigation.spec.js:24:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.modules-navigation-a-4426e--without-a-JavaScript-crash-tablet-768\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.modules-navigation-a-4426e--without-a-JavaScript-crash-tablet-768\error-context.md
+
+  15) [tablet-768] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })
+    Expected: visible
+    Error: strict mode violation: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i }) resolved to 2 elements:
+        1) <h1 class="mt-0.5 break-words text-lg font-black leading-tight text-white">Gestión de usuarios</h1> aka getByRole('heading', { name: 'Gestión de usuarios', exact: true })
+        2) <h1 class="text-2xl font-black text-white">Gestión de Usuarios</h1> aka getByRole('heading', { name: 'Gestión de Usuarios', exact: true })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })[22m
+
+
+      10 |   await loginAsAdmin(page);
+      11 |   await openAdminSection(page, 'usuarios');
+    > 12 |   await expect(page.getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })).toBeVisible();
+         |                                                                                                  ^
+      13 |
+      14 |   const athletesTab = page.getByRole('tab', { name: /estudiantes/i }).first();
+      15 |   await expect(athletesTab).toBeVisible({ timeout: 10000 });
+        at D:\Riovoley\riovoley\tests\e2e\admin.provisioning-notifications.smoke.spec.js:12:98
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.provisioning-notific-65bbd-g-notifications-entrypoints-tablet-768\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.provisioning-notific-65bbd-g-notifications-entrypoints-tablet-768\error-context.md
+
+  16) [tablet-768] › tests\e2e\filters-sorting.phase2-lists.spec.js:7:1 › phase2 athletes tab: filtros y orden con reset consistente 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })
+    Expected: visible
+    Error: strict mode violation: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i }) resolved to 2 elements:
+        1) <h1 class="mt-0.5 break-words text-lg font-black leading-tight text-white">Gestión de usuarios</h1> aka getByRole('heading', { name: 'Gestión de usuarios', exact: true })
+        2) <h1 class="text-2xl font-black text-white">Gestión de Usuarios</h1> aka getByRole('heading', { name: 'Gestión de Usuarios', exact: true })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })[22m
+
+
+      10 |   await loginAsAdmin(page);
+      11 |   await openAdminSection(page, 'usuarios');
+    > 12 |   await expect(page.getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })).toBeVisible();
+         |                                                                                                  ^
+      13 |
+      14 |   const athletesTab = page.getByRole('tab', { name: /estudiantes/i }).first();
+      15 |   await expect(athletesTab).toBeVisible();
+        at D:\Riovoley\riovoley\tests\e2e\filters-sorting.phase2-lists.spec.js:12:98
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-tablet-768\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.phase2-lis-257cd-orden-con-reset-consistente-tablet-768\error-context.md
+
+  17) [tablet-768] › tests\e2e\filters-sorting.physical-tests.spec.js:7:1 › physical-tests: filtros + orden + limpiar filtros 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoHaveValue[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator:  locator('#search-tests')
+    Expected: [32m"e2e-physical-tests"[39m
+    Received: [31m""[39m
+    Timeout:  10000ms
+
+    Call log:
+    [2m  - Expect "toHaveValue" with timeout 10000ms[22m
+    [2m  - waiting for locator('#search-tests')[22m
+    [2m    13 × locator resolved to <input value="" type="text" id="search-tests" autocomplete="off" placeholder="Buscar por nombre de atleta..." class="w-full rounded-lg border border-rv-gold/25 bg-slate-900/60 px-3 py-2 text-sm text-white placeholder-slate-500 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rv-gold/80 disabled:cursor-not-allowed disabled:opacity-50"/>[22m
+    [2m       - unexpected value ""[22m
+
+
+      31 |
+      32 |   await search.fill('e2e-physical-tests');
+    > 33 |   await expect(search).toHaveValue('e2e-physical-tests');
+         |                        ^
+      34 |
+      35 |   const athleteOptionsCount = await athleteFilter.locator('option').count();
+      36 |   if (athleteOptionsCount > 1) {
+        at D:\Riovoley\riovoley\tests\e2e\filters-sorting.physical-tests.spec.js:33:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.physical-t-28525-ltros-orden-limpiar-filtros-tablet-768\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.physical-t-28525-ltros-orden-limpiar-filtros-tablet-768\error-context.md
+
+  18) [tablet-768] › tests\e2e\filters-sorting.user-management.spec.js:53:1 › user-management tabs: filtros y orden se actualizan y resetean por tab 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })
+    Expected: visible
+    Error: strict mode violation: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i }) resolved to 2 elements:
+        1) <h1 class="mt-0.5 break-words text-lg font-black leading-tight text-white">Gestión de usuarios</h1> aka getByRole('heading', { name: 'Gestión de usuarios', exact: true })
+        2) <h1 class="text-2xl font-black text-white">Gestión de Usuarios</h1> aka getByRole('heading', { name: 'Gestión de Usuarios', exact: true })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })[22m
+
+
+      56 |   await loginAsAdmin(page);
+      57 |   await openAdminSection(page, 'usuarios');
+    > 58 |   await expect(page.getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })).toBeVisible();
+         |                                                                                                  ^
+      59 |
+      60 |   const athletesTab = page.getByRole('tab', { name: /estudiantes/i }).first();
+      61 |   await expect(athletesTab).toBeVisible();
+        at D:\Riovoley\riovoley\tests\e2e\filters-sorting.user-management.spec.js:58:98
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-tablet-768\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\filters-sorting.user-manag-7c10f-tualizan-y-resetean-por-tab-tablet-768\error-context.md
+
+  19) [tablet-768] › tests\e2e\roles.modules-navigation.spec.js:8:3 › trainer: every module renders without a JavaScript crash › asistencias 
+
+    Error: JavaScript errors in trainer/asistencias
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
+
+    [32m- Expected  - 1[39m
+    [31m+ Received  + 4[39m
+
+    [32m- Array [][39m
+    [31m+ Array [[39m
+    [31m+   "/127.0.0.1:55321/rest/v1/users?select=*&id=in.%28927b2d4f-733d-4bd6-9677-18fe26244f7d%2C6f1db1c2-0552-4310-b583-55ee736f93c5%2C398767bd-3cb8-4844-bd34-4228f391b132%2C9578fe6e-915f-4cca-9fff-4896a42925af%2C00644550-de5d-4739-88c5-bc26efd8b9fc%2Cd88424a8-42b0-4d12-8eef-00708312e559%2C14f05fbc-ec06-4e21-99e0-971ffb872656%2C66eaa9aa-7bdc-4c77-8d54-41fa03eb275d%2C3130a46f-cb16-4904-a214-a088f3f2cc3c%2Ca545b642-db85-4938-b6ae-c91b46d52e29%2C9786bd21-9bb5-46e8-9498-eebd8e10b109%2C99718d89-5649-473d-ac70-0aa...4c-b52d-644f63933593%2C393da725-f435-42d6-b604-888d39fdae42%2C46b55696-a344-49f0-a617-d4e90a907414%2C54de0b8b-350d-4130-b9ae-0a7ec40cc45d%2C19713713-b878-43fe-a57d-3b57091f27b7%2C61d8598d-efb4-4228-9f3e-cd610fee40b9%2C4a403eeb-d3cb-4944-b28b-362a21b9325c%2Ce8037c75-eca6-4a98-ae8b-01e5af7c1085%2Ce3f727bb-70b8-4a17-879a-a8bd05076660%2C196ffe15-baa2-4714-8f6b-7e515369a288%2C549b0c3b-10f5-4cdd-b0f4-9cc1b0789a8a%2Cea9167e2-bd00-40a9-a336-aa35dce8730b%2C0da9a2a6-f070-4ba2-bb33-f0424ff42ab3%29&order=apellido.asc due to access control checks.",[39m
+    [31m+   "/127.0.0.1:55321/rest/v1/users?select=*&id=in.%28927b2d4f-733d-4bd6-9677-18fe26244f7d%2C6f1db1c2-0552-4310-b583-55ee736f93c5%2C398767bd-3cb8-4844-bd34-4228f391b132%2C9578fe6e-915f-4cca-9fff-4896a42925af%2C00644550-de5d-4739-88c5-bc26efd8b9fc%2Cd88424a8-42b0-4d12-8eef-00708312e559%2C14f05fbc-ec06-4e21-99e0-971ffb872656%2C66eaa9aa-7bdc-4c77-8d54-41fa03eb275d%2C3130a46f-cb16-4904-a214-a088f3f2cc3c%2Ca545b642-db85-4938-b6ae-c91b46d52e29%2C9786bd21-9bb5-46e8-9498-eebd8e10b109%2C99718d89-5649-473d-ac70-0aa...4c-b52d-644f63933593%2C393da725-f435-42d6-b604-888d39fdae42%2C46b55696-a344-49f0-a617-d4e90a907414%2C54de0b8b-350d-4130-b9ae-0a7ec40cc45d%2C19713713-b878-43fe-a57d-3b57091f27b7%2C61d8598d-efb4-4228-9f3e-cd610fee40b9%2C4a403eeb-d3cb-4944-b28b-362a21b9325c%2Ce8037c75-eca6-4a98-ae8b-01e5af7c1085%2Ce3f727bb-70b8-4a17-879a-a8bd05076660%2C196ffe15-baa2-4714-8f6b-7e515369a288%2C549b0c3b-10f5-4cdd-b0f4-9cc1b0789a8a%2Cea9167e2-bd00-40a9-a336-aa35dce8730b%2C0da9a2a6-f070-4ba2-bb33-f0424ff42ab3%29&order=apellido.asc due to access control checks.",[39m
+    [31m+ ][39m
+
+      17 |         await expect(page.locator(`[data-guide-id="${role}-menu-${section}"]:visible`)).toHaveAttribute('aria-current', 'page');
+      18 |         await expect(page.getByRole('main').getByRole('heading').first()).toBeVisible();
+    > 19 |         expect(errors, `JavaScript errors in ${role}/${section}`).toEqual([]);
+         |                                                                   ^
+      20 |       });
+      21 |     }
+      22 |   });
+        at D:\Riovoley\riovoley\tests\e2e\roles.modules-navigation.spec.js:19:67
+        at D:\Riovoley\riovoley\tests\e2e\roles.modules-navigation.spec.js:15:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\roles.modules-navigation-t-5817a--without-a-JavaScript-crash-tablet-768\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\roles.modules-navigation-t-5817a--without-a-JavaScript-crash-tablet-768\error-context.md
+
+  20) [desktop-1440] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })
+    Expected: visible
+    Error: strict mode violation: getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i }) resolved to 2 elements:
+        1) <h1 class="mt-0.5 break-words text-lg font-black leading-tight text-white">Gestión de usuarios</h1> aka getByRole('heading', { name: 'Gestión de usuarios', exact: true })
+        2) <h1 class="text-2xl font-black text-white">Gestión de Usuarios</h1> aka getByRole('heading', { name: 'Gestión de Usuarios', exact: true })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })[22m
+
+
+      10 |   await loginAsAdmin(page);
+      11 |   await openAdminSection(page, 'usuarios');
+    > 12 |   await expect(page.getByRole('main').getByRole('heading', { name: /gesti[oó]n de usuarios/i })).toBeVisible();
+         |                                                                                                  ^
+      13 |
+      14 |   const athletesTab = page.getByRole('tab', { name: /estudiantes/i }).first();
+      15 |   await expect(athletesTab).toBeVisible({ timeout: 10000 });
+        at D:\Riovoley\riovoley\tests\e2e\admin.provisioning-notifications.smoke.spec.js:12:98
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.provisioning-notific-65bbd-g-notifications-entrypoints-desktop-1440\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs\tesis\evidencias\verificacion-tecnica\20261128-213113-compatibilidad-diaria-77fc3f8\e2e\roles-actuales\artefactos\admin.provisioning-notific-65bbd-g-notifications-entrypoints-desktop-1440\error-context.md
+
+  20 failed
+    [mobile-390] › tests\e2e\admin.modules-navigation.spec.js:4:1 › admin: every module opens without a JavaScript crash 
+    [mobile-390] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints 
+    [mobile-390] › tests\e2e\filters-sorting.phase2-lists.spec.js:7:1 › phase2 athletes tab: filtros y orden con reset consistente 
+    [mobile-390] › tests\e2e\filters-sorting.user-management.spec.js:53:1 › user-management tabs: filtros y orden se actualizan y resetean por tab 
+    [mobile-390] › tests\e2e\roles.modules-navigation.spec.js:8:3 › trainer: every module renders without a JavaScript crash 
+    [mobile-430] › tests\e2e\admin.modules-navigation.spec.js:4:1 › admin: every module opens without a JavaScript crash 
+    [mobile-430] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints 
+    [mobile-430] › tests\e2e\filters-sorting.phase2-lists.spec.js:7:1 › phase2 athletes tab: filtros y orden con reset consistente 
+    [mobile-430] › tests\e2e\filters-sorting.user-management.spec.js:53:1 › user-management tabs: filtros y orden se actualizan y resetean por tab 
+    [mobile-430] › tests\e2e\roles.modules-navigation.spec.js:8:3 › trainer: every module renders without a JavaScript crash 
+    [mobile-480] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints 
+    [mobile-480] › tests\e2e\filters-sorting.phase2-lists.spec.js:7:1 › phase2 athletes tab: filtros y orden con reset consistente 
+    [mobile-480] › tests\e2e\filters-sorting.user-management.spec.js:53:1 › user-management tabs: filtros y orden se actualizan y resetean por tab 
+    [tablet-768] › tests\e2e\admin.modules-navigation.spec.js:4:1 › admin: every module opens without a JavaScript crash 
+    [tablet-768] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints 
+    [tablet-768] › tests\e2e\filters-sorting.phase2-lists.spec.js:7:1 › phase2 athletes tab: filtros y orden con reset consistente 
+    [tablet-768] › tests\e2e\filters-sorting.physical-tests.spec.js:7:1 › physical-tests: filtros + orden + limpiar filtros 
+    [tablet-768] › tests\e2e\filters-sorting.user-management.spec.js:53:1 › user-management tabs: filtros y orden se actualizan y resetean por tab 
+    [tablet-768] › tests\e2e\roles.modules-navigation.spec.js:8:3 › trainer: every module renders without a JavaScript crash 
+    [desktop-1440] › tests\e2e\admin.provisioning-notifications.smoke.spec.js:7:1 › admin smoke: provisioning + notifications entrypoints 
+  2 did not run
+  104 passed (15.0m)
+  2 errors were not a part of any test, see above for details
+  ✘  125 [desktop-1920] › tests\e2e\roles.panels-navigation.smoke.spec.js:87:3 › role panel smoke: trainer (1.3s)
+

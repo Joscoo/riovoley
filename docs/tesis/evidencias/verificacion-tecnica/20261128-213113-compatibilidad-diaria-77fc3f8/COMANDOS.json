@@ -1,0 +1,1634 @@
+{
+  "at": "2026-11-29T20:15:34.928Z",
+  "terminal": [
+    {
+      "file": "android/actual-aislar-avion.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "shell",
+        "cmd",
+        "connectivity",
+        "airplane-mode",
+        "enable"
+      ],
+      "start": "2026-11-29T20:12:39.887Z",
+      "end": "2026-11-29T20:12:40.043Z",
+      "durationSeconds": 0.156,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/actual-aislar-datos.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "shell",
+        "svc",
+        "data",
+        "disable"
+      ],
+      "start": "2026-11-29T20:12:40.279Z",
+      "end": "2026-11-29T20:12:40.582Z",
+      "durationSeconds": 0.303,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/actual-aislar-wifi.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "shell",
+        "svc",
+        "wifi",
+        "disable"
+      ],
+      "start": "2026-11-29T20:12:40.045Z",
+      "end": "2026-11-29T20:12:40.277Z",
+      "durationSeconds": 0.232,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/actual-rutas-ipv4.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "shell",
+        "ip",
+        "route",
+        "show",
+        "table",
+        "main"
+      ],
+      "start": "2026-11-29T20:12:40.950Z",
+      "end": "2026-11-29T20:12:41.459Z",
+      "durationSeconds": 0.509,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/actual-rutas-ipv6.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "shell",
+        "ip",
+        "-6",
+        "route",
+        "show",
+        "table",
+        "main"
+      ],
+      "start": "2026-11-29T20:12:41.462Z",
+      "end": "2026-11-29T20:12:41.553Z",
+      "durationSeconds": 0.091,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/actual-verificar-avion.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "shell",
+        "settings",
+        "get",
+        "global",
+        "airplane_mode_on"
+      ],
+      "start": "2026-11-29T20:12:40.585Z",
+      "end": "2026-11-29T20:12:40.753Z",
+      "durationSeconds": 0.168,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/actual-verificar-wifi.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "shell",
+        "cmd",
+        "wifi",
+        "status"
+      ],
+      "start": "2026-11-29T20:12:40.762Z",
+      "end": "2026-11-29T20:12:40.946Z",
+      "durationSeconds": 0.184,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/adb-enlace-loopback-actual.meta.json",
+      "command": [
+        "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-Command",
+        "Get-NetTCPConnection -State Listen -LocalPort 5037 | Select-Object -ExpandProperty LocalAddress | ConvertTo-Json -Compress"
+      ],
+      "start": "2026-11-29T20:10:58.002Z",
+      "end": "2026-11-29T20:10:59.041Z",
+      "durationSeconds": 1.039,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/adb-iniciar-loopback-actual.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-L",
+        "tcp:127.0.0.1:5037",
+        "start-server"
+      ],
+      "start": "2026-11-29T20:10:39.262Z",
+      "end": "2026-11-29T20:10:41.345Z",
+      "durationSeconds": 2.083,
+      "exitCode": 4294967295,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/adb-iniciar-predeterminado-local.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "start-server"
+      ],
+      "start": "2026-11-29T20:10:55.596Z",
+      "end": "2026-11-29T20:10:57.998Z",
+      "durationSeconds": 2.402,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/arranque-actual-terminal-1795983059044.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/native-current-runtime.cjs",
+        "launch"
+      ],
+      "start": "2026-11-29T20:10:59.044Z",
+      "end": "2026-11-29T20:12:23.445Z",
+      "durationSeconds": 84.401,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/arranque-actual-terminal.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/native-current-runtime.cjs",
+        "launch"
+      ],
+      "start": "2026-11-29T20:10:16.576Z",
+      "end": "2026-11-29T20:10:19.422Z",
+      "durationSeconds": 2.846,
+      "exitCode": 1,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/avd-actual-identidad.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "emu",
+        "avd",
+        "name"
+      ],
+      "start": "2026-11-29T20:12:39.690Z",
+      "end": "2026-11-29T20:12:39.867Z",
+      "durationSeconds": 0.177,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/compilar-actual.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/production/build-local-android.cjs",
+        "--low-memory"
+      ],
+      "start": "2026-11-28T21:43:15.890Z",
+      "end": "2026-11-28T21:51:07.168Z",
+      "durationSeconds": 471.278,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/detener-actual-terminal.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/native-current-runtime.cjs",
+        "stop"
+      ],
+      "start": "2026-11-29T20:15:04.907Z",
+      "end": "2026-11-29T20:15:05.294Z",
+      "durationSeconds": 0.387,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/disponibilidad-actual-nativa.meta.json",
+      "command": [
+        "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-Command",
+        "Get-CimInstance Win32_OperatingSystem | Select-Object FreePhysicalMemory,TotalVisibleMemorySize | ConvertTo-Json -Compress"
+      ],
+      "start": "2026-11-29T20:10:15.936Z",
+      "end": "2026-11-29T20:10:16.571Z",
+      "durationSeconds": 0.635,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/disponibilidad-actual.meta.json",
+      "command": [
+        "C:\\WINDOWS\\system32\\cmd.exe",
+        "/d",
+        "/c",
+        "powershell -NoProfile -Command \"Get-CimInstance Win32_OperatingSystem | Select-Object FreePhysicalMemory,TotalVisibleMemorySize | ConvertTo-Json -Compress\""
+      ],
+      "start": "2026-11-29T20:10:06.751Z",
+      "end": "2026-11-29T20:10:07.113Z",
+      "durationSeconds": 0.362,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/guardas-herramientas-actuales.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/audit/android/environment.test.cjs",
+        "tests/unit/native-local-profile.test.cjs",
+        "tests/unit/provider-verification.test.cjs",
+        "tests/unit/coverage-windows-boundary.test.cjs"
+      ],
+      "start": "2026-11-29T20:12:59.867Z",
+      "end": "2026-11-29T20:13:00.553Z",
+      "durationSeconds": 0.686,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/instalar-actual-terminal.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/native-current-runtime.cjs",
+        "install"
+      ],
+      "start": "2026-11-29T20:12:41.575Z",
+      "end": "2026-11-29T20:12:48.026Z",
+      "durationSeconds": 6.451,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/local-aapt.meta-1795981345713-ad3ca5.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\android-native\\20261028-155551\\sdk\\build-tools\\35.0.0\\aapt.exe",
+        "dump",
+        "badging",
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\project\\android\\app\\build\\outputs\\apk\\debug\\app-debug.apk"
+      ],
+      "cwd": "",
+      "startedAt": "2026-11-29T19:42:25.201Z",
+      "finishedAt": "2026-11-29T19:42:25.701Z",
+      "durationSeconds": 0.5,
+      "exitCode": 0,
+      "rawLogsPrivate": true,
+      "environmentValuesRecorded": false
+    },
+    {
+      "file": "android/local-aapt.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\android-native\\20261028-155551\\sdk\\build-tools\\35.0.0\\aapt.exe",
+        "dump",
+        "badging",
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261128214318\\project\\android\\app\\build\\outputs\\apk\\debug\\app-debug.apk"
+      ],
+      "cwd": "",
+      "startedAt": "2026-11-28T21:51:04.347Z",
+      "finishedAt": "2026-11-28T21:51:04.944Z",
+      "durationSeconds": 0.597,
+      "exitCode": 0,
+      "rawLogsPrivate": true,
+      "environmentValuesRecorded": false
+    },
+    {
+      "file": "android/local-capacitor-sync.meta-1795981175399-a47f1a.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\Riovoley\\riovoley\\node_modules\\@capacitor\\cli\\bin\\capacitor",
+        "sync",
+        "android"
+      ],
+      "cwd": ".e2e-local/native-local/20261129193643/project",
+      "startedAt": "2026-11-29T19:39:23.654Z",
+      "finishedAt": "2026-11-29T19:39:35.390Z",
+      "durationSeconds": 11.736,
+      "exitCode": 0,
+      "rawLogsPrivate": true,
+      "environmentValuesRecorded": false
+    },
+    {
+      "file": "android/local-capacitor-sync.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\Riovoley\\riovoley\\node_modules\\@capacitor\\cli\\bin\\capacitor",
+        "sync",
+        "android"
+      ],
+      "cwd": ".e2e-local/native-local/20261128214318/project",
+      "startedAt": "2026-11-28T21:46:46.450Z",
+      "finishedAt": "2026-11-28T21:46:59.119Z",
+      "durationSeconds": 12.669,
+      "exitCode": 0,
+      "rawLogsPrivate": true,
+      "environmentValuesRecorded": false
+    },
+    {
+      "file": "android/local-gradle.meta-1795981345173-2c530d.json",
+      "command": [
+        "C:\\WINDOWS\\system32\\cmd.exe",
+        "/d",
+        "/c",
+        "gradlew.bat :app:assembleDebug :app:testDebugUnitTest --offline --no-daemon --no-configuration-cache --console=plain --stacktrace --max-workers=2"
+      ],
+      "cwd": ".e2e-local/native-local/20261129193643/project/android",
+      "startedAt": "2026-11-29T19:39:35.399Z",
+      "finishedAt": "2026-11-29T19:42:25.130Z",
+      "durationSeconds": 169.731,
+      "exitCode": 0,
+      "rawLogsPrivate": true,
+      "environmentValuesRecorded": false
+    },
+    {
+      "file": "android/local-gradle.meta.json",
+      "command": [
+        "C:\\WINDOWS\\system32\\cmd.exe",
+        "/d",
+        "/c",
+        "gradlew.bat :app:assembleDebug :app:testDebugUnitTest --offline --no-daemon --no-configuration-cache --console=plain --stacktrace --max-workers=2"
+      ],
+      "cwd": ".e2e-local/native-local/20261128214318/project/android",
+      "startedAt": "2026-11-28T21:46:59.122Z",
+      "finishedAt": "2026-11-28T21:51:04.284Z",
+      "durationSeconds": 245.162,
+      "exitCode": 0,
+      "rawLogsPrivate": true,
+      "environmentValuesRecorded": false
+    },
+    {
+      "file": "android/local-signature.meta-1795981346497-90e05d.json",
+      "command": [
+        "C:\\WINDOWS\\system32\\cmd.exe",
+        "/d",
+        "/c",
+        "D:\\Riovoley\\riovoley\\.e2e-local\\android-native\\20261028-155551\\sdk\\build-tools\\35.0.0\\apksigner.bat verify --verbose D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\project\\android\\app\\build\\outputs\\apk\\debug\\app-debug.apk"
+      ],
+      "cwd": "",
+      "startedAt": "2026-11-29T19:42:25.713Z",
+      "finishedAt": "2026-11-29T19:42:26.495Z",
+      "durationSeconds": 0.782,
+      "exitCode": 0,
+      "rawLogsPrivate": true,
+      "environmentValuesRecorded": false
+    },
+    {
+      "file": "android/local-signature.meta.json",
+      "command": [
+        "C:\\WINDOWS\\system32\\cmd.exe",
+        "/d",
+        "/c",
+        "D:\\Riovoley\\riovoley\\.e2e-local\\android-native\\20261028-155551\\sdk\\build-tools\\35.0.0\\apksigner.bat verify --verbose D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261128214318\\project\\android\\app\\build\\outputs\\apk\\debug\\app-debug.apk"
+      ],
+      "cwd": "",
+      "startedAt": "2026-11-28T21:51:04.949Z",
+      "finishedAt": "2026-11-28T21:51:06.881Z",
+      "durationSeconds": 1.932,
+      "exitCode": 0,
+      "rawLogsPrivate": true,
+      "environmentValuesRecorded": false
+    },
+    {
+      "file": "android/local-web-build.meta-1795981163653-14bf87.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "--max-old-space-size=768",
+        "--require",
+        "D:\\Riovoley\\riovoley\\scripts\\production\\cra-release-preload.cjs",
+        "D:\\Riovoley\\riovoley\\node_modules\\react-scripts\\scripts\\build.js"
+      ],
+      "cwd": "",
+      "startedAt": "2026-11-29T19:36:51.744Z",
+      "finishedAt": "2026-11-29T19:39:23.598Z",
+      "durationSeconds": 151.854,
+      "exitCode": 0,
+      "rawLogsPrivate": true,
+      "environmentValuesRecorded": false
+    },
+    {
+      "file": "android/local-web-build.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "--max-old-space-size=768",
+        "--require",
+        "D:\\Riovoley\\riovoley\\scripts\\production\\cra-release-preload.cjs",
+        "D:\\Riovoley\\riovoley\\node_modules\\react-scripts\\scripts\\build.js"
+      ],
+      "cwd": "",
+      "startedAt": "2026-11-28T21:43:26.886Z",
+      "finishedAt": "2026-11-28T21:46:46.444Z",
+      "durationSeconds": 199.558,
+      "exitCode": 0,
+      "rawLogsPrivate": true,
+      "environmentValuesRecorded": false
+    },
+    {
+      "file": "android/recompilar-corregido-backend-listo.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/production/build-local-android.cjs",
+        "--low-memory"
+      ],
+      "start": "2026-11-29T19:36:41.305Z",
+      "end": "2026-11-29T19:42:26.596Z",
+      "durationSeconds": 345.291,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/recompilar-corregido.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/production/build-local-android.cjs",
+        "--low-memory"
+      ],
+      "start": "2026-11-29T19:33:22.098Z",
+      "end": "2026-11-29T19:35:32.777Z",
+      "durationSeconds": 130.679,
+      "exitCode": 4294967295,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/runtime-emulador-detener-1795983305163.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "emu",
+        "kill"
+      ],
+      "cwd": "",
+      "start": "2026-11-29T20:15:05.163Z",
+      "end": "2026-11-29T20:15:05.271Z",
+      "durationSeconds": 0.108,
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "file": "android/runtime-emulador-detener.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261128214318\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "emu",
+        "kill"
+      ],
+      "cwd": "",
+      "start": "2026-11-28T22:01:07.244Z",
+      "end": "2026-11-28T22:01:07.393Z",
+      "durationSeconds": 0.149,
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "file": "android/runtime-instalar-actual-1795983162465.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "install",
+        "-r",
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\project\\android\\app\\build\\outputs\\apk\\debug\\app-debug.apk"
+      ],
+      "cwd": "",
+      "start": "2026-11-29T20:12:42.466Z",
+      "end": "2026-11-29T20:12:47.978Z",
+      "durationSeconds": 5.512,
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "file": "android/runtime-instalar-actual.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261128214318\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "install",
+        "-r",
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261128214318\\project\\android\\app\\build\\outputs\\apk\\debug\\app-debug.apk"
+      ],
+      "cwd": "",
+      "start": "2026-11-28T22:00:26.594Z",
+      "end": "2026-11-28T22:00:29.912Z",
+      "durationSeconds": 3.318,
+      "exitCode": 1,
+      "signal": null
+    },
+    {
+      "file": "android/webview-actual-apk-huella.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "shell",
+        "sha256sum",
+        "/data/app/~~U156vMqCD0BtnHbn3liimg==/com.riovoley.app-UoX130shx3XcdhX_O4XJtA==/base.apk"
+      ],
+      "cwd": "",
+      "start": "2026-11-29T20:12:59.676Z",
+      "end": "2026-11-29T20:12:59.905Z",
+      "durationSeconds": 0.229,
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "file": "android/webview-actual-apk-ruta.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "shell",
+        "pm",
+        "path",
+        "com.riovoley.app"
+      ],
+      "cwd": "",
+      "start": "2026-11-29T20:12:59.324Z",
+      "end": "2026-11-29T20:12:59.659Z",
+      "durationSeconds": 0.335,
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "file": "android/webview-actual-detener.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "shell",
+        "am",
+        "force-stop",
+        "com.riovoley.app"
+      ],
+      "cwd": "",
+      "start": "2026-11-29T20:12:59.996Z",
+      "end": "2026-11-29T20:13:00.195Z",
+      "durationSeconds": 0.199,
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "file": "android/webview-actual-identidad-avd.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "emu",
+        "avd",
+        "name"
+      ],
+      "cwd": "",
+      "start": "2026-11-29T20:12:59.238Z",
+      "end": "2026-11-29T20:12:59.320Z",
+      "durationSeconds": 0.082,
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "file": "android/webview-actual-iniciar.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "shell",
+        "am",
+        "start",
+        "-n",
+        "com.riovoley.app/.MainActivity"
+      ],
+      "cwd": "",
+      "start": "2026-11-29T20:13:00.467Z",
+      "end": "2026-11-29T20:13:00.780Z",
+      "durationSeconds": 0.313,
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "file": "android/webview-actual-notificaciones-fijar.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "shell",
+        "pm",
+        "set-permission-flags",
+        "com.riovoley.app",
+        "android.permission.POST_NOTIFICATIONS",
+        "user-fixed"
+      ],
+      "cwd": "",
+      "start": "2026-11-29T20:13:00.338Z",
+      "end": "2026-11-29T20:13:00.460Z",
+      "durationSeconds": 0.122,
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "file": "android/webview-actual-notificaciones-restaurar.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "shell",
+        "pm",
+        "clear-permission-flags",
+        "com.riovoley.app",
+        "android.permission.POST_NOTIFICATIONS",
+        "user-fixed"
+      ],
+      "cwd": "",
+      "start": "2026-11-29T20:15:04.288Z",
+      "end": "2026-11-29T20:15:04.635Z",
+      "durationSeconds": 0.347,
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "file": "android/webview-actual-notificaciones-revocar.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "shell",
+        "pm",
+        "revoke",
+        "com.riovoley.app",
+        "android.permission.POST_NOTIFICATIONS"
+      ],
+      "cwd": "",
+      "start": "2026-11-29T20:13:00.199Z",
+      "end": "2026-11-29T20:13:00.335Z",
+      "durationSeconds": 0.136,
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "file": "android/webview-actual-terminal.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/native-current-runtime.cjs",
+        "auth"
+      ],
+      "start": "2026-11-29T20:12:48.033Z",
+      "end": "2026-11-29T20:15:04.904Z",
+      "durationSeconds": 136.871,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "android/webview-actual-tunel-retirar.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "reverse",
+        "--remove",
+        "tcp:55321"
+      ],
+      "cwd": "",
+      "start": "2026-11-29T20:15:04.665Z",
+      "end": "2026-11-29T20:15:04.729Z",
+      "durationSeconds": 0.064,
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "file": "android/webview-actual-tunel.meta.json",
+      "command": [
+        "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+        "-s",
+        "emulator-5580",
+        "reverse",
+        "tcp:55321",
+        "tcp:55321"
+      ],
+      "cwd": "",
+      "start": "2026-11-29T20:12:59.909Z",
+      "end": "2026-11-29T20:12:59.977Z",
+      "durationSeconds": 0.068,
+      "exitCode": 0,
+      "signal": null
+    },
+    {
+      "file": "e2e/control-public.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/e2e/local/run.cjs",
+        "public",
+        "--label=publico-actual",
+        "--workers=1",
+        "--global-timeout=300000"
+      ],
+      "start": "2026-11-28T21:50:29.236Z",
+      "end": "2026-11-28T21:54:30.369Z",
+      "durationSeconds": 241.133,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "e2e/control-roles.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/e2e/local/run.cjs",
+        "pending",
+        "--label=roles-actuales",
+        "--workers=1",
+        "--global-timeout=900000"
+      ],
+      "start": "2026-11-28T21:54:30.377Z",
+      "end": "2026-11-28T22:09:33.456Z",
+      "durationSeconds": 903.079,
+      "exitCode": 1,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "e2e/diagnostico-fisicos-corregido.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "node_modules/@playwright/test/cli.js",
+        "test",
+        "tests/e2e/filters-sorting.physical-tests.spec.js",
+        "--config=playwright.local.config.cjs",
+        "--project=tablet-768",
+        "--repeat-each=3",
+        "--workers=1",
+        "--global-timeout=240000"
+      ],
+      "start": "2026-11-29T19:45:16.340Z",
+      "end": "2026-11-29T19:45:41.511Z",
+      "durationSeconds": 25.171,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "e2e/publico-actual/ejecucion.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\Riovoley\\riovoley\\node_modules\\@playwright\\test\\cli.js",
+        "test",
+        "tests/e2e/responsive.smoke.spec.js",
+        "tests/e2e/public.navigation-accessibility.spec.js",
+        "tests/e2e/auth.password-recovery.spec.js",
+        "tests/e2e/audit.protected-routes.spec.js",
+        "--config=playwright.local.config.cjs",
+        "--grep-invert=role dashboards responsive guard",
+        "--workers=1",
+        "--global-timeout=300000"
+      ],
+      "start": "2026-11-28T21:50:29.451Z",
+      "end": "2026-11-28T21:54:30.319Z",
+      "durationSeconds": 240.868,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "e2e/publico-corregido/ejecucion.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\Riovoley\\riovoley\\node_modules\\@playwright\\test\\cli.js",
+        "test",
+        "tests/e2e/responsive.smoke.spec.js",
+        "tests/e2e/public.navigation-accessibility.spec.js",
+        "tests/e2e/auth.password-recovery.spec.js",
+        "tests/e2e/audit.protected-routes.spec.js",
+        "--config=playwright.local.config.cjs",
+        "--grep-invert=role dashboards responsive guard",
+        "--workers=1",
+        "--global-timeout=360000"
+      ],
+      "start": "2026-11-29T19:45:41.595Z",
+      "end": "2026-11-29T19:48:26.506Z",
+      "durationSeconds": 164.911,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "e2e/publico-corregido.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/e2e/local/run.cjs",
+        "public",
+        "--label=publico-corregido",
+        "--workers=1",
+        "--global-timeout=360000"
+      ],
+      "start": "2026-11-29T19:45:41.514Z",
+      "end": "2026-11-29T19:48:26.523Z",
+      "durationSeconds": 165.009,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "e2e/roles-actuales/ejecucion.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\Riovoley\\riovoley\\node_modules\\@playwright\\test\\cli.js",
+        "test",
+        "tests/e2e/admin.modules-navigation.spec.js",
+        "tests/e2e/admin.provisioning-notifications.smoke.spec.js",
+        "tests/e2e/asistencias.guided.review.spec.js",
+        "tests/e2e/filters-sorting.phase2-lists.spec.js",
+        "tests/e2e/filters-sorting.physical-tests.spec.js",
+        "tests/e2e/filters-sorting.tables.spec.js",
+        "tests/e2e/filters-sorting.user-management.spec.js",
+        "tests/e2e/responsive.smoke.spec.js",
+        "tests/e2e/roles.modules-navigation.spec.js",
+        "tests/e2e/roles.panels-navigation.smoke.spec.js",
+        "--config=playwright.local.config.cjs",
+        "--grep-invert=public route responsive guard",
+        "--workers=1",
+        "--global-timeout=900000"
+      ],
+      "start": "2026-11-28T21:54:30.543Z",
+      "end": "2026-11-28T22:09:33.433Z",
+      "durationSeconds": 902.89,
+      "exitCode": 1,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "e2e/roles-corregidos/ejecucion.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\Riovoley\\riovoley\\node_modules\\@playwright\\test\\cli.js",
+        "test",
+        "tests/e2e/admin.modules-navigation.spec.js",
+        "tests/e2e/admin.provisioning-notifications.smoke.spec.js",
+        "tests/e2e/asistencias.guided.review.spec.js",
+        "tests/e2e/filters-sorting.phase2-lists.spec.js",
+        "tests/e2e/filters-sorting.physical-tests.spec.js",
+        "tests/e2e/filters-sorting.tables.spec.js",
+        "tests/e2e/filters-sorting.user-management.spec.js",
+        "tests/e2e/responsive.smoke.spec.js",
+        "tests/e2e/roles.modules-navigation.spec.js",
+        "tests/e2e/roles.panels-navigation.smoke.spec.js",
+        "--config=playwright.local.config.cjs",
+        "--grep-invert=public route responsive guard",
+        "--workers=1",
+        "--global-timeout=1200000"
+      ],
+      "start": "2026-11-29T19:48:26.603Z",
+      "end": "2026-11-29T19:59:36.499Z",
+      "durationSeconds": 669.896,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "e2e/roles-corregidos.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/e2e/local/run.cjs",
+        "pending",
+        "--label=roles-corregidos",
+        "--workers=1",
+        "--global-timeout=1200000"
+      ],
+      "start": "2026-11-29T19:48:26.526Z",
+      "end": "2026-11-29T19:59:36.535Z",
+      "durationSeconds": 670.009,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/aplicar-local.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "apply"
+      ],
+      "start": "2026-11-28T21:37:40.546Z",
+      "end": "2026-11-28T21:37:42.630Z",
+      "durationSeconds": 2.084,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/aplicar-version-revisada.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "apply"
+      ],
+      "start": "2026-11-28T21:42:29.988Z",
+      "end": "2026-11-28T21:42:31.893Z",
+      "durationSeconds": 1.905,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/contratos-edge.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+        "run",
+        "test:edge-contracts"
+      ],
+      "start": "2026-11-28T21:46:25.647Z",
+      "end": "2026-11-28T21:46:32.832Z",
+      "durationSeconds": 7.185,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/final.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "final"
+      ],
+      "start": "2026-11-28T21:44:08.712Z",
+      "end": "2026-11-28T21:44:40.341Z",
+      "durationSeconds": 31.629,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/green-ampliado.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "extended"
+      ],
+      "start": "2026-11-28T21:40:20.927Z",
+      "end": "2026-11-28T21:40:45.922Z",
+      "durationSeconds": 24.995,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/green.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "green"
+      ],
+      "start": "2026-11-28T21:37:42.638Z",
+      "end": "2026-11-28T21:38:01.862Z",
+      "durationSeconds": 19.224,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/limpieza-final-corregida.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "cleanup"
+      ],
+      "start": "2026-11-28T21:46:23.445Z",
+      "end": "2026-11-28T21:46:25.637Z",
+      "durationSeconds": 2.192,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/limpieza-final.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "cleanup"
+      ],
+      "start": "2026-11-28T21:45:27.125Z",
+      "end": "2026-11-28T21:45:27.722Z",
+      "durationSeconds": 0.597,
+      "exitCode": 1,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/lotes-finales-reales-confirmados.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/probe-bulk-lookup.cjs"
+      ],
+      "start": "2026-11-29T19:44:04.675Z",
+      "end": "2026-11-29T19:44:10.531Z",
+      "durationSeconds": 5.856,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/lotes-finales-reales.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/probe-bulk-lookup.cjs"
+      ],
+      "start": "2026-11-29T19:34:06.007Z",
+      "end": "2026-11-29T19:34:13.502Z",
+      "durationSeconds": 7.495,
+      "exitCode": 1,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/preparar.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "ready"
+      ],
+      "start": "2026-11-28T21:36:21.431Z",
+      "end": "2026-11-28T21:36:22.018Z",
+      "durationSeconds": 0.587,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/red.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "red"
+      ],
+      "start": "2026-11-28T21:36:22.023Z",
+      "end": "2026-11-28T21:36:34.381Z",
+      "durationSeconds": 12.358,
+      "exitCode": 1,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/reproduccion-aplicar.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "apply"
+      ],
+      "start": "2026-11-28T21:46:54.395Z",
+      "end": "2026-11-28T21:46:57.252Z",
+      "durationSeconds": 2.857,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/reproduccion-final.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "final"
+      ],
+      "start": "2026-11-28T21:46:57.257Z",
+      "end": "2026-11-28T21:47:39.019Z",
+      "durationSeconds": 41.762,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/reproduccion-limpieza.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "cleanup"
+      ],
+      "start": "2026-11-28T21:47:40.546Z",
+      "end": "2026-11-28T21:47:42.518Z",
+      "durationSeconds": 1.972,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/reproduccion-preparar.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "setup"
+      ],
+      "start": "2026-11-28T21:46:48.495Z",
+      "end": "2026-11-28T21:46:54.370Z",
+      "durationSeconds": 5.875,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/reproduccion-retorno.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "rollback"
+      ],
+      "start": "2026-11-28T21:47:39.023Z",
+      "end": "2026-11-28T21:47:40.531Z",
+      "durationSeconds": 1.508,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/retornar-primera-version.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "rollback"
+      ],
+      "start": "2026-11-28T21:42:28.709Z",
+      "end": "2026-11-28T21:42:29.984Z",
+      "durationSeconds": 1.275,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/retorno-final-corregido.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "rollback"
+      ],
+      "start": "2026-11-28T21:45:25.819Z",
+      "end": "2026-11-28T21:45:27.115Z",
+      "durationSeconds": 1.296,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/retorno-final.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "rollback"
+      ],
+      "start": "2026-11-28T21:45:07.340Z",
+      "end": "2026-11-28T21:45:07.935Z",
+      "durationSeconds": 0.595,
+      "exitCode": 1,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/review-green.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "review"
+      ],
+      "start": "2026-11-28T21:42:31.897Z",
+      "end": "2026-11-28T21:43:01.828Z",
+      "durationSeconds": 29.931,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "integracion/review-red.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/daily-compat-lab.cjs",
+        "review"
+      ],
+      "start": "2026-11-28T21:41:32.498Z",
+      "end": "2026-11-28T21:41:59.684Z",
+      "durationSeconds": 27.186,
+      "exitCode": 1,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "seguridad/npm-audit-auxiliar.meta.json",
+      "command": [
+        "C:\\WINDOWS\\system32\\cmd.exe",
+        "/d",
+        "/c",
+        "npm audit --json --audit-level=low"
+      ],
+      "start": "2026-11-29T20:09:11.110Z",
+      "end": "2026-11-29T20:09:12.357Z",
+      "durationSeconds": 1.247,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "riovoley"
+    },
+    {
+      "file": "seguridad/npm-audit-functions.meta.json",
+      "command": [
+        "C:\\WINDOWS\\system32\\cmd.exe",
+        "/d",
+        "/c",
+        "npm audit --json --audit-level=low"
+      ],
+      "start": "2026-11-29T20:09:09.771Z",
+      "end": "2026-11-29T20:09:11.086Z",
+      "durationSeconds": 1.315,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "functions"
+    },
+    {
+      "file": "seguridad/npm-audit-principal.meta.json",
+      "command": [
+        "C:\\WINDOWS\\system32\\cmd.exe",
+        "/d",
+        "/c",
+        "npm audit --json --audit-level=low"
+      ],
+      "start": "2026-11-29T20:09:07.199Z",
+      "end": "2026-11-29T20:09:09.762Z",
+      "durationSeconds": 2.563,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "unitarias/claves-largas-red-api.json",
+      "at": "2026-11-29T19:32:10.817Z",
+      "startedAt": "2026-11-29T19:32:07.360Z",
+      "durationSeconds": 3.457,
+      "configuration": "Installed react-scripts createJestConfig, unchanged; Jest runCLI API instead of CLI parser",
+      "tests": 6,
+      "passed": 5,
+      "failed": 1,
+      "suites": 1
+    },
+    {
+      "file": "unitarias/claves-largas-red.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/jest-api.cjs",
+        "--label=claves-largas-red",
+        "src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js"
+      ],
+      "start": "2026-11-29T19:32:07.196Z",
+      "end": "2026-11-29T19:32:10.886Z",
+      "durationSeconds": 3.69,
+      "exitCode": 1,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "unitarias/inbox-red-api.json",
+      "at": "2026-11-29T19:30:03.110Z",
+      "startedAt": "2026-11-29T19:29:43.534Z",
+      "durationSeconds": 19.576,
+      "configuration": "Installed react-scripts createJestConfig, unchanged; Jest runCLI API instead of CLI parser",
+      "tests": 5,
+      "passed": 4,
+      "failed": 1,
+      "suites": 1
+    },
+    {
+      "file": "unitarias/inbox-red.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/jest-api.cjs",
+        "--label=inbox-red",
+        "src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js"
+      ],
+      "start": "2026-11-29T19:29:42.791Z",
+      "end": "2026-11-29T19:30:03.184Z",
+      "durationSeconds": 20.393,
+      "exitCode": 1,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "unitarias/jest-final-auditoria-api.json",
+      "at": "2026-11-29T19:33:05.511Z",
+      "startedAt": "2026-11-29T19:32:23.346Z",
+      "durationSeconds": 42.165,
+      "configuration": "Installed react-scripts createJestConfig, unchanged; Jest runCLI API instead of CLI parser",
+      "tests": 452,
+      "passed": 452,
+      "failed": 0,
+      "suites": 93
+    },
+    {
+      "file": "unitarias/jest-final-auditoria.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/jest-api.cjs",
+        "--label=jest-final-auditoria"
+      ],
+      "start": "2026-11-29T19:32:23.222Z",
+      "end": "2026-11-29T19:33:05.694Z",
+      "durationSeconds": 42.472,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "unitarias/jest-final-correcciones-api.json",
+      "at": "2026-11-29T19:28:41.860Z",
+      "startedAt": "2026-11-29T19:27:29.192Z",
+      "durationSeconds": 72.668,
+      "configuration": "Installed react-scripts createJestConfig, unchanged; Jest runCLI API instead of CLI parser",
+      "tests": 449,
+      "passed": 449,
+      "failed": 0,
+      "suites": 93
+    },
+    {
+      "file": "unitarias/jest-final-correcciones.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/jest-api.cjs",
+        "--label=jest-final-correcciones"
+      ],
+      "start": "2026-11-29T19:27:29.068Z",
+      "end": "2026-11-29T19:28:42.077Z",
+      "durationSeconds": 73.009,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "unitarias/jest-final-lotes-api.json",
+      "at": "2026-11-29T19:31:09.810Z",
+      "startedAt": "2026-11-29T19:30:26.681Z",
+      "durationSeconds": 43.129,
+      "configuration": "Installed react-scripts createJestConfig, unchanged; Jest runCLI API instead of CLI parser",
+      "tests": 451,
+      "passed": 451,
+      "failed": 0,
+      "suites": 93
+    },
+    {
+      "file": "unitarias/jest-final-lotes.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/jest-api.cjs",
+        "--label=jest-final-lotes"
+      ],
+      "start": "2026-11-29T19:30:26.553Z",
+      "end": "2026-11-29T19:31:10.013Z",
+      "durationSeconds": 43.46,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "unitarias/jest-integrado-main-api.json",
+      "at": "2026-11-29T20:09:05.579Z",
+      "startedAt": "2026-11-29T20:07:14.200Z",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\Riovoley\\riovoley\\scripts\\audit\\maintenance\\jest-api.cjs",
+        "--label=jest-integrado-main",
+        "--evidence=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261128-213113-compatibilidad-diaria-77fc3f8"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 111.379,
+      "configuration": "Installed react-scripts createJestConfig, unchanged; Jest runCLI API audit entry point",
+      "tests": 453,
+      "passed": 453,
+      "failed": 0,
+      "suites": 93
+    },
+    {
+      "file": "unitarias/jest-integrado-main-terminal.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/jest-api.cjs",
+        "--label=jest-integrado-main",
+        "--evidence=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261128-213113-compatibilidad-diaria-77fc3f8"
+      ],
+      "start": "2026-11-29T20:07:09.884Z",
+      "end": "2026-11-29T20:09:07.188Z",
+      "durationSeconds": 117.304,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "unitarias/url-green-api.json",
+      "at": "2026-11-29T19:27:03.706Z",
+      "startedAt": "2026-11-29T19:27:00.237Z",
+      "durationSeconds": 3.469,
+      "configuration": "Installed react-scripts createJestConfig, unchanged; Jest runCLI API instead of CLI parser",
+      "tests": 9,
+      "passed": 9,
+      "failed": 0,
+      "suites": 2
+    },
+    {
+      "file": "unitarias/url-green.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/jest-api.cjs",
+        "--label=url-green",
+        "src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js",
+        "src/features/notifications/infrastructure/repositories/supabaseNotificationsRepository.test.js"
+      ],
+      "start": "2026-11-29T19:27:00.091Z",
+      "end": "2026-11-29T19:27:03.820Z",
+      "durationSeconds": 3.729,
+      "exitCode": 0,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "unitarias/url-larga-red.meta.json",
+      "command": [
+        "node",
+        "react-scripts/scripts/test.js",
+        "--runTestsByPath",
+        "supabaseBulkLookup.audit.test.js"
+      ],
+      "startedAt": "2026-11-28T22:04:54.821Z",
+      "end": "2026-11-28T22:05:54.892Z",
+      "exitCode": null
+    },
+    {
+      "file": "unitarias/url-red-api-api.json",
+      "at": "2026-11-29T19:25:56.755Z",
+      "startedAt": "2026-11-29T19:25:34.008Z",
+      "durationSeconds": 22.747,
+      "configuration": "Installed react-scripts createJestConfig, unchanged; Jest runCLI API instead of CLI parser",
+      "tests": 0,
+      "passed": 0,
+      "failed": 0,
+      "suites": 1
+    },
+    {
+      "file": "unitarias/url-red-api-cargado-api.json",
+      "at": "2026-11-29T19:26:17.394Z",
+      "startedAt": "2026-11-29T19:26:14.370Z",
+      "durationSeconds": 3.024,
+      "configuration": "Installed react-scripts createJestConfig, unchanged; Jest runCLI API instead of CLI parser",
+      "tests": 3,
+      "passed": 0,
+      "failed": 3,
+      "suites": 1
+    },
+    {
+      "file": "unitarias/url-red-api-cargado.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/jest-api.cjs",
+        "--label=url-red-api-cargado",
+        "src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js"
+      ],
+      "start": "2026-11-29T19:26:14.174Z",
+      "end": "2026-11-29T19:26:17.471Z",
+      "durationSeconds": 3.297,
+      "exitCode": 1,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "unitarias/url-red-api.json",
+      "numFailedTestSuites": 1,
+      "numFailedTests": 0,
+      "numPassedTestSuites": 0,
+      "numPassedTests": 0,
+      "numPendingTestSuites": 0,
+      "numPendingTests": 0,
+      "numRuntimeErrorTestSuites": 1,
+      "numTodoTests": 0,
+      "numTotalTestSuites": 1,
+      "numTotalTests": 0,
+      "openHandles": [],
+      "snapshot": {
+        "added": 0,
+        "didUpdate": false,
+        "failure": false,
+        "filesAdded": 0,
+        "filesRemoved": 0,
+        "filesRemovedList": [],
+        "filesUnmatched": 0,
+        "filesUpdated": 0,
+        "matched": 0,
+        "total": 0,
+        "unchecked": 0,
+        "uncheckedKeysByFile": [],
+        "unmatched": 0,
+        "updated": 0
+      },
+      "startTime": 1795980334877,
+      "success": false,
+      "testResults": [
+        {
+          "assertionResults": [],
+          "coverage": {},
+          "endTime": 1795980356754,
+          "message": "  ● Test suite failed to run\n\n    ReferenceError: TextEncoder is not defined\n\n    \u001b[0m\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 1 |\u001b[39m \u001b[36mconst\u001b[39m encoder \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mTextEncoder\u001b[39m()\u001b[33m;\u001b[39m\n     \u001b[90m   |\u001b[39m                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n     \u001b[90m 2 |\u001b[39m\n     \u001b[90m 3 |\u001b[39m \u001b[36mlet\u001b[39m aesKeyPromise\u001b[33m;\u001b[39m\n     \u001b[90m 4 |\u001b[39m \u001b[36mlet\u001b[39m hmacKeyPromise\u001b[33m;\u001b[39m\u001b[0m\n\n      at Object.<anonymous> (src/utils/piiCrypto.js:1:17)\n      at Object.<anonymous> (src/features/user-management/infrastructure/repositories/supabaseUserManagementRepository.js:4:1)\n      at Object.<anonymous> (src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js:5:46)\n      at TestScheduler.scheduleTests (node_modules/@jest/core/build/TestScheduler.js:333:13)\n      at runJest (node_modules/@jest/core/build/runJest.js:404:19)\n      at _run10000 (node_modules/@jest/core/build/cli/index.js:320:7)\n      at Object.runCLI (node_modules/@jest/core/build/cli/index.js:173:3)\n",
+          "name": "D:\\Riovoley\\riovoley\\src\\shared\\infrastructure\\http\\supabaseBulkLookup.audit.test.js",
+          "startTime": 1795980356754,
+          "status": "failed",
+          "summary": ""
+        }
+      ],
+      "wasInterrupted": false
+    },
+    {
+      "file": "unitarias/url-red-api.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "scripts/audit/maintenance/jest-api.cjs",
+        "--label=url-red-api",
+        "src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js"
+      ],
+      "start": "2026-11-29T19:25:33.882Z",
+      "end": "2026-11-29T19:25:56.804Z",
+      "durationSeconds": 22.922,
+      "exitCode": 1,
+      "signal": null,
+      "cwd": "."
+    },
+    {
+      "file": "unitarias/url-red-completo.meta.json",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "--require",
+        "./scripts/production/cra-release-preload.cjs",
+        "--require",
+        "./scripts/audit/maintenance/coverage-preload.cjs",
+        "node_modules/react-scripts/scripts/test.js",
+        "--watchAll=false",
+        "--runInBand",
+        "--no-cache",
+        "--coverage",
+        "--coverageReporters=json-summary",
+        "--coverageDirectory=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261128-213113-compatibilidad-diaria-77fc3f8\\unitarias\\cobertura-url-red-completo",
+        "--json",
+        "--outputFile=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261128-213113-compatibilidad-diaria-77fc3f8\\unitarias\\url-red-completo.json"
+      ],
+      "start": "2026-11-29T19:20:22.312Z",
+      "end": "2026-11-29T19:24:10.602Z",
+      "durationSeconds": 228.29,
+      "exitCode": 4294967295,
+      "signal": null,
+      "cwd": "."
+    }
+  ],
+  "readonlyMcp": [
+    "seguridad/produccion-lectura-20261129.json",
+    "seguridad/vercel-produccion-20261129.json"
+  ],
+  "scope": "Existing receipts only. Alternate API runs are explicitly identified; repeated terminal/inner command receipts are not independent test denominators."
+}
