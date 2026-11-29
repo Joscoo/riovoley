@@ -1,6 +1,7 @@
 jest.mock('../../../../config/supabase', () => ({
   supabase: {
     from: jest.fn(),
+    rpc: jest.fn(),
   },
 }));
 
@@ -29,6 +30,15 @@ const createQueryBuilder = (result) => {
 describe('SupabaseGamificationRepository', () => {
   beforeEach(() => {
     jest.clearAllMocks();
+  });
+
+  it('reclama la recompensa con la identidad y la fecha del servidor', async () => {
+    const reward = { awarded: true, xpDelta: 8 };
+    supabase.rpc.mockResolvedValue({ data: reward, error: null });
+
+    await expect(new SupabaseGamificationRepository().claimDailyLoginReward()).resolves.toEqual(reward);
+    expect(supabase.rpc).toHaveBeenCalledWith('claim_daily_login_reward');
+    expect(supabase.from).not.toHaveBeenCalled();
   });
 
   it('findStudentByUserId retorna estudiante cuando existe', async () => {
