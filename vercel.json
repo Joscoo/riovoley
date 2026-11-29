@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "git": { "deploymentEnabled": { "fix/seguridad-local-20261029": false } },
+  "git": { "deploymentEnabled": { "main": false, "fix/seguridad-local-20261029": false } },
   "buildCommand": "CI=true GENERATE_SOURCEMAP=false node node_modules/react-scripts/scripts/build.js",
   "headers": [
     {
