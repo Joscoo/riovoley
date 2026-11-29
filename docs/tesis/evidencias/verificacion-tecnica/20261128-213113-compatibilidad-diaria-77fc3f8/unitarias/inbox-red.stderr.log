@@ -1,0 +1,28 @@
+FAIL src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js (5.447 s)
+  √ 224 athlete profiles retain every joined name without an oversized users query (16 ms)
+  √ 224 notification recipients retain every student without an oversized URL (12 ms)
+  √ activity student lookup handles a large selection and duplicate ids without losing rows (11 ms)
+  × a large inbox lookup preserves the user filter in every batch (6 ms)
+  √ a later failed batch does not return a partial notification recipient list (5 ms)
+
+  ● a large inbox lookup preserves the user filter in every batch
+
+    NotificationsError: URI Too Long
+
+    [0m [90m 80 |[39m
+     [90m 81 |[39m     [36mif[39m (error) {
+    [31m[1m>[22m[39m[90m 82 |[39m       [36mthrow[39m [36mnew[39m [33mNotificationsError[39m(normalizeError(error[33m,[39m [32m'Error cargando estado de bandeja de notificaciones'[39m)[33m,[39m error)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 83 |[39m     }
+     [90m 84 |[39m
+     [90m 85 |[39m     [36mreturn[39m data [33m||[39m [][33m;[39m[0m
+
+      at SupabaseNotificationsRepository.listNotificationInboxState (src/features/notifications/infrastructure/repositories/supabaseNotificationsRepository.js:82:13)
+      at Object.<anonymous> (src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js:73:16)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 4 passed, 5 total
+Snapshots:   0 total
+Time:        15.6 s
+Ran all test suites within paths "src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js".
+

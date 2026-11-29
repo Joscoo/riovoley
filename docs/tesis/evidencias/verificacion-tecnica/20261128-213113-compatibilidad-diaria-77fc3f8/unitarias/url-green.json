@@ -1,0 +1,138 @@
+{
+  "numFailedTestSuites": 0,
+  "numFailedTests": 0,
+  "numPassedTestSuites": 2,
+  "numPassedTests": 9,
+  "numPendingTestSuites": 0,
+  "numPendingTests": 0,
+  "numRuntimeErrorTestSuites": 0,
+  "numTodoTests": 0,
+  "numTotalTestSuites": 2,
+  "numTotalTests": 9,
+  "openHandles": [],
+  "snapshot": {
+    "added": 0,
+    "didUpdate": false,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0
+  },
+  "startTime": 1795980421130,
+  "success": true,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "SupabaseNotificationsRepository"
+          ],
+          "failureMessages": [],
+          "fullName": "SupabaseNotificationsRepository listPaymentsForNotifications retorna data cuando consulta es exitosa",
+          "location": null,
+          "status": "passed",
+          "title": "listPaymentsForNotifications retorna data cuando consulta es exitosa"
+        },
+        {
+          "ancestorTitles": [
+            "SupabaseNotificationsRepository"
+          ],
+          "failureMessages": [],
+          "fullName": "SupabaseNotificationsRepository listStudentsByIds retorna [] cuando no hay ids",
+          "location": null,
+          "status": "passed",
+          "title": "listStudentsByIds retorna [] cuando no hay ids"
+        },
+        {
+          "ancestorTitles": [
+            "SupabaseNotificationsRepository"
+          ],
+          "failureMessages": [],
+          "fullName": "SupabaseNotificationsRepository listStudentsByIds lanza NotificationsError cuando supabase falla",
+          "location": null,
+          "status": "passed",
+          "title": "listStudentsByIds lanza NotificationsError cuando supabase falla"
+        },
+        {
+          "ancestorTitles": [
+            "SupabaseNotificationsRepository"
+          ],
+          "failureMessages": [],
+          "fullName": "SupabaseNotificationsRepository listRecentActiveAnnouncements limita a 5 y retorna data",
+          "location": null,
+          "status": "passed",
+          "title": "listRecentActiveAnnouncements limita a 5 y retorna data"
+        },
+        {
+          "ancestorTitles": [
+            "SupabaseNotificationsRepository"
+          ],
+          "failureMessages": [],
+          "fullName": "SupabaseNotificationsRepository listNotificationInboxState consulta por user y keys",
+          "location": null,
+          "status": "passed",
+          "title": "listNotificationInboxState consulta por user y keys"
+        },
+        {
+          "ancestorTitles": [
+            "SupabaseNotificationsRepository"
+          ],
+          "failureMessages": [],
+          "fullName": "SupabaseNotificationsRepository markNotificationAsRead usa upsert por user y notification key",
+          "location": null,
+          "status": "passed",
+          "title": "markNotificationAsRead usa upsert por user y notification key"
+        }
+      ],
+      "endTime": 1795980423273,
+      "message": "",
+      "name": "D:\\Riovoley\\riovoley\\src\\features\\notifications\\infrastructure\\repositories\\supabaseNotificationsRepository.test.js",
+      "startTime": 1795980421988,
+      "status": "passed",
+      "summary": ""
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [],
+          "failureMessages": [],
+          "fullName": "224 athlete profiles retain every joined name without an oversized users query",
+          "location": null,
+          "status": "passed",
+          "title": "224 athlete profiles retain every joined name without an oversized users query"
+        },
+        {
+          "ancestorTitles": [],
+          "failureMessages": [],
+          "fullName": "224 notification recipients retain every student without an oversized URL",
+          "location": null,
+          "status": "passed",
+          "title": "224 notification recipients retain every student without an oversized URL"
+        },
+        {
+          "ancestorTitles": [],
+          "failureMessages": [],
+          "fullName": "activity student lookup handles a large selection and duplicate ids without losing rows",
+          "location": null,
+          "status": "passed",
+          "title": "activity student lookup handles a large selection and duplicate ids without losing rows"
+        }
+      ],
+      "endTime": 1795980423680,
+      "message": "",
+      "name": "D:\\Riovoley\\riovoley\\src\\shared\\infrastructure\\http\\supabaseBulkLookup.audit.test.js",
+      "startTime": 1795980423298,
+      "status": "passed",
+      "summary": ""
+    }
+  ],
+  "wasInterrupted": false
+}

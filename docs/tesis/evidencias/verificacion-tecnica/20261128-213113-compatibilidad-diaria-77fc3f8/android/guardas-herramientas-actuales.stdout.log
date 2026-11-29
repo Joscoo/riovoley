@@ -1,0 +1,161 @@
+TAP version 13
+# Subtest: fija ADB al servidor loopback 5037 y descarta destinos heredados
+ok 1 - fija ADB al servidor loopback 5037 y descarta destinos heredados
+  ---
+  duration_ms: 2.4861
+  type: 'test'
+  ...
+# Subtest: conserva overrides CRA para impedir que dotenv reincorpore credenciales institucionales
+ok 2 - conserva overrides CRA para impedir que dotenv reincorpore credenciales institucionales
+  ---
+  duration_ms: 0.392
+  type: 'test'
+  ...
+# Subtest: Windows application source is inside the audit workspace
+ok 3 - Windows application source is inside the audit workspace
+  ---
+  duration_ms: 0.8781
+  type: 'test'
+  ...
+# Subtest: different path capitalization is the same Windows directory
+ok 4 - different path capitalization is the same Windows directory
+  ---
+  duration_ms: 0.1665
+  type: 'test'
+  ...
+# Subtest: prefix-sharing sibling is outside
+ok 5 - prefix-sharing sibling is outside
+  ---
+  duration_ms: 0.1732
+  type: 'test'
+  ...
+# Subtest: parent traversal is outside
+ok 6 - parent traversal is outside
+  ---
+  duration_ms: 0.1662
+  type: 'test'
+  ...
+# Subtest: another drive is outside
+ok 7 - another drive is outside
+  ---
+  duration_ms: 0.1788
+  type: 'test'
+  ...
+# Subtest: relative source path is inside
+ok 8 - relative source path is inside
+  ---
+  duration_ms: 0.294
+  type: 'test'
+  ...
+# Subtest: solo acepta origen de laboratorio y nunca copia service_role al cliente
+ok 9 - solo acepta origen de laboratorio y nunca copia service_role al cliente
+  ---
+  duration_ms: 28.2263
+  type: 'test'
+  ...
+# Subtest: excluye credenciales heredadas de proveedor/firma y conserva valores locales literales
+ok 10 - excluye credenciales heredadas de proveedor/firma y conserva valores locales literales
+  ---
+  duration_ms: 0.2652
+  type: 'test'
+  ...
+# Subtest: la copia Capacitor elimina URL remota y desactiva OTA
+ok 11 - la copia Capacitor elimina URL remota y desactiva OTA
+  ---
+  duration_ms: 0.1927
+  type: 'test'
+  ...
+# Subtest: rechaza cualquier envio de correo aunque tenga autorizacion HTTP
+ok 12 - rechaza cualquier envio de correo aunque tenga autorizacion HTTP
+  ---
+  duration_ms: 74.1024
+  type: 'test'
+  ...
+# Subtest: permite solo GET de dominios Resend sin query o body
+ok 13 - permite solo GET de dominios Resend sin query o body
+  ---
+  duration_ms: 11.3617
+  type: 'test'
+  ...
+# Subtest: FCM exige validate_only=true y topic sintetico sin tokens de atletas
+ok 14 - FCM exige validate_only=true y topic sintetico sin tokens de atletas
+  ---
+  duration_ms: 3.2989
+  type: 'test'
+  ...
+# Subtest: no consulta un proyecto Firebase distinto o dominios HTTP
+ok 15 - no consulta un proyecto Firebase distinto o dominios HTTP
+  ---
+  duration_ms: 0.7196
+  type: 'test'
+  ...
+# Subtest: firma JWT OAuth real con alcance FCM, aud fijo y caducidad limitada
+ok 16 - firma JWT OAuth real con alcance FCM, aud fijo y caducidad limitada
+  ---
+  duration_ms: 65.4144
+  type: 'test'
+  ...
+# Subtest: rechaza entradas de cabecera en remitente y PEM invalido sin devolver valores
+ok 17 - rechaza entradas de cabecera en remitente y PEM invalido sin devolver valores
+  ---
+  duration_ms: 1.0654
+  type: 'test'
+  ...
+# Subtest: acepta variante PEM con saltos escapados solo cuando coincide con digest actual
+ok 18 - acepta variante PEM con saltos escapados solo cuando coincide con digest actual
+  ---
+  duration_ms: 0.4743
+  type: 'test'
+  ...
+# Subtest: 403 de lectura Resend bloquea alcance y no se presenta como clave invalida
+ok 19 - 403 de lectura Resend bloquea alcance y no se presenta como clave invalida
+  ---
+  duration_ms: 0.2331
+  type: 'test'
+  ...
+# Subtest: dominio verificado se acredita solo para el remitente indicado
+ok 20 - dominio verificado se acredita solo para el remitente indicado
+  ---
+  duration_ms: 0.2042
+  type: 'test'
+  ...
+# Subtest: el transporte siempre niega redirecciones y corta endpoints no autorizados
+ok 21 - el transporte siempre niega redirecciones y corta endpoints no autorizados
+  ---
+  duration_ms: 26.6013
+  type: 'test'
+  ...
+# Subtest: un dominio ausente de una pagina incompleta no se declara invalido
+ok 22 - un dominio ausente de una pagina incompleta no se declara invalido
+  ---
+  duration_ms: 0.1569
+  type: 'test'
+  ...
+# Subtest: Resend puede validarse por separado cuando falta el JSON Firebase
+ok 23 - Resend puede validarse por separado cuando falta el JSON Firebase
+  ---
+  duration_ms: 1.5612
+  type: 'test'
+  ...
+# Subtest: credenciales diferentes a los digests actuales impiden toda llamada a proveedor
+ok 24 - credenciales diferentes a los digests actuales impiden toda llamada a proveedor
+  ---
+  duration_ms: 0.2067
+  type: 'test'
+  ...
+# Subtest: flujo completo con OAuth firmado real y transportes simulados nunca entrega mensajes
+ok 25 - flujo completo con OAuth firmado real y transportes simulados nunca entrega mensajes
+  ---
+  duration_ms: 40.4952
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 571.4803
+

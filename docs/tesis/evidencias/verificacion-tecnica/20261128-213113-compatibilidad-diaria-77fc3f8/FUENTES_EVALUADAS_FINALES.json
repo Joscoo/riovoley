@@ -1,0 +1,102 @@
+{
+  "at": "2026-11-29T20:15:34.080Z",
+  "baseCommit": "77fc3f850f14220558deeeef51dacd639606e73d",
+  "candidateCommit": "5bfd27088c6727f2cb08f233fe80ed41f1f2d4ff",
+  "hashesAreWorkingTreeBytes": true,
+  "files": [
+    {
+      "file": "scripts/audit/android/authenticated-webview.cjs",
+      "sha256": "bc84e662765764b102abc483730444f99df3b220ca9009156faa9f4e1ff8f9da"
+    },
+    {
+      "file": "scripts/audit/production/build-local-android.cjs",
+      "sha256": "bc9400470260398835bf3f3f817f287142533af9a62ac5197f5e36b6225a71fd"
+    },
+    {
+      "file": "scripts/audit/security/local-db.cjs",
+      "sha256": "1b0f1533dc762ff79a3d0f81a68485bfe7ea80b9d0cee72e6ad90a8be28fb2c7"
+    },
+    {
+      "file": "src/features/admin-dashboard/infrastructure/repositories/supabaseAdminDashboardRepository.js",
+      "sha256": "aa4cd2b653b6933333a430f3b7bacc2aefbf7b299d16da2213d3041ab66a9fc3"
+    },
+    {
+      "file": "src/features/admin-dashboard/presentation/components/AdminPanel.js",
+      "sha256": "43152628b6a088d7fdd51f88f7524f8452dfa834e3d01610510456420bfe64f4"
+    },
+    {
+      "file": "src/features/gamification/infrastructure/repositories/supabaseGamificationRepository.test.js",
+      "sha256": "84ca041ebf4f03fb0a7c194b122edeadcca3e5d1a15baa848a21aad2e1d9e9f2"
+    },
+    {
+      "file": "src/features/notifications/infrastructure/repositories/supabaseNotificationsRepository.js",
+      "sha256": "b7b5bf858df4f303392d7220c455b1d3e5129c5643a09acdefe252e5584f35a8"
+    },
+    {
+      "file": "src/features/trainer-dashboard/presentation/components/TrainerPanel.js",
+      "sha256": "d0f19460cb9bb8bd093dabf65b2e5d620db6dce2bba7fee9df43804deb2a1f0d"
+    },
+    {
+      "file": "src/features/user-management/infrastructure/repositories/supabaseUserManagementRepository.js",
+      "sha256": "77e92ce2a89407a3496d4621f2fc21f87452d037e14e216aae17df5d43837699"
+    },
+    {
+      "file": "src/shared/infrastructure/http/queryInBatches.js",
+      "sha256": "ff740171eebcb1bf52051941e770d7a71c2b980415eac3b1e9c72d5573f55957"
+    },
+    {
+      "file": "src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js",
+      "sha256": "10b78f1e2ee3001926b84a4b337fcd5e3fe4d1b3da3b1cf418fb38b01f5548da"
+    },
+    {
+      "file": "database/security/local/daily-login-compatibility.sql",
+      "sha256": "4c239754ff75f891ece81688125216f0e04ce718321e027213ee101430b3ed77"
+    },
+    {
+      "file": "docs/superpowers/plans/2026-11-28-daily-login-compatibility.md",
+      "sha256": "013196201cbbfa0529e2f3262c8d5cc3bab64ffd3943402d3fcb2956b4511c8e"
+    },
+    {
+      "file": "scripts/audit/maintenance/bind-native-web.cjs",
+      "sha256": "9b1bc9d0d6df73391a55aae99ab1dd4d0b400012c961ececd0cdb07edeaf7c2e"
+    },
+    {
+      "file": "scripts/audit/maintenance/collect-native-current.py",
+      "sha256": "b7f73baa9d7bdd4323a90a543e1e77da35f48b6b00e58f63e2ef850e523a43ec"
+    },
+    {
+      "file": "scripts/audit/maintenance/daily-compat-lab.cjs",
+      "sha256": "c30406a5358cdf41e1621416fad9abba9bcbc5843b353cf489b8d54075b31586"
+    },
+    {
+      "file": "scripts/audit/maintenance/jest-api.cjs",
+      "sha256": "b4c8a5ffcff5a0d653ead77aa5f4c0a630e94b785c1f1e9a64e17c86b0182b09"
+    },
+    {
+      "file": "scripts/audit/maintenance/native-current-runtime.cjs",
+      "sha256": "2f058c63e30ac34f11682c49df292f67a70f50c332cb4539ceee2881db0e4de6"
+    },
+    {
+      "file": "scripts/audit/maintenance/prepare-current-audit.cjs",
+      "sha256": "a286293949a05e7a5891267c7b1d177a8c7bfadf860a1010a31c4fba6d2e0d5b"
+    },
+    {
+      "file": "scripts/audit/maintenance/probe-bulk-lookup.cjs",
+      "sha256": "131808dc7647922aaba530b462decf8f1bea271114d0dac81161e0017121e669"
+    },
+    {
+      "file": "scripts/audit/maintenance/report-daily-compat.cjs",
+      "sha256": "8b9231ce1cf009647eb0a2976cba020f10354a15a6a3f48712eeed1841e0887e"
+    },
+    {
+      "file": "scripts/audit/maintenance/seal-current-audit.cjs",
+      "sha256": "119f03134960d614fc479dea86e9ed979d62078b19433c333f92c013bc1f88b3"
+    },
+    {
+      "file": "scripts/audit/maintenance/write-current-audit.cjs",
+      "sha256": "5e83512c4f8060a9825ea8bc9a083340287542ae31abbefae590f1a43903dbdd"
+    }
+  ],
+  "correctedAt": "2026-11-29T20:18:48.116Z",
+  "correction": "Fixed generated relative APK link before sealing; test results unchanged. Original unpublished evidence retained privately."
+}

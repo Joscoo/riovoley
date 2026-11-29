@@ -121,9 +121,10 @@ const Navbar = ({ user, userProfile, onLogout }) => {
 
   const handleLogout = async () => {
     try {
-      await authSessionService.signOut();
       if (onLogout) {
-        onLogout();
+        await onLogout();
+      } else {
+        await authSessionService.signOut();
       }
       setMenuOpen(false);
     } catch (error) {
@@ -261,7 +262,7 @@ const Navbar = ({ user, userProfile, onLogout }) => {
                 onClick={() => setMenuOpen(false)}
                 className={cn(
                   'inline-flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg border px-2 text-xs font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rv-gold tablet:px-3 tablet:text-sm',
-                  compactMenu && 'hidden min-[380px]:inline-flex',
+                  compactMenu && 'hidden min-[414px]:inline-flex',
                   activeStudentSection === section
                     ? 'border-rv-gold bg-rv-gold text-rv-dark'
                     : 'border-white/20 bg-white/10 text-white hover:border-rv-gold/60 hover:text-rv-gold'
@@ -323,7 +324,7 @@ const Navbar = ({ user, userProfile, onLogout }) => {
         )}
       >
         {isStudent && (
-          <li className="min-[380px]:hidden">
+          <li className="min-[414px]:hidden">
             <Link className="flex min-h-[48px] items-center justify-center gap-2 rounded-lg border border-rv-gold/50 bg-rv-gold/10 px-4 py-3 font-semibold text-rv-gold" to={studentPath('progreso')} aria-current={activeStudentSection === 'progreso' ? 'page' : undefined} onClick={() => setMenuOpen(false)}>
               <FaStar aria-hidden="true" /> Mi progreso
             </Link>

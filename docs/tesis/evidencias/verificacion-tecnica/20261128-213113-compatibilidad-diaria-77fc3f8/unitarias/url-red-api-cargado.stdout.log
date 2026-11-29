@@ -1,0 +1,15 @@
+  console.warn
+    No se pudieron cargar datos de usuarios para atletas: { message: 'URI Too Long', status: 414 }
+
+    [0m [90m 121 |[39m
+     [90m 122 |[39m     [36mif[39m (usersError) {
+    [31m[1m>[22m[39m[90m 123 |[39m       console[33m.[39mwarn([32m'No se pudieron cargar datos de usuarios para atletas:'[39m[33m,[39m usersError)[33m;[39m
+     [90m     |[39m               [31m[1m^[22m[39m
+     [90m 124 |[39m     }
+     [90m 125 |[39m
+     [90m 126 |[39m     [36mreturn[39m normalizeAthletes(studentsData[33m,[39m usersData [33m||[39m [][33m,[39m sort)[33m;[39m[0m
+
+      at SupabaseUserManagementRepository.listAthletes (src/features/user-management/infrastructure/repositories/supabaseUserManagementRepository.js:123:15)
+      at Object.<anonymous> (src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js:44:16)
+
+

@@ -1,0 +1,9 @@
+PASS src/features/notifications/infrastructure/repositories/supabaseNotificationsRepository.test.js
+PASS src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js
+
+Test Suites: 2 passed, 2 total
+Tests:       9 passed, 9 total
+Snapshots:   0 total
+Time:        2.568 s
+Ran all test suites within paths "src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js", "src/features/notifications/infrastructure/repositories/supabaseNotificationsRepository.test.js".
+

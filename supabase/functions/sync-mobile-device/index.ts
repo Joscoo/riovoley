@@ -3,6 +3,7 @@ import { createClient } from 'npm:@supabase/supabase-js@2.50.0';
 import { corsHeaders } from '../_shared/cors.ts';
 import { readJsonBody } from '../_core/http/body.ts';
 import { internalError, jsonResponse, methodNotAllowed, successEnvelope } from '../_core/http/response.ts';
+import { AuthAdminError } from '../_core/auth-admin/domain/auth-admin-error.ts';
 
 const supabaseUrl = Deno.env.get('SUPABASE_URL') || '';
 const serviceRoleKey = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') || '';
@@ -14,14 +15,14 @@ const adminClient = createClient(supabaseUrl, serviceRoleKey, {
 });
 
 const requireUser = async (authHeader: string) => {
-  const jwt = authHeader.replace(/^Bearer\s+/i, '').trim();
+  const jwt = /^Bearer\s+(.+)$/i.exec(authHeader || '')?.[1]?.trim();
   if (!jwt) {
-    throw new Error('Missing bearer token.');
+    throw new AuthAdminError(401, 'AUTH_REQUIRED', 'Se requiere un token Bearer valido.');
   }
 
   const { data, error } = await adminClient.auth.getUser(jwt);
   if (error || !data.user) {
-    throw new Error('No se pudo autenticar al usuario.');
+    throw new AuthAdminError(401, 'AUTH_INVALID', 'No se pudo autenticar al usuario.');
   }
 
   return data.user;
@@ -74,6 +75,51 @@ serve(async (req) => {
       }));
     }
 
+    const deviceFields = {
+      platform: String(body?.platform || 'android'),
+      device_token: deviceToken,
+      device_id: deviceId || null,
+      device_name: typeof body?.device_name === 'string' ? body.device_name : null,
+      app_version: typeof body?.app_version === 'string' ? body.app_version : null,
+      notifications_enabled: body?.notifications_enabled !== false,
+      last_seen_at: new Date().toISOString(),
+    };
+
+    const { error: insertError } = await adminClient
+      .from('mobile_device_registrations')
+      .insert({ user_id: user.id, ...deviceFields });
+
+    if (insertError) {
+      if (insertError.code !== '23505') throw insertError;
+
+      // A token conflict never authorizes replacing another active owner.
+      const { data: ownDevice, error: updateError } = await adminClient
+        .from('mobile_device_registrations')
+        .update(deviceFields)
+        .eq('user_id', user.id)
+        .eq('device_token', deviceToken)
+        .select('id')
+        .maybeSingle();
+      if (updateError) throw updateError;
+
+      if (!ownDevice) {
+        // Preserve account switching after the previous owner deactivated it.
+        // The predicate is evaluated by PostgreSQL while locking the row.
+        const { data: inactiveDevice, error: transferError } = await adminClient
+          .from('mobile_device_registrations')
+          .update({ user_id: user.id, ...deviceFields })
+          .eq('device_token', deviceToken)
+          .eq('notifications_enabled', false)
+          .select('id')
+          .maybeSingle();
+        if (transferError) throw transferError;
+        if (!inactiveDevice) {
+          return jsonResponse({ success: false, code: 'DEVICE_OWNERSHIP_CONFLICT',
+            message: 'El dispositivo ya esta activo en otra cuenta.', details: null, data: null }, 409);
+        }
+      }
+    }
+
     if (deviceId) {
       const { error: rotationError } = await adminClient
         .from('mobile_device_registrations')
@@ -88,25 +134,22 @@ serve(async (req) => {
       if (rotationError) {
         throw rotationError;
       }
-    }
 
-    const { error } = await adminClient
-      .from('mobile_device_registrations')
-      .upsert({
-        user_id: user.id,
-        platform: String(body?.platform || 'android'),
-        device_token: deviceToken,
-        device_id: deviceId || null,
-        device_name: typeof body?.device_name === 'string' ? body.device_name : null,
-        app_version: typeof body?.app_version === 'string' ? body.app_version : null,
-        notifications_enabled: body?.notifications_enabled !== false,
-        last_seen_at: new Date().toISOString(),
-      }, {
-        onConflict: 'device_token',
-      });
-
-    if (error) {
-      throw error;
+      if (deviceFields.notifications_enabled) {
+        // Keep activation last: concurrent rotations must not disable both targets.
+        const { data: activeDevice, error: activationError } = await adminClient
+          .from('mobile_device_registrations')
+          .update({ notifications_enabled: true })
+          .eq('user_id', user.id)
+          .eq('device_token', deviceToken)
+          .select('id')
+          .maybeSingle();
+        if (activationError) throw activationError;
+        if (!activeDevice) {
+          return jsonResponse({ success: false, code: 'DEVICE_OWNERSHIP_CONFLICT',
+            message: 'El dispositivo ya esta activo en otra cuenta.', details: null, data: null }, 409);
+        }
+      }
     }
 
     return jsonResponse(successEnvelope({
@@ -115,6 +158,9 @@ serve(async (req) => {
       data: { device_token: deviceToken, device_id: deviceId || null },
     }));
   } catch (error) {
+    if (error instanceof AuthAdminError) {
+      return jsonResponse({ success: false, code: error.code, message: error.message, details: error.details ?? null, data: null }, error.status);
+    }
     return internalError(error);
   }
 });

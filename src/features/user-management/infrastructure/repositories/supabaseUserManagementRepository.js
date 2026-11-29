@@ -5,6 +5,7 @@ import { withEncryptedUserContactFields } from '../../../../utils/piiCrypto';
 import { getEcuadorISOString } from '../../../../utils/dateUtils';
 import { UserManagementError } from '../../domain/userManagementError';
 import { isPrimaryAdminUserId } from '../../domain/adminPrivileges';
+import { queryInBatches } from '../../../../shared/infrastructure/http/queryInBatches';
 
 const normalizeError = (error, fallback) => {
   if (!error) return fallback;
@@ -92,32 +93,34 @@ export class SupabaseUserManagementRepository {
       return normalizeAthletes(studentsData, [], sort);
     }
 
-    let usersRequest = supabase
-      .from('users')
-      .select('*')
-      .in('id', userIds);
+    const { data: usersData, error: usersError } = await queryInBatches(userIds, (ids) => {
+      let usersRequest = supabase
+        .from('users')
+        .select('*')
+        .in('id', ids);
 
-    if (filters.status === 'active') {
-      usersRequest = usersRequest.eq('suspended', false);
-    } else if (filters.status === 'suspended') {
-      usersRequest = usersRequest.eq('suspended', true);
-    }
+      if (filters.status === 'active') {
+        usersRequest = usersRequest.eq('suspended', false);
+      } else if (filters.status === 'suspended') {
+        usersRequest = usersRequest.eq('suspended', true);
+      }
 
-    if (filters.search) {
-      const searchValue = String(filters.search).trim();
-      usersRequest = usersRequest.or(
-        `nombre.ilike.%${searchValue}%,apellido.ilike.%${searchValue}%,email.ilike.%${searchValue}%`
-      );
-    }
+      if (filters.search) {
+        const searchValue = String(filters.search).trim();
+        usersRequest = usersRequest.or(
+          `nombre.ilike.%${searchValue}%,apellido.ilike.%${searchValue}%,email.ilike.%${searchValue}%`
+        );
+      }
 
-    const allowedSortField = ['nombre', 'apellido', 'created_at', 'fecha_nacimiento'].includes(sort.field)
-      ? sort.field
-      : 'apellido';
-    if (sort.field && sort.direction && sort.direction !== 'none') {
-      usersRequest = usersRequest.order(allowedSortField, { ascending: sort.direction === 'asc' });
-    }
+      const allowedSortField = ['nombre', 'apellido', 'created_at', 'fecha_nacimiento'].includes(sort.field)
+        ? sort.field
+        : 'apellido';
+      if (sort.field && sort.direction && sort.direction !== 'none') {
+        usersRequest = usersRequest.order(allowedSortField, { ascending: sort.direction === 'asc' });
+      }
 
-    const { data: usersData, error: usersError } = await usersRequest;
+      return usersRequest;
+    });
 
     if (usersError) {
       console.warn('No se pudieron cargar datos de usuarios para atletas:', usersError);
@@ -296,6 +299,10 @@ export class SupabaseUserManagementRepository {
       throw new UserManagementError('No se puede eliminar una cuenta de administrador desde este módulo.');
     }
 
+    // Autorizar el objetivo en el backend mientras su rol canónico aún existe.
+    // Un rechazo debe dejar intactos estudiante, perfil y usuario.
+    await deleteAuthUserById(userId);
+
     if (userType === 'atleta') {
       const { error: studentError } = await supabase
         .from('students')
@@ -327,8 +334,6 @@ export class SupabaseUserManagementRepository {
         userError,
       );
     }
-
-    await deleteAuthUserById(userId);
 
     return { success: true };
   }

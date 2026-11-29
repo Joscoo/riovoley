@@ -1,0 +1,36 @@
+{
+  "at": "2026-11-29T19:44:10.482Z",
+  "executed": 1,
+  "passed": 1,
+  "failed": 0,
+  "requestedUserIds": 224,
+  "returnedUsers": 224,
+  "requests": [
+    {
+      "path": "/rest/v1/students",
+      "targetBytes": 32,
+      "status": 200
+    },
+    {
+      "path": "/rest/v1/users",
+      "targetBytes": 3934,
+      "status": 200
+    },
+    {
+      "path": "/rest/v1/users",
+      "targetBytes": 3934,
+      "status": 200
+    },
+    {
+      "path": "/rest/v1/users",
+      "targetBytes": 970,
+      "status": 200
+    }
+  ],
+  "realPostgreSQLAndPostgREST": true,
+  "mockedRepository": false,
+  "existingLocalDummyServiceKeyUsed": true,
+  "readOnly": true,
+  "productionChanged": false,
+  "sourceSha256": "ff740171eebcb1bf52051941e770d7a71c2b980415eac3b1e9c72d5573f55957"
+}

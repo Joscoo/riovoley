@@ -1,0 +1,11 @@
+{
+  "at": "2026-11-17T17:15:24.211Z",
+  "source": "src/App.js",
+  "defaultInstrumentation": "false",
+  "auditInstrumentation": "true",
+  "defaultProbeExitCode": 0,
+  "auditProbeExitCode": 0,
+  "previousCoverage": "0/0 Unknown, not 0 percent",
+  "productChangedForCoverage": false,
+  "installedPackagesChanged": false
+}

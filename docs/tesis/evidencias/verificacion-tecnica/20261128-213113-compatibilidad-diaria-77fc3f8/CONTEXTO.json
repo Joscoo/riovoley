@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-28T21:31:13.370Z",
+  "commit": "77fc3f850f14220558deeeef51dacd639606e73d",
+  "previousEvidence": "docs\\tesis\\evidencias\\verificacion-tecnica\\20261128-211040-publicacion-d2c8ee0",
+  "node": "v24.18.0",
+  "os": "10.0.26300",
+  "productionChanged": false,
+  "scope": "Local daily reward compatibility and read-only production catalogs",
+  "initialDockerAvailable": false
+}

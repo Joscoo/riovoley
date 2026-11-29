@@ -1,0 +1,19 @@
+{
+  "command": [
+    "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+    "-s",
+    "emulator-5580",
+    "shell",
+    "pm",
+    "clear-permission-flags",
+    "com.riovoley.app",
+    "android.permission.POST_NOTIFICATIONS",
+    "user-fixed"
+  ],
+  "cwd": "",
+  "start": "2026-11-29T20:15:04.288Z",
+  "end": "2026-11-29T20:15:04.635Z",
+  "durationSeconds": 0.347,
+  "exitCode": 0,
+  "signal": null
+}

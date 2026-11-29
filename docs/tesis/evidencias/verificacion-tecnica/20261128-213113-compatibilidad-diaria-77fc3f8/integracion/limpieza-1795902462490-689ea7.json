@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-28T21:47:42.185Z",
+  "sourceDataUnchangedWithinFourRelationProbe": true,
+  "cloneDataRestoredWithinFourRelationProbe": true,
+  "sourceFingerprintUnchanged": true,
+  "serverStopped": true,
+  "syntheticCloneRetainedForReview": true,
+  "sequencesReset": false,
+  "productionChanged": false
+}

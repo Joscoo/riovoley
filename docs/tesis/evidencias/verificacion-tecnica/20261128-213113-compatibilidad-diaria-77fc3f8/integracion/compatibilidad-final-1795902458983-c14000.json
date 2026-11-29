@@ -1,0 +1,135 @@
+{
+  "at": "2026-11-28T21:47:38.974Z",
+  "phase": "final",
+  "executed": 30,
+  "passed": 30,
+  "failed": 0,
+  "results": [
+    {
+      "name": "current-invoker-rpc-awards-exactly-eight",
+      "state": "APROBADO"
+    },
+    {
+      "name": "repeat-rpc-no-second-award",
+      "state": "APROBADO"
+    },
+    {
+      "name": "legacy-state-interruption-already-has-one-ledger",
+      "state": "APROBADO"
+    },
+    {
+      "name": "legacy-two-singular-responses-and-duplicate-existing-id",
+      "state": "APROBADO"
+    },
+    {
+      "name": "legacy-state-then-new-rpc-then-old-ledger",
+      "state": "APROBADO"
+    },
+    {
+      "name": "new-rpc-then-legacy-two-requests",
+      "state": "APROBADO"
+    },
+    {
+      "name": "twelve-concurrent-mixed-requests-one-ledger",
+      "state": "APROBADO"
+    },
+    {
+      "name": "concurrent-rpcs-have-one-awarded-result",
+      "state": "APROBADO"
+    },
+    {
+      "name": "repair-today-state-without-ledger",
+      "state": "APROBADO"
+    },
+    {
+      "name": "forged-state-date-and-count-rejected-or-canonical",
+      "state": "APROBADO"
+    },
+    {
+      "name": "forged-ledger-date-and-amount-rejected-or-canonical",
+      "state": "APROBADO"
+    },
+    {
+      "name": "another-user-ledger-and-state-denied",
+      "state": "APROBADO"
+    },
+    {
+      "name": "anonymous-rpc-and-both-legacy-routes-denied",
+      "state": "APROBADO"
+    },
+    {
+      "name": "suspended-rpc-and-both-legacy-routes-denied",
+      "state": "APROBADO"
+    },
+    {
+      "name": "athlete-non-daily-source-denied",
+      "state": "APROBADO"
+    },
+    {
+      "name": "athlete-cannot-edit-or-delete-daily-xp",
+      "state": "APROBADO"
+    },
+    {
+      "name": "athlete-cannot-delete-reward-state",
+      "state": "APROBADO"
+    },
+    {
+      "name": "staff-rpc-skips-and-staff-non-daily-insert-retained",
+      "state": "APROBADO"
+    },
+    {
+      "name": "legacy-xp-first-canonicalizes-state-too",
+      "state": "APROBADO"
+    },
+    {
+      "name": "independent-athletes-each-awarded-once",
+      "state": "APROBADO"
+    },
+    {
+      "name": "metadata-and-supplied-foreign-id-do-not-change-canonical-ledger",
+      "state": "APROBADO"
+    },
+    {
+      "name": "staff-update-and-delete-non-daily-view-retained",
+      "state": "APROBADO"
+    },
+    {
+      "name": "concurrent-state-patch-and-rpc-have-consistent-lock-order",
+      "state": "APROBADO"
+    },
+    {
+      "name": "injected-ledger-failure-rolls-back-legacy-state",
+      "state": "APROBADO"
+    },
+    {
+      "name": "authenticated-base-table-ledger-insert-still-denied",
+      "state": "APROBADO"
+    },
+    {
+      "name": "only-private-canonical-function-is-elevated-and-anon-denied",
+      "state": "APROBADO"
+    },
+    {
+      "name": "null-canonical-role-cannot-obtain-daily-xp",
+      "state": "APROBADO"
+    },
+    {
+      "name": "student-account-without-athlete-relation-preserves-skipped-contract",
+      "state": "APROBADO"
+    },
+    {
+      "name": "yesterday-ledger-and-state-advance-once-without-changing-history",
+      "state": "APROBADO"
+    },
+    {
+      "name": "hostile-session-timezone-does-not-change-ecuador-reward-day",
+      "state": "APROBADO"
+    }
+  ],
+  "realPostgreSQL": true,
+  "realPostgREST": true,
+  "syntheticJwt": true,
+  "realAuthLogin": false,
+  "providerRequests": false,
+  "productionChanged": false
+}

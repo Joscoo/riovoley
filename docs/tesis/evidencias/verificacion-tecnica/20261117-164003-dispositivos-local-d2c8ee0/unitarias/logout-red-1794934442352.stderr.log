@@ -1,0 +1,94 @@
+FAIL src/App.deviceLogout.test.js
+  × actual App/Navbar deactivates the device before clearing Auth (142 ms)
+  × logout waits for pending registration before deactivating (37 ms)
+  × logout waits for device deactivation and ignores duplicate clicks (120 ms)
+  × deactivation failure still permits local Auth logout (61 ms)
+
+  ● actual App/Navbar deactivates the device before clearing Auth
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 0
+
+      Array [
+    -   "deactivate",
+        "signOut",
+      ]
+
+      47 | test('actual App/Navbar deactivates the device before clearing Auth', async () => {
+      48 |   await open(); logout(); await waitFor(() => expect(authSessionService.signOut).toHaveBeenCalledTimes(1));
+    > 49 |   expect(events).toEqual(['deactivate', 'signOut']);
+         |                  ^
+      50 | });
+      51 | test('logout waits for pending registration before deactivating', async () => {
+      52 |   const pending = deferred(); mobileDeviceRepository.upsertDeviceToken.mockReturnValue(pending.promise);
+
+      at Object.<anonymous> (src/App.deviceLogout.test.js:49:18)
+
+  ● logout waits for pending registration before deactivating
+
+    expect(jest.fn()).not.toHaveBeenCalled()
+
+    Expected number of calls: 0
+    Received number of calls: 1
+
+    1: called with 0 arguments
+
+      51 | test('logout waits for pending registration before deactivating', async () => {
+      52 |   const pending = deferred(); mobileDeviceRepository.upsertDeviceToken.mockReturnValue(pending.promise);
+    > 53 |   await open(); logout(); expect(authSessionService.signOut).not.toHaveBeenCalled(); expect(mobileDeviceRepository.deactivateDeviceToken).not.toHaveBeenCalled();
+         |                                                                  ^
+      54 |   await act(async () => pending.resolve()); await waitFor(() => expect(authSessionService.signOut).toHaveBeenCalledTimes(1));
+      55 |   expect(events).toEqual(['deactivate', 'signOut']);
+      56 | });
+
+      at Object.<anonymous> (src/App.deviceLogout.test.js:53:66)
+
+  ● logout waits for device deactivation and ignores duplicate clicks
+
+    expect(jest.fn()).not.toHaveBeenCalled()
+
+    Expected number of calls: 0
+    Received number of calls: 2
+
+    1: called with 0 arguments
+    2: called with 0 arguments
+
+      58 |   const pending = deferred(); mobileDeviceRepository.deactivateDeviceToken.mockImplementation(() => { events.push('deactivate'); return pending.promise; });
+      59 |   await open(); logout(); logout(); await waitFor(() => expect(mobileDeviceRepository.deactivateDeviceToken).toHaveBeenCalledTimes(1));
+    > 60 |   expect(authSessionService.signOut).not.toHaveBeenCalled(); await act(async () => pending.resolve());
+         |                                          ^
+      61 |   await waitFor(() => expect(authSessionService.signOut).toHaveBeenCalledTimes(1)); expect(events).toEqual(['deactivate', 'signOut']);
+      62 | });
+      63 | test('deactivation failure still permits local Auth logout', async () => {
+
+      at Object.<anonymous> (src/App.deviceLogout.test.js:60:42)
+
+  ● deactivation failure still permits local Auth logout
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 0
+
+      Array [
+    -   "deactivate",
+        "signOut",
+      ]
+
+      64 |   mobileDeviceRepository.deactivateDeviceToken.mockImplementation(async () => { events.push('deactivate'); throw Error('synthetic offline failure'); });
+      65 |   await open(); logout(); await waitFor(() => expect(authSessionService.signOut).toHaveBeenCalledTimes(1));
+    > 66 |   expect(events).toEqual(['deactivate', 'signOut']);
+         |                  ^
+      67 | });
+      68 |
+
+      at Object.<anonymous> (src/App.deviceLogout.test.js:66:18)
+
+Test Suites: 1 failed, 1 total
+Tests:       4 failed, 4 total
+Snapshots:   0 total
+Time:        2.813 s, estimated 27 s
+Ran all test suites within paths "src/App.deviceLogout.test.js".
+

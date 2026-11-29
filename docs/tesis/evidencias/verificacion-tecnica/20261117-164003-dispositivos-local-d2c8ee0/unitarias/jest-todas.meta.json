@@ -1,0 +1,23 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+    "test",
+    "--",
+    "--watchAll=false",
+    "--runInBand",
+    "--coverage",
+    "--coverageDirectory=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261117-164003-dispositivos-local-d2c8ee0\\unitarias\\coverage",
+    "--coverageReporters=json-summary",
+    "--coverageReporters=lcovonly",
+    "--coverageReporters=text-summary",
+    "--json",
+    "--outputFile=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261117-164003-dispositivos-local-d2c8ee0\\unitarias\\jest-todas.json"
+  ],
+  "start": "2026-11-17T16:58:21.356Z",
+  "end": "2026-11-17T16:59:22.630Z",
+  "durationSeconds": 61.274,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

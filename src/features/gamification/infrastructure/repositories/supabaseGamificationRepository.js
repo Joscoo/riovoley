@@ -66,6 +66,9 @@ const sanitizeLeaderboardSnapshotRow = (row) => {
 };
 
 export class SupabaseGamificationRepository {
+  // La carga del panel solo lee; el personal sincroniza mediante el caso de uso explícito.
+  canWriteDerivedState = false;
+
   async claimDailyLoginReward() {
     const { data, error } = await supabase.rpc('claim_daily_login_reward');
     if (error) {

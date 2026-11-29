@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-29T20:12:41.573Z",
+  "safe": true,
+  "ipv4RouteCount": 0,
+  "ipv6RouteCount": 0,
+  "rejectedRouteCount": 0,
+  "scope": "Main routing table; policy tables not fully certified"
+}

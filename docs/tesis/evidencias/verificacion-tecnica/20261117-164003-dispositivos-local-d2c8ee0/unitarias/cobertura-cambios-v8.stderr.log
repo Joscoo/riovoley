@@ -1,0 +1,14 @@
+PASS src/App.deviceLogout.test.js (5.364 s)
+  √ actual App/Navbar deactivates the device before clearing Auth (163 ms)
+  √ logout waits for pending registration before deactivating (49 ms)
+  √ logout waits for device deactivation and ignores duplicate clicks (164 ms)
+  √ deactivation failure still permits local Auth logout (80 ms)
+  √ failed Auth logout can be retried without losing the visible session (167 ms)
+  √ a late native token does not start a new registration during logout (77 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       6 passed, 6 total
+Snapshots:   0 total
+Time:        16.642 s
+Ran all test suites within paths "src/App.deviceLogout.test.js".
+

@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+    "test",
+    "--",
+    "--watchAll=false",
+    "--runInBand",
+    "--runTestsByPath",
+    "src/App.deviceLogout.test.js"
+  ],
+  "start": "2026-11-17T16:54:02.352Z",
+  "end": "2026-11-17T16:54:06.805Z",
+  "durationSeconds": 4.453,
+  "exitCode": 1,
+  "signal": null,
+  "cwd": "."
+}

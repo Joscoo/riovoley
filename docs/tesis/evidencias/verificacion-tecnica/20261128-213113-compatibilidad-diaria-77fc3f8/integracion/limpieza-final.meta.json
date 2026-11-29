@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "scripts/audit/maintenance/daily-compat-lab.cjs",
+    "cleanup"
+  ],
+  "start": "2026-11-28T21:45:27.125Z",
+  "end": "2026-11-28T21:45:27.722Z",
+  "durationSeconds": 0.597,
+  "exitCode": 1,
+  "signal": null,
+  "cwd": "."
+}

@@ -1,0 +1,12 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "scripts/audit/maintenance/probe-bulk-lookup.cjs"
+  ],
+  "start": "2026-11-29T19:44:04.675Z",
+  "end": "2026-11-29T19:44:10.531Z",
+  "durationSeconds": 5.856,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

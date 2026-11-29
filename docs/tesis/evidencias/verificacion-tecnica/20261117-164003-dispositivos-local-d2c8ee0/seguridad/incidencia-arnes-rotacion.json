@@ -1,0 +1,6 @@
+{
+  "at": "2026-11-17T16:49:32.101Z",
+  "cause": "Rotation synchronization referenced a block-scoped variable outside its scope; first two controlled runs returned500 and did not reproduce the intended schedule.",
+  "correction": "Read the token filter directly from URL searchParams; preserve earlier failed attempts, run valid review-red before final activation fix.",
+  "productSourceRestored": true
+}

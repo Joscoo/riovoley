@@ -1,0 +1,94 @@
+{
+  "numFailedTestSuites": 1,
+  "numFailedTests": 1,
+  "numPassedTestSuites": 0,
+  "numPassedTests": 5,
+  "numPendingTestSuites": 0,
+  "numPendingTests": 0,
+  "numRuntimeErrorTestSuites": 0,
+  "numTodoTests": 0,
+  "numTotalTestSuites": 1,
+  "numTotalTests": 6,
+  "openHandles": [],
+  "snapshot": {
+    "added": 0,
+    "didUpdate": false,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0
+  },
+  "startTime": 1795980728251,
+  "success": false,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [],
+          "failureMessages": [],
+          "fullName": "224 athlete profiles retain every joined name without an oversized users query",
+          "location": null,
+          "status": "passed",
+          "title": "224 athlete profiles retain every joined name without an oversized users query"
+        },
+        {
+          "ancestorTitles": [],
+          "failureMessages": [],
+          "fullName": "224 notification recipients retain every student without an oversized URL",
+          "location": null,
+          "status": "passed",
+          "title": "224 notification recipients retain every student without an oversized URL"
+        },
+        {
+          "ancestorTitles": [],
+          "failureMessages": [],
+          "fullName": "activity student lookup handles a large selection and duplicate ids without losing rows",
+          "location": null,
+          "status": "passed",
+          "title": "activity student lookup handles a large selection and duplicate ids without losing rows"
+        },
+        {
+          "ancestorTitles": [],
+          "failureMessages": [],
+          "fullName": "a large inbox lookup preserves the user filter in every batch",
+          "location": null,
+          "status": "passed",
+          "title": "a large inbox lookup preserves the user filter in every batch"
+        },
+        {
+          "ancestorTitles": [],
+          "failureMessages": [],
+          "fullName": "a later failed batch does not return a partial notification recipient list",
+          "location": null,
+          "status": "passed",
+          "title": "a later failed batch does not return a partial notification recipient list"
+        },
+        {
+          "ancestorTitles": [],
+          "failureMessages": [
+            "NotificationsError: URI Too Long\n    at SupabaseNotificationsRepository.listNotificationInboxState (D:\\Riovoley\\riovoley\\src\\features\\notifications\\infrastructure\\repositories\\supabaseNotificationsRepository.js:82:13)\n    at Object.<anonymous> (D:\\Riovoley\\riovoley\\src\\shared\\infrastructure\\http\\supabaseBulkLookup.audit.test.js:88:18)"
+          ],
+          "fullName": "long gamification notification keys remain within the gateway limit",
+          "location": null,
+          "status": "failed",
+          "title": "long gamification notification keys remain within the gateway limit"
+        }
+      ],
+      "endTime": 1795980730799,
+      "message": "  ● long gamification notification keys remain within the gateway limit\n\n    NotificationsError: URI Too Long\n\n    \u001b[0m \u001b[90m 80 |\u001b[39m\n     \u001b[90m 81 |\u001b[39m     \u001b[36mif\u001b[39m (error) {\n    \u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 82 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mNotificationsError\u001b[39m(normalizeError(error\u001b[33m,\u001b[39m \u001b[32m'Error cargando estado de bandeja de notificaciones'\u001b[39m)\u001b[33m,\u001b[39m error)\u001b[33m;\u001b[39m\n     \u001b[90m    |\u001b[39m             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n     \u001b[90m 83 |\u001b[39m     }\n     \u001b[90m 84 |\u001b[39m\n     \u001b[90m 85 |\u001b[39m     \u001b[36mreturn\u001b[39m data \u001b[33m||\u001b[39m []\u001b[33m;\u001b[39m\u001b[0m\n\n      at SupabaseNotificationsRepository.listNotificationInboxState (src/features/notifications/infrastructure/repositories/supabaseNotificationsRepository.js:82:13)\n      at Object.<anonymous> (src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js:88:18)\n",
+      "name": "D:\\Riovoley\\riovoley\\src\\shared\\infrastructure\\http\\supabaseBulkLookup.audit.test.js",
+      "startTime": 1795980729066,
+      "status": "failed",
+      "summary": ""
+    }
+  ],
+  "wasInterrupted": false
+}

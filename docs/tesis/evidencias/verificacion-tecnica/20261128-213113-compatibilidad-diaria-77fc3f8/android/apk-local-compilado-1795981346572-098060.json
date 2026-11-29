@@ -1,0 +1,17 @@
+{
+  "completedAt": "2026-11-29T19:42:26.498Z",
+  "sourceCommit": "77fc3f850f14220558deeeef51dacd639606e73d",
+  "privateWork": ".e2e-local/native-local/20261129193643",
+  "privateApk": ".e2e-local/native-local/20261129193643/project/android/app/build/outputs/apk/debug/app-debug.apk",
+  "sha256": "b1e3bab0f24350cc83deef837489550dab7f2f296901a2f5a4bfdb962f63fdac",
+  "bytes": 31081923,
+  "debuggable": true,
+  "signatureVerified": true,
+  "backend": "Supabase local descartable; http loopback por ADB reverse",
+  "otaDisabled": true,
+  "productionGoogleServicesOmitted": true,
+  "productionKeystoreOmitted": true,
+  "productionSourceFilesChanged": false,
+  "distributed": false,
+  "lowMemoryProfile": true
+}

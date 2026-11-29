@@ -1,0 +1,87 @@
+{
+  "at": "2026-11-28T21:38:01.803Z",
+  "phase": "green",
+  "executed": 18,
+  "passed": 18,
+  "failed": 0,
+  "results": [
+    {
+      "name": "current-invoker-rpc-awards-exactly-eight",
+      "state": "APROBADO"
+    },
+    {
+      "name": "repeat-rpc-no-second-award",
+      "state": "APROBADO"
+    },
+    {
+      "name": "legacy-state-interruption-already-has-one-ledger",
+      "state": "APROBADO"
+    },
+    {
+      "name": "legacy-two-singular-responses-and-duplicate-existing-id",
+      "state": "APROBADO"
+    },
+    {
+      "name": "legacy-state-then-new-rpc-then-old-ledger",
+      "state": "APROBADO"
+    },
+    {
+      "name": "new-rpc-then-legacy-two-requests",
+      "state": "APROBADO"
+    },
+    {
+      "name": "twelve-concurrent-mixed-requests-one-ledger",
+      "state": "APROBADO"
+    },
+    {
+      "name": "concurrent-rpcs-have-one-awarded-result",
+      "state": "APROBADO"
+    },
+    {
+      "name": "repair-today-state-without-ledger",
+      "state": "APROBADO"
+    },
+    {
+      "name": "forged-state-date-and-count-rejected-or-canonical",
+      "state": "APROBADO"
+    },
+    {
+      "name": "forged-ledger-date-and-amount-rejected-or-canonical",
+      "state": "APROBADO"
+    },
+    {
+      "name": "another-user-ledger-and-state-denied",
+      "state": "APROBADO"
+    },
+    {
+      "name": "anonymous-rpc-and-both-legacy-routes-denied",
+      "state": "APROBADO"
+    },
+    {
+      "name": "suspended-rpc-and-both-legacy-routes-denied",
+      "state": "APROBADO"
+    },
+    {
+      "name": "athlete-non-daily-source-denied",
+      "state": "APROBADO"
+    },
+    {
+      "name": "athlete-cannot-edit-or-delete-daily-xp",
+      "state": "APROBADO"
+    },
+    {
+      "name": "athlete-cannot-delete-reward-state",
+      "state": "APROBADO"
+    },
+    {
+      "name": "staff-rpc-skips-and-staff-non-daily-insert-retained",
+      "state": "APROBADO"
+    }
+  ],
+  "realPostgreSQL": true,
+  "realPostgREST": true,
+  "syntheticJwt": true,
+  "realAuthLogin": false,
+  "providerRequests": false,
+  "productionChanged": false
+}

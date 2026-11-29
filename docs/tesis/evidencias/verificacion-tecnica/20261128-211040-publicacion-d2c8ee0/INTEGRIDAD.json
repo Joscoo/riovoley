@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-28T21:25:35.063Z",
+  "priorManifests": 33,
+  "priorEntries": 9993,
+  "priorEvidenceMatches": true,
+  "historicalSourceMismatches": [],
+  "protectedTestsUnchanged": [
+    "tests/e2e/audit.protected-routes.spec.js",
+    "src/features/gamification/application/useCases/gamification.audit.integration.test.js"
+  ],
+  "linksChecked": 40,
+  "brokenLinks": 0,
+  "denominators": {
+    "jest": 446,
+    "suites": 92,
+    "guards": 33,
+    "contracts": 35,
+    "navbarWidths": 5
+  },
+  "privacyIssues": 0,
+  "newProductionDeploymentPerformed": false
+}

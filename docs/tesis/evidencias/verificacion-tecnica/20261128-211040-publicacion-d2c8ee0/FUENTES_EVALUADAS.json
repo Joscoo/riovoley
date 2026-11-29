@@ -1,0 +1,281 @@
+{
+  "at": "2026-11-28T21:14:55.902Z",
+  "baseCommit": "d2c8ee0836069963f6511fc8aa3471e65193f917",
+  "files": [
+    {
+      "file": ".env.example",
+      "bytes": 1986,
+      "sha256": "20e674bd163b8bc0deb34956cce05863f484a650bafa8c2b1c7a8f918647096f"
+    },
+    {
+      "file": ".github/workflows/technical-readiness.yml",
+      "bytes": 5484,
+      "sha256": "35fea7746a2764e8f590cda62586e1531783694c2301bffa75f46b9fca95cceb"
+    },
+    {
+      "file": "docs/produccion/RUNBOOK.md",
+      "bytes": 35251,
+      "sha256": "5d0f6fad7511d05bd38ae7354f47444fbd61d1fa687b41c3eedb2fff4c17b84e"
+    },
+    {
+      "file": "scripts/audit/production/run-operational-jest.cjs",
+      "bytes": 1382,
+      "sha256": "1d69d6eda5118463e6f3d933f51935812779d394e405ee6d867e36b1a70b1c9e"
+    },
+    {
+      "file": "src/App.js",
+      "bytes": 15394,
+      "sha256": "4b989227104d045c6ee4c3614e1ed6f3df0919b26b195c2f082f1e0e5ab1092a"
+    },
+    {
+      "file": "src/components/Navbar.js",
+      "bytes": 18462,
+      "sha256": "e00333236f986809562d8a23a0a791641ddc197835cd28bb2c23b1ac782cf72f"
+    },
+    {
+      "file": "src/config/supabase.js",
+      "bytes": 3100,
+      "sha256": "ff41539fd98967ad6b9f8bcbb342393592f9784993a3a708b656a85fd40f39a1"
+    },
+    {
+      "file": "src/features/admin-dashboard/presentation/components/AdminPanel.js",
+      "bytes": 7879,
+      "sha256": "53a4f68c0ecbaa5bd0fa415ebf4843dcabb279b2562a8534f92480f3c23f8aea"
+    },
+    {
+      "file": "src/features/admin-dashboard/presentation/components/Dashboard.js",
+      "bytes": 5891,
+      "sha256": "1b9e7f241699f93d2e7902face4372c89f1ac711e457f3ddf3b82f8e28cff5b4"
+    },
+    {
+      "file": "src/features/auth-session/presentation/components/Login.auth-events.test.js",
+      "bytes": 3902,
+      "sha256": "6c2b522e42d13b69b02b715adde13d81a551331399f223f12c3aef9b23b67e61"
+    },
+    {
+      "file": "src/features/auth-session/presentation/components/Login.js",
+      "bytes": 22562,
+      "sha256": "1bfff8183957f7beac5a79714334652c7f483c2c4cf4cb19ebbd24e585467aca"
+    },
+    {
+      "file": "src/features/auth-session/presentation/createAuthSessionService.js",
+      "bytes": 2796,
+      "sha256": "805dceae812a75c0d7e823bb474f148e91c236e52517f2b79870e06a50a05fcf"
+    },
+    {
+      "file": "src/features/auth-session/presentation/createAuthSessionService.test.js",
+      "bytes": 4530,
+      "sha256": "f73fb3988dd2bfaf25b8d90867c924ae0c2757262d50036b5515cd54da14968e"
+    },
+    {
+      "file": "src/features/gamification/presentation/components/StudentGamificationPanel.js",
+      "bytes": 114275,
+      "sha256": "dc007991f25fb3e5d908fe4c9b984c8c6e449bc4f07d4ff433d0daf39b3e09c6"
+    },
+    {
+      "file": "src/features/gamification/presentation/components/StudentGamificationPanel.test.js",
+      "bytes": 5162,
+      "sha256": "6930dc4d52fc7aac481a21b8e7a7bc88225f8b88db0b2cb4b3d5260ef1aade48"
+    },
+    {
+      "file": "src/features/student-dashboard/presentation/components/StudentPanel.access.test.js",
+      "bytes": 6080,
+      "sha256": "a05f7babd339e8b56d75909b6956ee6a845ede9580064ffafce11e6f1a7cf356"
+    },
+    {
+      "file": "src/features/student-dashboard/presentation/components/StudentPanel.js",
+      "bytes": 25375,
+      "sha256": "e18d963d645c1b6bd9ceb70d932c016414c5c4912f322fb5afa1b04b9c7ae11c"
+    },
+    {
+      "file": "src/features/student-dashboard/presentation/components/StudentProfileIdentityCard.js",
+      "bytes": 21713,
+      "sha256": "ee5703a8b188e93e3d9ca98b784dcc00d009ece6839e4bfd45c04b906e929336"
+    },
+    {
+      "file": "src/features/student-dashboard/presentation/components/StudentProfileIdentityCard.test.js",
+      "bytes": 3682,
+      "sha256": "6f76acf41a63115b6c9f1f0280b7c0deb525cc5c4b98be65bb86a421d521bd7c"
+    },
+    {
+      "file": "src/features/trainer-dashboard/presentation/components/TrainerDashboard.js",
+      "bytes": 4365,
+      "sha256": "9bf2ca5f15b7e6bd929252d2df2c58d405b0ff403005f8b299e0aaad1c845a99"
+    },
+    {
+      "file": "src/features/trainer-dashboard/presentation/components/TrainerPanel.js",
+      "bytes": 7173,
+      "sha256": "5b103d3e434e9f2f12cc6086c5646c7815aeeee234466d56fb9332ddb5ebb6b6"
+    },
+    {
+      "file": "src/shared/ui/layout/RolePanelLayout.js",
+      "bytes": 2639,
+      "sha256": "e354501fd876b9a6c6a39419aa5d0393f63017851578f818232680b9bb3f503d"
+    },
+    {
+      "file": "src/shared/ui/layout/RoleSidebar.js",
+      "bytes": 13467,
+      "sha256": "3b64d81f82d426e972051d84a93692e51b8e65a6a8d6f1e508cbf5e8d99c655e"
+    },
+    {
+      "file": "src/shared/ui/panel-guide/panelGuideContent.js",
+      "bytes": 22992,
+      "sha256": "281c4e9b3db12cb688f3f86d6e95cc41d07d24b6bc19aaab23bce4cffb78a991"
+    },
+    {
+      "file": "supabase/functions/sync-mobile-device/index.ts",
+      "bytes": 5969,
+      "sha256": "d1243dd181f93c268fa94add735083a165ea393c9eb6c0a03fec70d3280783e3"
+    },
+    {
+      "file": "tests/e2e/admin.modules-navigation.spec.js",
+      "bytes": 1268,
+      "sha256": "8073070863e7722e27876bd1ef5391cb55a1467c0923c6ca5f226ef7bef70bcd"
+    },
+    {
+      "file": "tests/e2e/helpers/adminNavigation.js",
+      "bytes": 1665,
+      "sha256": "62d7241d8f45939f27d344925476b746afb5f5a6f5007f9c8ad9d3cba61a7871"
+    },
+    {
+      "file": "tests/e2e/roles.modules-navigation.spec.js",
+      "bytes": 7515,
+      "sha256": "771508d9b4c312a09609222828c0ac9e6fd38f57b0941404520233f57a6c01a7"
+    },
+    {
+      "file": "tests/e2e/roles.panels-navigation.smoke.spec.js",
+      "bytes": 3347,
+      "sha256": "a71eb6e37b6de1b51c9f8cb0da94f59aa010670cea0ea83378fb1f5406c84afe"
+    },
+    {
+      "file": "docs/superpowers/plans/2026-11-09-device-persistence-production-gate.md",
+      "bytes": 1585,
+      "sha256": "76e1fc00e29c6cc94b197bbad0116f8fd3c2ce6258c1bc53b3b08e3d13fe564a"
+    },
+    {
+      "file": "scripts/audit/maintenance/coverage-preload.cjs",
+      "bytes": 731,
+      "sha256": "500f75a61701e5ea9a56fcd25e8cd73ebfa0fd38302989be2864db5035a2f655"
+    },
+    {
+      "file": "scripts/audit/maintenance/daily-bridge-local.cjs",
+      "bytes": 13860,
+      "sha256": "48e0a8a1bf246f4864290578171d995a37422ac9612eef58b15c55f12b5031d7"
+    },
+    {
+      "file": "scripts/audit/maintenance/device-cases.cjs",
+      "bytes": 10536,
+      "sha256": "8bb67b80ad0bcf8c6d064c918d42e51e0c31783d3e797b4be0af34ee3390ef46"
+    },
+    {
+      "file": "scripts/audit/maintenance/device-context.cjs",
+      "bytes": 3105,
+      "sha256": "754520fe8b36d285a9299d3168aa06d2e35b556d61b185992bcaa8f614fb4810"
+    },
+    {
+      "file": "scripts/audit/maintenance/device-entry.ts",
+      "bytes": 4478,
+      "sha256": "f6d3a520d7d364088ecd552e3ca6f6d0d17fe81c07d5b70f98a94ad9168b4abd"
+    },
+    {
+      "file": "scripts/audit/maintenance/device-run.cjs",
+      "bytes": 3454,
+      "sha256": "20b73cb0f2b81e8eea99067b7e080c5ceefc1c6821895e75879d6c5f0ff8e9bb"
+    },
+    {
+      "file": "scripts/production/backup-refresh-rehearse.cjs",
+      "bytes": 12445,
+      "sha256": "052cbd617c7e7b52d1f161159e3e6a0ed72b18138415e8581e930a315baf54e3"
+    },
+    {
+      "file": "scripts/production/backup-refresh-restore.cjs",
+      "bytes": 14695,
+      "sha256": "77810fad1b0574ae90107d8455977011e724c82a220400962d2850dcf3187ae3"
+    },
+    {
+      "file": "scripts/production/backup-refresh.cjs",
+      "bytes": 8698,
+      "sha256": "02975f72bb80141d29c689fe6d6d7ae455f6ce2658a0097eff8e5adab79b9ce3"
+    },
+    {
+      "file": "scripts/production/backup-refresh.ps1",
+      "bytes": 3574,
+      "sha256": "8b89ccb8e931e6b40345fc2a1c00b4b2249903c36aae115baad495abb3f533ee"
+    },
+    {
+      "file": "scripts/production/storage-refresh-restore.cjs",
+      "bytes": 20123,
+      "sha256": "2fa09f0ae282dfe11238604a4fce8871f3c9e1e01fb26d5c7cf1552fc9e3a008"
+    },
+    {
+      "file": "scripts/production/storage-refresh.cjs",
+      "bytes": 10549,
+      "sha256": "49f2cd0a82edd02f0e8ef50a52be941c7226d667d532d0b87bcac59e0dd72b7a"
+    },
+    {
+      "file": "src/App.deviceLogout.test.js",
+      "bytes": 7207,
+      "sha256": "6d04483b35d6e96cec9c3f96d744a026e17a914cf919a6e4363669fab5742a0b"
+    },
+    {
+      "file": "src/features/student-dashboard/presentation/studentNavigation.js",
+      "bytes": 973,
+      "sha256": "b0b2f63eda9341d623b3fe344a382f8f64b382ac2d2e5a9836ae3d3f79092572"
+    },
+    {
+      "file": "src/shared/ui/layout/CategoryBreakdown.js",
+      "bytes": 1722,
+      "sha256": "9023ec0c0de4bcbfbe9397c35ae8ed3806cb342ddb7ea120bbccbe1ee8d41cd3"
+    },
+    {
+      "file": "src/shared/ui/layout/DashboardData.js",
+      "bytes": 2074,
+      "sha256": "689e10840510a556cc91479b1634f849b446d2112aad0bef233639fc0f598409"
+    },
+    {
+      "file": "src/shared/ui/layout/DashboardViews.js",
+      "bytes": 1195,
+      "sha256": "f7b8eae26bd8e11105b37c0830a62b8d701504419df942137384cb3a3a43fcd8"
+    },
+    {
+      "file": "src/shared/ui/layout/useStaffPanelSection.js",
+      "bytes": 1079,
+      "sha256": "0544d97d806ca48b6aa463f54b30fa777ae0ad1affd337a3bbc2d485fedee084"
+    },
+    {
+      "file": "supabase/migrations/20261128164716_claim_daily_login_reward.sql",
+      "bytes": 2338,
+      "sha256": "e2e06321deb0805c2a04065e00f96b4e201ffff3168546b389f0fca045c13739"
+    },
+    {
+      "file": "tests/unit/backup-refresh-rehearse.test.cjs",
+      "bytes": 1366,
+      "sha256": "7c767726625dd7f4613aa3391081aa331ed6f46b4bbcb82087a80cfc93a79afb"
+    },
+    {
+      "file": "tests/unit/backup-refresh-restore.test.cjs",
+      "bytes": 1304,
+      "sha256": "702711c756bf94f7d8a95760e01edc4f8d9fa7ba286f9ef1aa42bc4d4f062aee"
+    },
+    {
+      "file": "tests/unit/backup-refresh.test.cjs",
+      "bytes": 10547,
+      "sha256": "aa01480b30df298981a5a4eaf73fe419234fdbd3d8cc27589a5ca6ad5378f1ac"
+    },
+    {
+      "file": "tests/unit/coverage-windows-boundary.test.cjs",
+      "bytes": 1040,
+      "sha256": "14e605cb3738b6f8365fdc5c256ad9ac8d922b690a493db3e909ddd91f29d644"
+    },
+    {
+      "file": "tests/unit/storage-refresh-restore.test.cjs",
+      "bytes": 2542,
+      "sha256": "1d2fbfda2828f629af02d861524af5e01c9303fc4857738153cf69da9c4c32f0"
+    },
+    {
+      "file": "tests/unit/storage-refresh.test.cjs",
+      "bytes": 1583,
+      "sha256": "2c7a2606a9adf414b5227372431ba736cc8ba555e84129d547499912a4d4231f"
+    }
+  ]
+}

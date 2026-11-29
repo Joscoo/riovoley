@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-29T19:27:03.706Z",
+  "startedAt": "2026-11-29T19:27:00.237Z",
+  "durationSeconds": 3.469,
+  "configuration": "Installed react-scripts createJestConfig, unchanged; Jest runCLI API instead of CLI parser",
+  "tests": 9,
+  "passed": 9,
+  "failed": 0,
+  "suites": 2
+}

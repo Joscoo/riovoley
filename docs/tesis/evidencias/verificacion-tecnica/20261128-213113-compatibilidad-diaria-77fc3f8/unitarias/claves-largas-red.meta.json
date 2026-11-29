@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "scripts/audit/maintenance/jest-api.cjs",
+    "--label=claves-largas-red",
+    "src/shared/infrastructure/http/supabaseBulkLookup.audit.test.js"
+  ],
+  "start": "2026-11-29T19:32:07.196Z",
+  "end": "2026-11-29T19:32:10.886Z",
+  "durationSeconds": 3.69,
+  "exitCode": 1,
+  "signal": null,
+  "cwd": "."
+}

@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-28T21:46:48.627Z",
+  "database": "riovoley_dailycompat_20261128214648_5d6cf9",
+  "sourceFingerprint": "38434a2af96ad410967032b00a0828ac",
+  "baselineFingerprint": "f7bf167b696c3ed5e3cc601a97e132f5",
+  "baseline": "Hardened V1 synthetic schema with current Nov28 INVOKER RPC, not a production database clone",
+  "actors": 4,
+  "actorDataSynthetic": true,
+  "api": "PostgREST16.5; localhost inside local PostgreSQL network namespace",
+  "hostPortsPublished": 0,
+  "logDriver": "none",
+  "providerKeysUsed": false,
+  "cloudAuthLogin": false,
+  "institutionalRowsCopied": 0,
+  "productionChanged": false,
+  "localPasswordPublished": false
+}

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+    "-s",
+    "emulator-5580",
+    "shell",
+    "svc",
+    "wifi",
+    "disable"
+  ],
+  "start": "2026-11-29T20:12:40.045Z",
+  "end": "2026-11-29T20:12:40.277Z",
+  "durationSeconds": 0.232,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

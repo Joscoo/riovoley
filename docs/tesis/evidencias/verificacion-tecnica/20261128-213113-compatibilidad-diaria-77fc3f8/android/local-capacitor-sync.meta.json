@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "D:\\Riovoley\\riovoley\\node_modules\\@capacitor\\cli\\bin\\capacitor",
+    "sync",
+    "android"
+  ],
+  "cwd": ".e2e-local/native-local/20261128214318/project",
+  "startedAt": "2026-11-28T21:46:46.450Z",
+  "finishedAt": "2026-11-28T21:46:59.119Z",
+  "durationSeconds": 12.669,
+  "exitCode": 0,
+  "rawLogsPrivate": true,
+  "environmentValuesRecorded": false
+}

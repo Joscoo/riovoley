@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+    "run",
+    "test:edge-contracts"
+  ],
+  "start": "2026-11-28T21:46:25.647Z",
+  "end": "2026-11-28T21:46:32.832Z",
+  "durationSeconds": 7.185,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

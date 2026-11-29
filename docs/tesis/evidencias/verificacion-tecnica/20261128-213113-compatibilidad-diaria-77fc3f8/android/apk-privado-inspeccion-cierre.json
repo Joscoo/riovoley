@@ -1,0 +1,6 @@
+{
+  "state": "APROBADO",
+  "sha256": "f5273cca88318fd34d46b5e02f71c48df8e15d72025f593b35178b45fcec25e2",
+  "source": "integridad-apk-actual.json",
+  "basis": "Actual current APK bytes, aapt badging, apksigner and packaged web hashes; adapter for existing WebView harness"
+}

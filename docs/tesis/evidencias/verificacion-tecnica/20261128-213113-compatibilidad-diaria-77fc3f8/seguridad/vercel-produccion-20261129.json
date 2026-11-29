@@ -1,0 +1,30 @@
+{
+  "recordedAt": "2026-11-29T20:01:45.630Z",
+  "method": "Vercel MCP list_deployments target production and get_alias riovoley.com; Riovoley account",
+  "alias": "riovoley.com",
+  "deploymentId": "dpl_8e4xLb3R4yRsxYiN6K7epbAbddAc",
+  "projectId": "prj_gnsNVKcXC8jvN0UcassXy4lZ0ZfN",
+  "latestProductionDeployments": [
+    {
+      "id": "dpl_8e4xLb3R4yRsxYiN6K7epbAbddAc",
+      "state": "READY",
+      "target": "production",
+      "url": "riovoley-etmyod6a7-joscoos-projects.vercel.app",
+      "created": 1795899574591,
+      "commit": "3091c0977857766ad88646ed3336f5e92d8411c4",
+      "branch": "main"
+    },
+    {
+      "id": "dpl_9TPvvwrtp76exfpA625JhCj1P8CZ",
+      "state": "READY",
+      "target": "production",
+      "url": "riovoley-20ra699st-joscoos-projects.vercel.app",
+      "created": 1795885046453,
+      "commit": "7f5990f381e392ddbd2d512234f36309044dbc53",
+      "branch": "main"
+    }
+  ],
+  "creatorIdentityPublished": false,
+  "environmentValuesRequested": false,
+  "productionChanged": false
+}

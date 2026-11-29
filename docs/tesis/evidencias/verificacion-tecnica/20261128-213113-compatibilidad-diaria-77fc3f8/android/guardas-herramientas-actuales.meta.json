@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "--test",
+    "--test-reporter=tap",
+    "scripts/audit/android/environment.test.cjs",
+    "tests/unit/native-local-profile.test.cjs",
+    "tests/unit/provider-verification.test.cjs",
+    "tests/unit/coverage-windows-boundary.test.cjs"
+  ],
+  "start": "2026-11-29T20:12:59.867Z",
+  "end": "2026-11-29T20:13:00.553Z",
+  "durationSeconds": 0.686,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

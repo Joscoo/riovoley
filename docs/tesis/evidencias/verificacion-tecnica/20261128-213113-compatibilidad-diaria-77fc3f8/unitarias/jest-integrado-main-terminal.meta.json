@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "scripts/audit/maintenance/jest-api.cjs",
+    "--label=jest-integrado-main",
+    "--evidence=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261128-213113-compatibilidad-diaria-77fc3f8"
+  ],
+  "start": "2026-11-29T20:07:09.884Z",
+  "end": "2026-11-29T20:09:07.188Z",
+  "durationSeconds": 117.304,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

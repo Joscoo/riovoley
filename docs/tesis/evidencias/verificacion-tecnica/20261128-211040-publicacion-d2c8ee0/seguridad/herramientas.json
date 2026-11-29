@@ -1,0 +1,9 @@
+{
+  "recordedAt": "2026-11-28T21:22:24.750Z",
+  "platform": "win32",
+  "os": "10.0.26300",
+  "node": "v24.18.0",
+  "npm": "11.16.0",
+  "playwright": "1.59.1",
+  "javaSdkGradle": "No se ejecutó compilación nativa nueva; herramientas y comandos del build17 en antecedente android/*.meta.json"
+}

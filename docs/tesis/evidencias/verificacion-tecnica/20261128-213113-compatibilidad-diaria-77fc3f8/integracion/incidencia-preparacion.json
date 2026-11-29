@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-28T21:36:21.353Z",
+  "exitCode": 1,
+  "stage": "NETWORK_NAMESPACE_INSPECTION",
+  "cause": "Docker resolves container:name to container:id; normalized against inspected existing PostgreSQL id",
+  "businessTestsExecuted": 0,
+  "productionChanged": false
+}

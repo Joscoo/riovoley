@@ -1,0 +1,209 @@
+TAP version 13
+# Subtest: original SQL bytes including CRLF and function bodies remain unchanged
+ok 1 - original SQL bytes including CRLF and function bodies remain unchanged
+  ---
+  duration_ms: 0.8229
+  type: 'test'
+  ...
+# Subtest: only fresh rehearsal database identifiers are accepted
+ok 2 - only fresh rehearsal database identifiers are accepted
+  ---
+  duration_ms: 0.9664
+  type: 'test'
+  ...
+# Subtest: isolation needs no other clients, no TCP listener, disabled jobs and zero workers
+ok 3 - isolation needs no other clients, no TCP listener, disabled jobs and zero workers
+  ---
+  duration_ms: 0.8391
+  type: 'test'
+  ...
+# Subtest: accepts only safe SQL identifiers for isolated bootstrap
+ok 4 - accepts only safe SQL identifiers for isolated bootstrap
+  ---
+  duration_ms: 2.1196
+  type: 'test'
+  ...
+# Subtest: archive comparison retains row multiplicity and detects missing rows
+ok 5 - archive comparison retains row multiplicity and detects missing rows
+  ---
+  duration_ms: 0.7502
+  type: 'test'
+  ...
+# Subtest: fresh cache search rejects old homes and directories without secret keys
+ok 6 - fresh cache search rejects old homes and directories without secret keys
+  ---
+  duration_ms: 0.1934
+  type: 'test'
+  ...
+# Subtest: restore uses the local PostgreSQL socket without changing the Docker endpoint
+ok 7 - restore uses the local PostgreSQL socket without changing the Docker endpoint
+  ---
+  duration_ms: 0.9326
+  type: 'test'
+  ...
+# Subtest: requires the current inputs without imposing a new recovery phrase
+ok 8 - requires the current inputs without imposing a new recovery phrase
+  ---
+  duration_ms: 2.5039
+  type: 'test'
+  ...
+# Subtest: validates pinned existing identity and ciphertext hashes without modifying old files
+ok 9 - validates pinned existing identity and ciphertext hashes without modifying old files
+  ---
+  duration_ms: 353.1446
+  type: 'test'
+  ...
+# Subtest: rejects replacement identities and recovery paths outside the original artifact
+ok 10 - rejects replacement identities and recovery paths outside the original artifact
+  ---
+  duration_ms: 265.4988
+  type: 'test'
+  ...
+# Subtest: rejects changed recovery material before any source connection
+ok 11 - rejects changed recovery material before any source connection
+  ---
+  duration_ms: 158.2355
+  type: 'test'
+  ...
+# Subtest: accepts exactly the existing primary public fingerprint
+ok 12 - accepts exactly the existing primary public fingerprint
+  ---
+  duration_ms: 0.4391
+  type: 'test'
+  ...
+# Subtest: synthetic refresh verifies old recovery first, reuses identity twice, and declares remaining gates
+ok 13 - synthetic refresh verifies old recovery first, reuses identity twice, and declares remaining gates
+  ---
+  duration_ms: 154.0165
+  type: 'test'
+  ...
+# Subtest: wrong recovery fails locally without connecting to source and records no native diagnostic
+ok 14 - wrong recovery fails locally without connecting to source and records no native diagnostic
+  ---
+  duration_ms: 74.7257
+  type: 'test'
+  ...
+# Subtest: an existing run directory is never overwritten or connected to source
+ok 15 - an existing run directory is never overwritten or connected to source
+  ---
+  duration_ms: 871.1644
+  type: 'test'
+  ...
+# Subtest: failed dump retains only incomplete ciphertext and truthful failure receipt
+ok 16 - failed dump retains only incomplete ciphertext and truthful failure receipt
+  ---
+  duration_ms: 112.4219
+  type: 'test'
+  ...
+# Subtest: private stdin accepts current credentials and rejects oversized or malformed input
+ok 17 - private stdin accepts current credentials and rejects oversized or malformed input
+  ---
+  duration_ms: 2.4737
+  type: 'test'
+  ...
+# Subtest: catalog drift stops the dump and leaves a failed receipt
+ok 18 - catalog drift stops the dump and leaves a failed receipt
+  ---
+  duration_ms: 23.8452
+  type: 'test'
+  ...
+# Subtest: failed independent recovery leaves the new archive incomplete and cannot claim success
+ok 19 - failed independent recovery leaves the new archive incomplete and cannot claim success
+  ---
+  duration_ms: 50.5399
+  type: 'test'
+  ...
+# Subtest: unapproved production endpoint is rejected before creating a run
+ok 20 - unapproved production endpoint is rejected before creating a run
+  ---
+  duration_ms: 19.8075
+  type: 'test'
+  ...
+# Subtest: Windows application source is inside the audit workspace
+ok 21 - Windows application source is inside the audit workspace
+  ---
+  duration_ms: 0.8676
+  type: 'test'
+  ...
+# Subtest: different path capitalization is the same Windows directory
+ok 22 - different path capitalization is the same Windows directory
+  ---
+  duration_ms: 0.1715
+  type: 'test'
+  ...
+# Subtest: prefix-sharing sibling is outside
+ok 23 - prefix-sharing sibling is outside
+  ---
+  duration_ms: 0.1307
+  type: 'test'
+  ...
+# Subtest: parent traversal is outside
+ok 24 - parent traversal is outside
+  ---
+  duration_ms: 0.1643
+  type: 'test'
+  ...
+# Subtest: another drive is outside
+ok 25 - another drive is outside
+  ---
+  duration_ms: 0.1553
+  type: 'test'
+  ...
+# Subtest: relative source path is inside
+ok 26 - relative source path is inside
+  ---
+  duration_ms: 0.1152
+  type: 'test'
+  ...
+# Subtest: copies only existing local dummy keys and constructs a loopback-only file backend
+ok 27 - copies only existing local dummy keys and constructs a loopback-only file backend
+  ---
+  duration_ms: 2.7372
+  type: 'test'
+  ...
+# Subtest: API sharing is allowed only with the new isolated PostgreSQL namespace and tmpfs mounts
+ok 28 - API sharing is allowed only with the new isolated PostgreSQL namespace and tmpfs mounts
+  ---
+  duration_ms: 6.9766
+  type: 'test'
+  ...
+# Subtest: recovery matching requires MD5 and size from the encrypted database snapshot
+ok 29 - recovery matching requires MD5 and size from the encrypted database snapshot
+  ---
+  duration_ms: 0.8728
+  type: 'test'
+  ...
+# Subtest: custom dump streams through stdout without creating a named output file
+ok 30 - custom dump streams through stdout without creating a named output file
+  ---
+  duration_ms: 0.5646
+  type: 'test'
+  ...
+# Subtest: selects exactly one existing service_role key without creating a credential
+ok 31 - selects exactly one existing service_role key without creating a credential
+  ---
+  duration_ms: 2.7911
+  type: 'test'
+  ...
+# Subtest: requires exact snapshot size and a matching comparable MD5 ETag
+ok 32 - requires exact snapshot size and a matching comparable MD5 ETag
+  ---
+  duration_ms: 1.6463
+  type: 'test'
+  ...
+# Subtest: snapshot and restore must reference the same new encrypted database archive
+ok 33 - snapshot and restore must reference the same new encrypted database archive
+  ---
+  duration_ms: 2.315
+  type: 'test'
+  ...
+1..33
+# tests 33
+# suites 0
+# pass 33
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2672.1547
+

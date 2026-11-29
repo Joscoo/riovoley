@@ -1,0 +1,6 @@
+{
+  "at": "2026-11-29T19:21:57.384Z",
+  "stage": "ERR_ASSERTION",
+  "message": "Expected values to be strictly equal:\n\nnull !== 0\n",
+  "productionChanged": false
+}

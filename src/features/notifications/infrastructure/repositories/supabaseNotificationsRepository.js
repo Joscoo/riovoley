@@ -1,5 +1,6 @@
 import { supabase } from '../../../../config/supabase';
 import { NotificationsError } from '../../domain/notificationsError';
+import { queryInBatches } from '../../../../shared/infrastructure/http/queryInBatches';
 
 const normalizeError = (error, fallback) => {
   if (!error) return fallback;
@@ -25,10 +26,10 @@ export class SupabaseNotificationsRepository {
   async listStudentsByIds(studentIds) {
     if (!studentIds?.length) return [];
 
-    const { data, error } = await supabase
+    const { data, error } = await queryInBatches(studentIds, (ids) => supabase
       .from('students')
       .select('id, categoria, users!inner(nombre, apellido, email)')
-      .in('id', studentIds);
+      .in('id', ids));
 
     if (error) {
       throw new NotificationsError(normalizeError(error, 'Error cargando estudiantes para notificaciones'), error);
@@ -71,11 +72,11 @@ export class SupabaseNotificationsRepository {
   async listNotificationInboxState(userId, notificationKeys) {
     if (!userId || !notificationKeys?.length) return [];
 
-    const { data, error } = await supabase
+    const { data, error } = await queryInBatches(notificationKeys, (keys) => supabase
       .from('user_notification_inbox_state')
       .select('notification_key, notification_category, read_at, dismissed_at')
       .eq('user_id', userId)
-      .in('notification_key', notificationKeys);
+      .in('notification_key', keys));
 
     if (error) {
       throw new NotificationsError(normalizeError(error, 'Error cargando estado de bandeja de notificaciones'), error);

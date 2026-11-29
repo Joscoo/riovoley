@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:\\WINDOWS\\system32\\cmd.exe",
+    "/d",
+    "/c",
+    "npm audit --json --audit-level=low"
+  ],
+  "start": "2026-11-29T20:09:09.771Z",
+  "end": "2026-11-29T20:09:11.086Z",
+  "durationSeconds": 1.315,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "functions"
+}

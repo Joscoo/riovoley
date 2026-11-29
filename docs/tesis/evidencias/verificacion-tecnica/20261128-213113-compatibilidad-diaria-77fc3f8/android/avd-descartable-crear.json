@@ -1,0 +1,10 @@
+{
+  "startedAt": "2026-11-28T22:01:07.831Z",
+  "completedAt": "2026-11-28T22:01:14.371Z",
+  "exitCode": 0,
+  "createdWithinIgnoredRuntime": true,
+  "previousAvdDataPreserved": true,
+  "oldPackageNotRemoved": true,
+  "systemImage": "android-36/google_apis/x86_64",
+  "rawLogsPrivate": true
+}

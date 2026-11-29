@@ -1,0 +1,25 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "--require",
+    "./scripts/production/cra-release-preload.cjs",
+    "node_modules/react-scripts/bin/react-scripts.js",
+    "test",
+    "--watchAll=false",
+    "--runInBand",
+    "--runTestsByPath",
+    "src/App.deviceLogout.test.js",
+    "--coverage",
+    "--coverageProvider=v8",
+    "--collectCoverageFrom=src/{App.js,components/Navbar.js}",
+    "--coverageReporters=json-summary",
+    "--coverageReporters=text-summary",
+    "--coverageDirectory=D:\\Riovoley\\riovoley\\docs\\tesis\\evidencias\\verificacion-tecnica\\20261117-164003-dispositivos-local-d2c8ee0\\unitarias\\cobertura-cambios-v8"
+  ],
+  "start": "2026-11-17T17:13:17.114Z",
+  "end": "2026-11-17T17:13:40.207Z",
+  "durationSeconds": 23.093,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

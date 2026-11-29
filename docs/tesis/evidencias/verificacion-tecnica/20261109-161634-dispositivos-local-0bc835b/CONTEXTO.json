@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-09T16:16:34.609Z",
+  "baseCommit": "0bc835b496d95e4133a0e77b911499aff1c44463",
+  "node": "v24.18.0",
+  "os": "10.0.26300",
+  "postgres": "17.11",
+  "prefix": "rv-device-1794240994610-c585c0d6:",
+  "evidence": "docs/tesis/evidencias/verificacion-tecnica/20261109-161634-dispositivos-local-0bc835b",
+  "privateDir": ".e2e-local/device-audit/20261109-161634",
+  "port": 6164,
+  "api": "http://127.0.0.1:55321",
+  "institutionalRowsUsed": false,
+  "providerCredentialsUsed": false
+}

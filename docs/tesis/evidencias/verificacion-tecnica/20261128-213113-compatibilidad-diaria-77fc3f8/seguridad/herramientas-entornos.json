@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-28T21:56:58.163Z",
+  "node": "v24.18.0",
+  "npm": "11.16.0",
+  "npmExitCode": 0,
+  "java": "openjdk 21.0.12.1 2026-08-18 LTS\r\nOpenJDK Runtime Environment Temurin-21.0.12.1+1 (build 21.0.12.1+1-LTS)\r\nOpenJDK 64-Bit Server VM Temurin-21.0.12.1+1 (build 21.0.12.1+1-LTS, mixed mode, sharing)",
+  "javaExitCode": 0,
+  "os": "10.0.26300",
+  "playwright": "1.59.1",
+  "nativeMinSdk": "24",
+  "nativeTargetSdk": "36",
+  "environments": {
+    "compatibility": "New synthetic hardened-V1+currentRPC clone, PostgREST16.5, syntheticJWT, localhost inside PostgreSQL namespace",
+    "e2e": "Existing disposable Supabase local on127.0.0.1:55321/55322; real Auth/REST/PG, three WebKit and four Chromium viewport profiles, external proxy blocked",
+    "native": "Debug APK with loopback backend, OTA disabled and production signing/Firebase config omitted",
+    "production": "Supabase metadata and security advisors only; no business login/write or deployment"
+  },
+  "browserDescriptionCorrectedAt": "2026-11-29T19:44:05.438Z"
+}

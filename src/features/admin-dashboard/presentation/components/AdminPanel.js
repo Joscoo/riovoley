@@ -70,6 +70,7 @@ const AdminPanel = ({ user }) => {
     { id: 'configuracion', icon: <FaCog />, label: 'Mi cuenta', group: 'Club y cuenta' },
   ], []);
   const { activeItem, selectSection, hasDirectLink } = useStaffPanelSection(menuItems, SECTION_ALIASES);
+  const ActiveSectionTitle = activeItem.id === 'usuarios' ? 'p' : 'h1';
 
   useEffect(() => {
     if (loading || !isAdmin() || guideChecked) {
@@ -157,7 +158,7 @@ const AdminPanel = ({ user }) => {
         <div className="flex items-center justify-between gap-3">
           <div className="min-w-0">
             <p className="text-xs font-semibold text-rv-gold">{semanticCatalog.PANEL_LABELS.admin}</p>
-            <h1 className="mt-0.5 break-words text-lg font-black leading-tight text-white">{activeItem.label}</h1>
+            <ActiveSectionTitle className="mt-0.5 break-words text-lg font-black leading-tight text-white">{activeItem.label}</ActiveSectionTitle>
           </div>
           {activeItem.id !== 'configuracion' && (
             <Link to="?section=configuracion" className="inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-lg border border-white/20 px-2.5 text-xs font-semibold text-white hover:border-rv-gold/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rv-gold mobile:text-sm">

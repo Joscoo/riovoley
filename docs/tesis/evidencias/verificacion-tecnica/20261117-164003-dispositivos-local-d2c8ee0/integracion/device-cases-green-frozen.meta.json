@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "scripts/audit/maintenance/device-cases.cjs",
+    "green-frozen"
+  ],
+  "start": "2026-11-17T16:59:12.150Z",
+  "end": "2026-11-17T16:59:13.475Z",
+  "durationSeconds": 1.325,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

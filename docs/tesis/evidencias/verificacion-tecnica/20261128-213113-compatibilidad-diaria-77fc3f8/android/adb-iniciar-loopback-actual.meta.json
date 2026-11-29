@@ -1,0 +1,14 @@
+{
+  "command": [
+    "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+    "-L",
+    "tcp:127.0.0.1:5037",
+    "start-server"
+  ],
+  "start": "2026-11-29T20:10:39.262Z",
+  "end": "2026-11-29T20:10:41.345Z",
+  "durationSeconds": 2.083,
+  "exitCode": 4294967295,
+  "signal": null,
+  "cwd": "."
+}

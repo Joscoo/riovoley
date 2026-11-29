@@ -1,0 +1,19 @@
+﻿{
+    "command":  "node scripts/audit/maintenance/navbar-width-check.cjs",
+    "scope":  "Isolated SSR + Tailwind + Chromium, synthetic student, network aborted; not an authenticated E2E flow",
+    "red":  {
+                "exitCode":  1,
+                "report":  "navbar-width-red.json",
+                "executed":  5,
+                "passed":  3,
+                "failed":  2
+            },
+    "green":  {
+                  "exitCode":  0,
+                  "report":  "navbar-width-green.json",
+                  "executed":  5,
+                  "passed":  5,
+                  "failed":  0
+              },
+    "change":  "Only both Navbar shortcut breakpoints: 380px to 414px"
+}

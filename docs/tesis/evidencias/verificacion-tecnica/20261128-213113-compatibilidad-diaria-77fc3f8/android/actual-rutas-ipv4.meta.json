@@ -1,0 +1,19 @@
+{
+  "command": [
+    "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+    "-s",
+    "emulator-5580",
+    "shell",
+    "ip",
+    "route",
+    "show",
+    "table",
+    "main"
+  ],
+  "start": "2026-11-29T20:12:40.950Z",
+  "end": "2026-11-29T20:12:41.459Z",
+  "durationSeconds": 0.509,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}

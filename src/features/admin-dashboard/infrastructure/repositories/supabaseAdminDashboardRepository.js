@@ -1,4 +1,5 @@
 import { supabase } from '../../../../config/supabase';
+import { queryInBatches } from '../../../../shared/infrastructure/http/queryInBatches';
 import { AdminDashboardError } from '../../domain/adminDashboardError';
 
 const normalizeError = (error, fallback) => {
@@ -158,13 +159,13 @@ export class SupabaseAdminDashboardRepository {
     const safeIds = Array.from(new Set((studentIds || []).filter(Boolean).map(String)));
     if (safeIds.length === 0) return [];
 
-    const { data, error } = await supabase
+    const { data, error } = await queryInBatches(safeIds, (ids) => supabase
       .from('students')
       .select(`
         id,
         users!inner(nombre, apellido)
       `)
-      .in('id', safeIds);
+      .in('id', ids));
 
     if (error) throw new AdminDashboardError(normalizeError(error, 'Error cargando estudiantes para actividad'), error);
     return data || [];

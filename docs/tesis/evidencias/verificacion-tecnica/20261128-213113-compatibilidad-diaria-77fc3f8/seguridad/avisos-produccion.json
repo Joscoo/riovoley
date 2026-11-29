@@ -1,0 +1,45 @@
+{
+  "observedAt": "2026-11-28T21:44:52.819Z",
+  "method": "Supabase MCP get_advisors security; read-only",
+  "project": "mayvvlkvheagkojunzzb",
+  "groups": [
+    {
+      "name": "function_search_path_mutable",
+      "level": "WARN",
+      "count": 19,
+      "remediation": "https://supabase.com/docs/guides/database/database-linter?lint=0011_function_search_path_mutable"
+    },
+    {
+      "name": "extension_in_public",
+      "level": "WARN",
+      "count": 1,
+      "remediation": "https://supabase.com/docs/guides/database/database-linter?lint=0014_extension_in_public"
+    },
+    {
+      "name": "anon_security_definer_function_executable",
+      "level": "WARN",
+      "count": 17,
+      "remediation": "https://supabase.com/docs/guides/database/database-linter?lint=0028_anon_security_definer_function_executable"
+    },
+    {
+      "name": "authenticated_security_definer_function_executable",
+      "level": "WARN",
+      "count": 19,
+      "remediation": "https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable"
+    },
+    {
+      "name": "auth_leaked_password_protection",
+      "level": "WARN",
+      "count": 1,
+      "remediation": "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection"
+    },
+    {
+      "name": "vulnerable_postgres_version",
+      "level": "WARN",
+      "count": 1,
+      "remediation": "https://supabase.com/docs/guides/platform/upgrading"
+    }
+  ],
+  "countsMayOverlap": true,
+  "productionChanged": false
+}

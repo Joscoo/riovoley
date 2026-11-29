@@ -1,0 +1,6 @@
+{
+  "at": "2026-11-29T20:10:19.407Z",
+  "stage": "NATIVE_RUNTIME_FAILED",
+  "message": "Command failed: D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe devices\n* cannot start server on remote host\r\nadb.exe: failed to check server version: cannot connect to daemon at tcp:127.0.0.1:5037: cannot connect to 127.0.0.1:5037: No connection could be made because the target machine actively refused it. (10061)\r\n",
+  "productionChanged": false
+}

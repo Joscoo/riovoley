@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-28T21:24:13.258Z",
+  "filesChecked": 254,
+  "knownPrivateValuesCompared": 20,
+  "issues": [],
+  "reviewedSyntheticExceptions": [
+    {
+      "file": "scripts/audit/maintenance/daily-bridge-local.cjs",
+      "reason": "Reviewed synthetic test inputs or loopback-only disposable database, no institutional password literal."
+    },
+    {
+      "file": "tests/unit/storage-refresh-restore.test.cjs",
+      "reason": "Reviewed synthetic test inputs or loopback-only disposable database, no institutional password literal."
+    }
+  ],
+  "scope": "Changed/untracked files plus current evidence; known local private values and credential patterns. Raw backup data, Storage names and credentials are not in this checkpoint. Not a universal PII detector."
+}

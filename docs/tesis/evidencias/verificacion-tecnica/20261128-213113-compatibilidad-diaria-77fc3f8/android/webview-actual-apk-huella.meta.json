@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+    "-s",
+    "emulator-5580",
+    "shell",
+    "sha256sum",
+    "/data/app/~~U156vMqCD0BtnHbn3liimg==/com.riovoley.app-UoX130shx3XcdhX_O4XJtA==/base.apk"
+  ],
+  "cwd": "",
+  "start": "2026-11-29T20:12:59.676Z",
+  "end": "2026-11-29T20:12:59.905Z",
+  "durationSeconds": 0.229,
+  "exitCode": 0,
+  "signal": null
+}

@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\WINDOWS\\system32\\cmd.exe",
+    "/d",
+    "/s",
+    "/c",
+    "npm test -- --watchAll=false --runInBand --runTestsByPath src/App.deviceLogout.test.js"
+  ],
+  "start": "2026-11-17T16:51:36.408Z",
+  "end": "2026-11-17T16:52:48.206Z",
+  "durationSeconds": 71.798,
+  "exitCode": 1,
+  "signal": null,
+  "cwd": "."
+}

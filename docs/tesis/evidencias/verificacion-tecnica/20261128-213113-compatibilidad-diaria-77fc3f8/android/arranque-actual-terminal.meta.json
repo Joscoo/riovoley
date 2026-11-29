@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "scripts/audit/maintenance/native-current-runtime.cjs",
+    "launch"
+  ],
+  "start": "2026-11-29T20:10:16.576Z",
+  "end": "2026-11-29T20:10:19.422Z",
+  "durationSeconds": 2.846,
+  "exitCode": 1,
+  "signal": null,
+  "cwd": "."
+}

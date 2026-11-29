@@ -1,0 +1,18 @@
+{
+  "command": [
+    "D:\\Riovoley\\riovoley\\.e2e-local\\native-local\\20261129193643\\sdk\\platform-tools\\adb.exe",
+    "-s",
+    "emulator-5580",
+    "shell",
+    "settings",
+    "get",
+    "global",
+    "airplane_mode_on"
+  ],
+  "start": "2026-11-29T20:12:40.585Z",
+  "end": "2026-11-29T20:12:40.753Z",
+  "durationSeconds": 0.168,
+  "exitCode": 0,
+  "signal": null,
+  "cwd": "."
+}
