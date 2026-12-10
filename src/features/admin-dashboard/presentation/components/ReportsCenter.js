@@ -562,13 +562,14 @@ const ReportsCenter = () => {
   };
 
   const printFinancialSummary = () => {
-    const reportWindow = window.open('', '_blank', 'noopener,noreferrer,width=1024,height=720');
+    const reportWindow = window.open('', '_blank', 'width=1024,height=720');
     if (!reportWindow) return;
+    reportWindow.opener = null;
 
     const trendRows = (financialReview.monthlyTrend || [])
       .map((row) => `
         <tr>
-          <td>${row.label}</td>
+          <td>${escapeHtml(row.label)}</td>
           <td>${formatCurrency(row.monthlyPaymentsTotal || 0)}</td>
           <td>${formatCurrency(row.dailyPaymentsTotal || 0)}</td>
           <td>${formatCurrency(row.combinedTotal || 0)}</td>
@@ -580,10 +581,10 @@ const ReportsCenter = () => {
       .slice(0, 12)
       .map((row) => `
         <tr>
-          <td>${row.athleteName}</td>
-          <td>${row.category ? formatReportCategoryLabel(row.category) : ''}</td>
-          <td>${row.coverageEnd || ''}</td>
-          <td>${row.overdueMonths || 0}</td>
+          <td>${escapeHtml(row.athleteName)}</td>
+          <td>${escapeHtml(row.category ? formatReportCategoryLabel(row.category) : '')}</td>
+          <td>${escapeHtml(row.coverageEnd)}</td>
+          <td>${escapeHtml(row.overdueMonths || 0)}</td>
           <td>${formatCurrency(row.estimatedDebt || 0)}</td>
         </tr>
       `)
@@ -612,8 +613,8 @@ const ReportsCenter = () => {
           <div class="grid">
             ${financialSummaryRows.map(([label, value]) => `
               <div class="card">
-                <div class="label">${label}</div>
-                <div class="value">${value}</div>
+                <div class="label">${escapeHtml(label)}</div>
+                <div class="value">${escapeHtml(value)}</div>
               </div>
             `).join('')}
           </div>
